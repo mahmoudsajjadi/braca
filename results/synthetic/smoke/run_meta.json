@@ -1,0 +1,39 @@
+{
+ "suite": "smoke",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "budgets": [
+  4,
+  8,
+  16,
+  24
+ ],
+ "n_jobs": 3,
+ "wall_seconds": 373.34324979782104,
+ "workers": 3,
+ "jobs": [
+  {
+   "cfg_id": "default",
+   "seed": 0,
+   "seconds": 366.04121804237366,
+   "pilot_noise_op_sq": 1.3363985060330537
+  },
+  {
+   "cfg_id": "default",
+   "seed": 2,
+   "seconds": 367.783634185791,
+   "pilot_noise_op_sq": 1.3622262937725904
+  },
+  {
+   "cfg_id": "default",
+   "seed": 1,
+   "seconds": 371.4680321216583,
+   "pilot_noise_op_sq": 1.2757245776335833
+  }
+ ],
+ "numpy": "2.5.5",
+ "protocol_version": 1.0
+}

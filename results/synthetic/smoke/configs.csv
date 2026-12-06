@@ -1,0 +1,2 @@
+m,n,spectrum,rstar,task_strength,alignment,operator,N_multiple,noise_level,id
+64,64,exp,3,0.2,random,gaussian,4,0.3,default

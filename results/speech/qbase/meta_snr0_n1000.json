@@ -1,0 +1,43 @@
+{
+ "protocol_version": "1.14",
+ "wall_seconds_this_invocation": 5086.0779999999795,
+ "epochs": 20,
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 4070",
+ "bits": 4,
+ "fracs": [
+  0.1,
+  0.2,
+  0.35
+ ],
+ "n_loc": 1000,
+ "snr_db": 0.0,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "noises": [
+  "white_noise",
+  "pink_noise",
+  "running_tap",
+  "exercise_bike",
+  "doing_the_dishes"
+ ],
+ "ratios": [
+  0.0,
+  0.125,
+  0.25,
+  0.5
+ ],
+ "lr_adapt": [
+  0.0003,
+  0.001
+ ],
+ "budget_bytes_by_frac": {
+  "0.1": 525503,
+  "0.2": 997362,
+  "0.35": 1705151
+ },
+ "checkpoint": "speech_cnn_seed0.pt"
+}

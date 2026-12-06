@@ -1,0 +1,6 @@
+# Minutes on a laptop CPU: smoke versions of every suite (not the paper numbers).
+steps:
+  - scripts/check_theory_numerics.py
+  - experiments/denoising.py --seeds 3 --workers 4
+  - experiments/synthetic.py --suite smoke --workers 4
+  - experiments/tabular.py --smoke --seeds 0-1 --workers 2

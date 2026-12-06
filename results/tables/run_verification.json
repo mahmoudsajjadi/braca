@@ -1,0 +1,1630 @@
+{
+ "all_passed": true,
+ "checks": [
+  {
+   "check": "adalora: 45 unique (corruption, seed, budget) keys",
+   "passed": true,
+   "detail": "45 keys, missing []"
+  },
+  {
+   "check": "adalora: no duplicates",
+   "passed": true,
+   "detail": "0"
+  },
+  {
+   "check": "adalora: finite val/test accuracy",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "adalora: stored bytes <= budget bytes in every run",
+   "passed": true,
+   "detail": "max bytes/budget 0.99988"
+  },
+  {
+   "check": "adalora: base plan identical to svd_then_lora_r4 of the same cell",
+   "passed": true,
+   "detail": "45/45"
+  },
+  {
+   "check": "adalora: final kept ranks within the initial r0 = 6",
+   "passed": true,
+   "detail": "max kept rank 6"
+  },
+  {
+   "check": "adalora: settings recorded",
+   "passed": true,
+   "detail": "{\"r0\": 6, \"r_target_bytes_equivalent\": 4, \"orth_weight\": 0.1, \"t_init\": 0.1, \"t_final\": 0.3, \"beta\": 0.85, \"lr_adapt\": [0.0003, 0.001], \"epochs\": 20}"
+  },
+  {
+   "check": "cifar braca_wrel: 45 keys, no duplicates",
+   "passed": true,
+   "detail": "45 keys, 0 dup"
+  },
+  {
+   "check": "cifar validation_ratio: 45 keys, no duplicates",
+   "passed": true,
+   "detail": "45 keys, 0 dup"
+  },
+  {
+   "check": "cifar quant_then_lora_r4: 45 keys, no duplicates",
+   "passed": true,
+   "detail": "45 keys, 0 dup"
+  },
+  {
+   "check": "cifar magnitude_then_lora_r4: 45 keys, no duplicates",
+   "passed": true,
+   "detail": "45 keys, 0 dup"
+  },
+  {
+   "check": "cifar svd_then_lora_r4: 45 keys, no duplicates",
+   "passed": true,
+   "detail": "45 keys, 0 dup"
+  },
+  {
+   "check": "cifar trainable_rankK: 45 keys, no duplicates",
+   "passed": true,
+   "detail": "45 keys, 0 dup"
+  },
+  {
+   "check": "cifar uniform_half: 45 keys, no duplicates",
+   "passed": true,
+   "detail": "45 keys, 0 dup"
+  },
+  {
+   "check": "cifar braca_sure: 45 keys, no duplicates",
+   "passed": true,
+   "detail": "45 keys, 0 dup"
+  },
+  {
+   "check": "cifar zero_shot_compressed: 45 keys, no duplicates",
+   "passed": true,
+   "detail": "45 keys, 0 dup"
+  },
+  {
+   "check": "cifar random_base_control: 45 keys, no duplicates",
+   "passed": true,
+   "detail": "45 keys, 0 dup"
+  },
+  {
+   "check": "cifar: every budgeted run within its byte cap",
+   "passed": true,
+   "detail": "540 runs; over cap: []; caps {0.1: 4567233, 0.2: 9030235, 0.35: 15724737}"
+  },
+  {
+   "check": "cifar 5%: every row has n_loc 1000 and severity 5",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 5%: run finished (meta file written)",
+   "passed": true,
+   "detail": "results\\cifar\\b05\\meta_sev5_n1000.json"
+  },
+  {
+   "check": "cifar 5%: meta budget_frac 0.05 and protocol 1.6",
+   "passed": true,
+   "detail": "0.05, 1.6"
+  },
+  {
+   "check": "cifar 5% braca_wrel: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 5% validation_ratio: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 5% magnitude_then_lora_r4: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 5% adalora: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 5% svd_then_lora_r4: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 5% uniform_half: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 5% zero_shot_compressed: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 5% zero_shot_compressed_wrel: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 5%: finite val/test accuracy",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 5%: every run within the byte cap",
+   "passed": true,
+   "detail": "cap 2335732 B (2.228 MiB); max 2335528 B"
+  },
+  {
+   "check": "cifar 5%: cap between the neighbouring main-run caps",
+   "passed": true,
+   "detail": "[] < 2335732 < [4567233, 9030235, 15724737]"
+  },
+  {
+   "check": "cifar 5%: quantized base + LoRA r=4 infeasible (2 bits exceed the cap) and not run",
+   "passed": true,
+   "detail": "2-bit + LoRA needs 3483944 B vs cap 2335732 B"
+  },
+  {
+   "check": "cifar 5% adalora: bytes <= budget",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 8%: every row has n_loc 1000 and severity 5",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 8%: run finished (meta file written)",
+   "passed": true,
+   "detail": "results\\cifar\\b08\\meta_sev5_n1000.json"
+  },
+  {
+   "check": "cifar 8%: meta budget_frac 0.08 and protocol 1.7",
+   "passed": true,
+   "detail": "0.08, 1.7"
+  },
+  {
+   "check": "cifar 8% braca_wrel: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 8% validation_ratio: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 8% magnitude_then_lora_r4: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 8% adalora: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 8% svd_then_lora_r4: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 8% uniform_half: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 8% zero_shot_compressed: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 8% zero_shot_compressed_wrel: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 8%: finite val/test accuracy",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 8%: every run within the byte cap",
+   "passed": true,
+   "detail": "cap 3674633 B (3.504 MiB); max 3674408 B"
+  },
+  {
+   "check": "cifar 8%: cap between the neighbouring main-run caps",
+   "passed": true,
+   "detail": "[] < 3674633 < [4567233, 9030235, 15724737]"
+  },
+  {
+   "check": "cifar 8% quant_then_lora_r4: 15 keys at the largest bit width that fits (2)",
+   "passed": true,
+   "detail": "needs 3483944 B vs cap 3674633 B"
+  },
+  {
+   "check": "cifar 8% adalora: bytes <= budget",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 12.5%: every row has n_loc 1000 and severity 5",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 12.5%: run finished (meta file written)",
+   "passed": true,
+   "detail": "results\\cifar\\b125\\meta_sev5_n1000.json"
+  },
+  {
+   "check": "cifar 12.5%: meta budget_frac 0.125 and protocol 1.7",
+   "passed": true,
+   "detail": "0.125, 1.7"
+  },
+  {
+   "check": "cifar 12.5% braca_wrel: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 12.5% validation_ratio: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 12.5% magnitude_then_lora_r4: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 12.5% adalora: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 12.5% svd_then_lora_r4: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 12.5% uniform_half: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 12.5% zero_shot_compressed: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 12.5% zero_shot_compressed_wrel: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 12.5%: finite val/test accuracy",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 12.5%: every run within the byte cap",
+   "passed": true,
+   "detail": "cap 5682984 B (5.420 MiB); max 5682984 B"
+  },
+  {
+   "check": "cifar 12.5%: cap between the neighbouring main-run caps",
+   "passed": true,
+   "detail": "[4567233] < 5682984 < [9030235, 15724737]"
+  },
+  {
+   "check": "cifar 12.5% quant_then_lora_r4: 15 keys at the largest bit width that fits (3)",
+   "passed": true,
+   "detail": "needs 4878632 B vs cap 5682984 B"
+  },
+  {
+   "check": "cifar 12.5% adalora: bytes <= budget",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 8% n=250: every row has n_loc 250 and severity 5",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 8% n=250: run finished (meta file written)",
+   "passed": true,
+   "detail": "results\\cifar\\n250_b08\\meta_sev5_n250.json"
+  },
+  {
+   "check": "cifar 8% n=250: meta budget_frac 0.08 and protocol 1.8",
+   "passed": true,
+   "detail": "0.08, 1.8"
+  },
+  {
+   "check": "cifar 8% n=250 braca_wrel: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 8% n=250 validation_ratio: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 8% n=250 magnitude_then_lora_r4: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 8% n=250 adalora: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 8% n=250 svd_then_lora_r4: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 8% n=250 uniform_half: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 8% n=250 zero_shot_compressed: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 8% n=250 zero_shot_compressed_wrel: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 8% n=250: finite val/test accuracy",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 8% n=250: every run within the byte cap",
+   "passed": true,
+   "detail": "cap 3674633 B (3.504 MiB); max 3674408 B"
+  },
+  {
+   "check": "cifar 8% n=250: cap between the neighbouring main-run caps",
+   "passed": true,
+   "detail": "[] < 3674633 < [4567233, 9030235, 15724737]"
+  },
+  {
+   "check": "cifar 8% n=250: cap equal to the n=1000 run",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 8% n=250 quant_then_lora_r4: 15 keys at the largest bit width that fits (2)",
+   "passed": true,
+   "detail": "needs 3483944 B vs cap 3674633 B"
+  },
+  {
+   "check": "cifar 8% n=250 adalora: bytes <= budget",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 10% n=250: every row has n_loc 250 and severity 5",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 10% n=250: run finished (meta file written)",
+   "passed": true,
+   "detail": "results\\cifar\\n250_b10\\meta_sev5_n250.json"
+  },
+  {
+   "check": "cifar 10% n=250: meta budget_frac 0.1 and protocol 1.8",
+   "passed": true,
+   "detail": "0.1, 1.8"
+  },
+  {
+   "check": "cifar 10% n=250 braca_wrel: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 10% n=250 validation_ratio: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 10% n=250 magnitude_then_lora_r4: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 10% n=250 adalora: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 10% n=250 svd_then_lora_r4: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 10% n=250 uniform_half: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 10% n=250 zero_shot_compressed: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 10% n=250 zero_shot_compressed_wrel: 15 keys, no duplicates",
+   "passed": true,
+   "detail": "15 keys, 0 dup"
+  },
+  {
+   "check": "cifar 10% n=250: finite val/test accuracy",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 10% n=250: every run within the byte cap",
+   "passed": true,
+   "detail": "cap 4567233 B (4.356 MiB); max 4567080 B"
+  },
+  {
+   "check": "cifar 10% n=250: cap between the neighbouring main-run caps",
+   "passed": true,
+   "detail": "[] < 4567233 < [9030235, 15724737]"
+  },
+  {
+   "check": "cifar 10% n=250: cap equal to the main-run cap of the same budget",
+   "passed": true,
+   "detail": "4567233 = 4567233"
+  },
+  {
+   "check": "cifar 10% n=250 quant_then_lora_r4: 15 keys at the largest bit width that fits (2)",
+   "passed": true,
+   "detail": "needs 3483944 B vs cap 4567233 B"
+  },
+  {
+   "check": "cifar 10% n=250 adalora: bytes <= budget",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar quantized BRaCA: run finished (meta file written)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar quantized BRaCA: protocol 1.9, 4-bit base throughout",
+   "passed": true,
+   "detail": "1.9, 4 bits"
+  },
+  {
+   "check": "cifar quantized BRaCA: 75 keys (15 cells x 5 budgets), no duplicates",
+   "passed": true,
+   "detail": "75 keys, 0 dup"
+  },
+  {
+   "check": "cifar quantized BRaCA: n_loc 1000, finite accuracy",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar quantized BRaCA: every run within its byte cap",
+   "passed": true,
+   "detail": "max bytes/cap 1.0000"
+  },
+  {
+   "check": "cifar quantized BRaCA: caps equal to the fp32 caps of the same budgets",
+   "passed": true,
+   "detail": "0.05: 2335732, 0.08: 3674633, 0.1: 4567233, 0.125: 5682984, 0.2: 9030235"
+  },
+  {
+   "check": "cifar quantized BRaCA: layer shapes recorded",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar quantized BRaCA: stored bytes recomputed from every plan",
+   "passed": true,
+   "detail": "0 mismatches of 75"
+  },
+  {
+   "check": "speech quantized BRaCA: run finished (meta file written)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "speech quantized BRaCA: protocol 1.10, 4-bit base throughout",
+   "passed": true,
+   "detail": "1.10, 4 bits"
+  },
+  {
+   "check": "speech quantized BRaCA: 45 keys (15 cells x 3 budgets), no duplicates",
+   "passed": true,
+   "detail": "45 keys, 0 dup"
+  },
+  {
+   "check": "speech quantized BRaCA: n_loc 1000, finite accuracy",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "speech quantized BRaCA: every run within its byte cap",
+   "passed": true,
+   "detail": "max bytes/cap 0.9999"
+  },
+  {
+   "check": "speech quantized BRaCA: caps equal to the fp32 caps of the same budgets",
+   "passed": true,
+   "detail": "0.1: 525503, 0.2: 997362, 0.35: 1705151"
+  },
+  {
+   "check": "speech quantized BRaCA: layer shapes recorded",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "speech quantized BRaCA: stored bytes recomputed from every plan",
+   "passed": true,
+   "detail": "0 mismatches of 45"
+  },
+  {
+   "check": "cifar quantized BRaCA n=250: run finished (meta file written)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar quantized BRaCA n=250: protocol 1.11, 4-bit base throughout",
+   "passed": true,
+   "detail": "1.11, 4 bits"
+  },
+  {
+   "check": "cifar quantized BRaCA n=250: 45 keys (15 cells x 3 budgets), no duplicates",
+   "passed": true,
+   "detail": "45 keys, 0 dup"
+  },
+  {
+   "check": "cifar quantized BRaCA n=250: n_loc 250, finite accuracy",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar quantized BRaCA n=250: every run within its byte cap",
+   "passed": true,
+   "detail": "max bytes/cap 1.0000"
+  },
+  {
+   "check": "cifar quantized BRaCA n=250: caps equal to the fp32 caps of the same budgets",
+   "passed": true,
+   "detail": "0.05: 2335732, 0.08: 3674633, 0.1: 4567233"
+  },
+  {
+   "check": "cifar quantized BRaCA n=250: layer shapes recorded",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar quantized BRaCA n=250: stored bytes recomputed from every plan",
+   "passed": true,
+   "detail": "0 mismatches of 45"
+  },
+  {
+   "check": "cifar 4-bit baselines: run finished (meta file written)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 4-bit baselines: protocol 1.12",
+   "passed": true,
+   "detail": "1.12"
+  },
+  {
+   "check": "cifar 4-bit baselines validation_ratio_q4: 45 keys, no duplicates",
+   "passed": true,
+   "detail": "45 keys, 0 dup"
+  },
+  {
+   "check": "cifar 4-bit baselines magnitude_q4_lora_r4: 45 keys, no duplicates",
+   "passed": true,
+   "detail": "45 keys, 0 dup"
+  },
+  {
+   "check": "cifar 4-bit baselines: finite accuracy, n_loc 1000",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 4-bit baselines: every run within its byte cap",
+   "passed": true,
+   "detail": "max bytes/cap 0.9999"
+  },
+  {
+   "check": "cifar 4-bit baselines: caps follow int(frac * dense * 4) + fixed * 4",
+   "passed": true,
+   "detail": "0.05: 2335732, 0.08: 3674633, 0.1: 4567233"
+  },
+  {
+   "check": "cifar 4-bit baselines: caps equal to the fp32 caps of the same budgets",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 4-bit baselines: stored bytes recomputed from every plan",
+   "passed": true,
+   "detail": "0 mismatches of 90"
+  },
+  {
+   "check": "cifar 4-bit scarce baselines: result CSV exists",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 4-bit scarce baselines: run finished (meta file written)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 4-bit scarce baselines: protocol 1.15",
+   "passed": true,
+   "detail": "1.15"
+  },
+  {
+   "check": "cifar 4-bit scarce baselines: specified grid, 4-bit bases and severity 5",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 4-bit scarce baselines: expected methods and selected ratios",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 4-bit scarce baselines validation_ratio_q4: 30 keys, no duplicates",
+   "passed": true,
+   "detail": "30 keys, 0 dup"
+  },
+  {
+   "check": "cifar 4-bit scarce baselines magnitude_q4_lora_r4: 30 keys, no duplicates",
+   "passed": true,
+   "detail": "30 keys, 0 dup"
+  },
+  {
+   "check": "cifar 4-bit scarce baselines: finite accuracy, n_loc 250",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 4-bit scarce baselines: every run within its byte cap",
+   "passed": true,
+   "detail": "max bytes/cap 0.9998"
+  },
+  {
+   "check": "cifar 4-bit scarce baselines: caps follow int(frac * dense * 4) + fixed * 4",
+   "passed": true,
+   "detail": "0.08: 3674633, 0.1: 4567233"
+  },
+  {
+   "check": "cifar 4-bit scarce baselines: caps equal to the fp32 caps of the same budgets",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 4-bit scarce baselines: completion metadata matches the computed caps",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 4-bit scarce baselines: stored bytes recomputed from every plan",
+   "passed": true,
+   "detail": "0 mismatches of 60"
+  },
+  {
+   "check": "cifar 4-bit higher baselines: result CSV exists",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 4-bit higher baselines: run finished (meta file written)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 4-bit higher baselines: protocol 1.16",
+   "passed": true,
+   "detail": "1.16"
+  },
+  {
+   "check": "cifar 4-bit higher baselines: specified grid, 4-bit bases and severity 5",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 4-bit higher baselines: expected methods and selected ratios",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 4-bit higher baselines validation_ratio_q4: 30 keys, no duplicates",
+   "passed": true,
+   "detail": "30 keys, 0 dup"
+  },
+  {
+   "check": "cifar 4-bit higher baselines magnitude_q4_lora_r4: 30 keys, no duplicates",
+   "passed": true,
+   "detail": "30 keys, 0 dup"
+  },
+  {
+   "check": "cifar 4-bit higher baselines: finite accuracy, n_loc 1000",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 4-bit higher baselines: every run within its byte cap",
+   "passed": true,
+   "detail": "max bytes/cap 0.9998"
+  },
+  {
+   "check": "cifar 4-bit higher baselines: caps follow int(frac * dense * 4) + fixed * 4",
+   "passed": true,
+   "detail": "0.125: 5682984, 0.2: 9030235"
+  },
+  {
+   "check": "cifar 4-bit higher baselines: caps equal to the fp32 caps of the same budgets",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 4-bit higher baselines: completion metadata matches the computed caps",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar 4-bit higher baselines: stored bytes recomputed from every plan",
+   "passed": true,
+   "detail": "0 mismatches of 60"
+  },
+  {
+   "check": "speech 4-bit baselines: result CSV exists",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "speech 4-bit baselines: run finished (meta file written)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "speech 4-bit baselines: protocol 1.14",
+   "passed": true,
+   "detail": "1.14"
+  },
+  {
+   "check": "speech 4-bit baselines: specified budgets, 4-bit bases and 0 dB",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "speech 4-bit baselines: 90 runs, specified methods and selected ratios",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "speech 4-bit baselines validation_ratio_q4: 45 keys, no duplicates",
+   "passed": true,
+   "detail": "45 keys, 0 dup"
+  },
+  {
+   "check": "speech 4-bit baselines magnitude_q4_lora_r4: 45 keys, no duplicates",
+   "passed": true,
+   "detail": "45 keys, 0 dup"
+  },
+  {
+   "check": "speech 4-bit baselines: finite accuracy, n_loc 1000",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "speech 4-bit baselines: every run within its byte cap",
+   "passed": true,
+   "detail": "max bytes/cap 0.9986"
+  },
+  {
+   "check": "speech 4-bit baselines: caps follow int(frac * dense * 4) + fixed * 4",
+   "passed": true,
+   "detail": "0.1: 525503, 0.2: 997362, 0.35: 1705151"
+  },
+  {
+   "check": "speech 4-bit baselines: caps equal to the fp32 caps of the same budgets",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "speech 4-bit baselines: completion metadata matches the computed caps",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "speech 4-bit baselines: stored bytes recomputed from every plan",
+   "passed": true,
+   "detail": "0 mismatches of 90"
+  },
+  {
+   "check": "vit main: result CSV exists",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "vit main: run finished (meta file written)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "vit main: protocol 1.13",
+   "passed": true,
+   "detail": "1.13"
+  },
+  {
+   "check": "vit main: all four specified storage budgets",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "vit main: ViT bases use 4 bits",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "vit main braca_wrel: 60 keys, no duplicates",
+   "passed": true,
+   "detail": "60 keys, 0 dup"
+  },
+  {
+   "check": "vit main braca_quant: 60 keys, no duplicates",
+   "passed": true,
+   "detail": "60 keys, 0 dup"
+  },
+  {
+   "check": "vit main magnitude_then_lora_r4: 60 keys, no duplicates",
+   "passed": true,
+   "detail": "60 keys, 0 dup"
+  },
+  {
+   "check": "vit main validation_ratio: 60 keys, no duplicates",
+   "passed": true,
+   "detail": "60 keys, 0 dup"
+  },
+  {
+   "check": "vit main: finite accuracy, n_loc 1000",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "vit main: every run within its byte cap",
+   "passed": true,
+   "detail": "max bytes/cap 1.0000"
+  },
+  {
+   "check": "vit main: caps follow int(frac * dense * 4) + fixed * 4",
+   "passed": true,
+   "detail": "0.05: 1196123, 0.08: 1833133, 0.1: 2257806, 0.2: 4381172"
+  },
+  {
+   "check": "vit main: stored bytes recomputed from every plan",
+   "passed": true,
+   "detail": "0 mismatches of 270"
+  },
+  {
+   "check": "vit main zero_shot_dense: 15 cells",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "vit main full_ft_dense: 15 cells",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "vit main quant_then_lora_r4: exactly the feasible cells at the largest fitting precision",
+   "passed": true,
+   "detail": "0.05: infeasible, 0.08: infeasible, 0.1: 2, 0.2: 4"
+  },
+  {
+   "check": "vit 4-bit baselines: result CSV exists",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "vit 4-bit baselines: run finished (meta file written)",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "vit 4-bit baselines: protocol 1.13",
+   "passed": true,
+   "detail": "1.13"
+  },
+  {
+   "check": "vit 4-bit baselines: all four specified storage budgets",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "vit 4-bit baselines: ViT bases use 4 bits",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "vit 4-bit baselines validation_ratio_q4: 60 keys, no duplicates",
+   "passed": true,
+   "detail": "60 keys, 0 dup"
+  },
+  {
+   "check": "vit 4-bit baselines magnitude_q4_lora_r4: 60 keys, no duplicates",
+   "passed": true,
+   "detail": "60 keys, 0 dup"
+  },
+  {
+   "check": "vit 4-bit baselines: finite accuracy, n_loc 1000",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "vit 4-bit baselines: every run within its byte cap",
+   "passed": true,
+   "detail": "max bytes/cap 0.9999"
+  },
+  {
+   "check": "vit 4-bit baselines: caps follow int(frac * dense * 4) + fixed * 4",
+   "passed": true,
+   "detail": "0.05: 1196123, 0.08: 1833133, 0.1: 2257806, 0.2: 4381172"
+  },
+  {
+   "check": "vit 4-bit baselines: stored bytes recomputed from every plan",
+   "passed": true,
+   "detail": "0 mismatches of 120"
+  },
+  {
+   "check": "speech braca_wrel: 45 keys, no duplicates",
+   "passed": true,
+   "detail": "45 keys, 0 dup, missing 0"
+  },
+  {
+   "check": "speech validation_ratio: 45 keys, no duplicates",
+   "passed": true,
+   "detail": "45 keys, 0 dup, missing 0"
+  },
+  {
+   "check": "speech quant_then_lora_r4: 45 keys, no duplicates",
+   "passed": true,
+   "detail": "45 keys, 0 dup, missing 0"
+  },
+  {
+   "check": "speech magnitude_then_lora_r4: 45 keys, no duplicates",
+   "passed": true,
+   "detail": "45 keys, 0 dup, missing 0"
+  },
+  {
+   "check": "speech svd_then_lora_r4: 45 keys, no duplicates",
+   "passed": true,
+   "detail": "45 keys, 0 dup, missing 0"
+  },
+  {
+   "check": "speech trainable_rankK: 45 keys, no duplicates",
+   "passed": true,
+   "detail": "45 keys, 0 dup, missing 0"
+  },
+  {
+   "check": "speech uniform_half: 45 keys, no duplicates",
+   "passed": true,
+   "detail": "45 keys, 0 dup, missing 0"
+  },
+  {
+   "check": "speech braca_sure: 45 keys, no duplicates",
+   "passed": true,
+   "detail": "45 keys, 0 dup, missing 0"
+  },
+  {
+   "check": "speech zero_shot_compressed: 45 keys, no duplicates",
+   "passed": true,
+   "detail": "45 keys, 0 dup, missing 0"
+  },
+  {
+   "check": "speech random_base_control: 45 keys, no duplicates",
+   "passed": true,
+   "detail": "45 keys, 0 dup, missing 0"
+  },
+  {
+   "check": "speech adalora: 45 keys, no duplicates",
+   "passed": true,
+   "detail": "45 keys, 0 dup, missing 0"
+  },
+  {
+   "check": "speech zero_shot_compressed_wrel: 45 keys, no duplicates",
+   "passed": true,
+   "detail": "45 keys, 0 dup, missing 0"
+  },
+  {
+   "check": "speech zero_shot_dense: 15 cells",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "speech bn_recal_dense: 15 cells",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "speech full_ft_dense: 15 cells",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "speech lora_dense_r8: 15 cells",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "speech: finite accuracies",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "speech adalora: bytes <= budget",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "speech: speaker sets pairwise disjoint",
+   "passed": true,
+   "detail": "{\"source&source_val\": 0, \"source&adapt_pool\": 0, \"source&target_val\": 0, \"source&test\": 0, \"source_val&adapt_pool\": 0, \"source_val&target_val\": 0, \"source_val&test\": 0, \"adapt_pool&target_val\": 0, \"adapt_pool&test\": 0, \"target_val&test\": 0}"
+  },
+  {
+   "check": "distortion cifar: 15 cells, finite D",
+   "passed": true,
+   "detail": "15 cells, 540 rows"
+  },
+  {
+   "check": "distortion speech: 15 cells, finite D",
+   "passed": true,
+   "detail": "15 cells, 540 rows"
+  },
+  {
+   "check": "sure check: 153 comparisons x reps, |z| below Bonferroni bound",
+   "passed": true,
+   "detail": "max|z| 1.91 < 3.59; reps 4000"
+  },
+  {
+   "check": "independent denoising: recorded calibration and evaluation grids",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "independent denoising: selected calibration rank carried into evaluation",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "independent denoising: finite losses and pointwise realized minimum",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "precision bound: 1460 unique layer-budget-precision cases",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "precision bound: finite nonnegative errors",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "precision bound: every measured error within its recorded bounds",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "precision bound: crossover flags agree with errors",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "scale certificate: exact original case coverage",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "scale certificate: both upper bounds cover every measured error",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "scale certificate: neither certificate falsely favors the quantized base",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "external precision: full layer and cap grid",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "external precision: tight computed byte caps and finite errors",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "external precision: crossover signs and selected policy agree with rows",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "external precision: measured checkpoint payload and container reconcile",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "exact precision: Gram agrees with dense and all timings are positive",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "CIFAR-100 transfer: seed, size and ratio grid complete",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "CIFAR-100 transfer: nested adaptation subsets share only training and keep validation disjoint",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "CIFAR-100 transfer: identical caps, exact plan bytes and valid split scores",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "CIFAR-100 residual: both initializations on all completed transfer cells",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "CIFAR-100 residual: exact per-layer caps and scored runs",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "packed inference: checkpoint, payload and CUDA launches match",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "packed inference: complete latency samples and valid allocator peaks",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "packed inference: output agreement and round-off recorded",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_loftq: checkpoint and complete policy grid",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_loftq: seed 0, n 500, uniform selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_loftq: seed 0, n 500, braca selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_loftq: seed 0, n 500, loftq4 selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_loftq: seed 0, n 500, loftq1 selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_loftq: seed 0, n 2000, braca selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_loftq: seed 0, n 2000, loftq4 selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_loftq: seed 0, n 2000, loftq1 selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_loftq: seed 0, n 2000, uniform selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_loftq: seed 1, n 500, loftq4 selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_loftq: seed 1, n 500, loftq1 selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_loftq: seed 1, n 500, uniform selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_loftq: seed 1, n 500, braca selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_loftq: seed 1, n 2000, loftq1 selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_loftq: seed 1, n 2000, uniform selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_loftq: seed 1, n 2000, braca selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_loftq: seed 1, n 2000, loftq4 selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_loftq: seed 2, n 500, uniform selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_loftq: seed 2, n 500, braca selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_loftq: seed 2, n 500, loftq4 selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_loftq: seed 2, n 500, loftq1 selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_loftq: seed 2, n 2000, braca selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_loftq: seed 2, n 2000, loftq4 selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_loftq: seed 2, n 2000, loftq1 selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_loftq: seed 2, n 2000, uniform selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_original_cap: checkpoint and complete policy grid",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_original_cap: seed 0, n 500, uniform selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_original_cap: seed 0, n 500, braca selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_original_cap: seed 0, n 2000, braca selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_original_cap: seed 0, n 2000, uniform selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_original_cap: seed 1, n 500, braca selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_original_cap: seed 1, n 500, uniform selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_original_cap: seed 1, n 2000, uniform selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_original_cap: seed 1, n 2000, braca selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_original_cap: seed 2, n 500, uniform selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_original_cap: seed 2, n 500, braca selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_original_cap: seed 2, n 2000, braca selection and bytes",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "cifar100_timed_original_cap: seed 2, n 2000, uniform selection and bytes",
+   "passed": true,
+   "detail": ""
+  }
+ ],
+ "adalora": {
+  "file": "results\\cifar\\adalora\\runs_sev5_n1000.csv",
+  "sha256_16": "90380501f520337c",
+  "rows": 45,
+  "sum_r_range": [
+   86,
+   100
+  ],
+  "selected_lr": {
+   "0.001": 43,
+   "0.0003": 2
+  },
+  "fill_ratio_min": 0.9989812212339506
+ },
+ "cifar_b05": {
+  "file": "results\\cifar\\b05\\runs_sev5_n1000.csv",
+  "sha256_16": "97f04dc82a37e95d",
+  "rows": 120,
+  "cap_bytes": 2335732,
+  "quant_lora_bytes_by_bits": {
+   "8": 11852072,
+   "4": 6273320,
+   "3": 4878632,
+   "2": 3483944
+  },
+  "quant_feasible_bits": null
+ },
+ "cifar_b08": {
+  "file": "results\\cifar\\b08\\runs_sev5_n1000.csv",
+  "sha256_16": "eb9a173da1e8aa19",
+  "rows": 135,
+  "cap_bytes": 3674633,
+  "quant_lora_bytes_by_bits": {
+   "8": 11852072,
+   "4": 6273320,
+   "3": 4878632,
+   "2": 3483944
+  },
+  "quant_feasible_bits": 2
+ },
+ "cifar_b125": {
+  "file": "results\\cifar\\b125\\runs_sev5_n1000.csv",
+  "sha256_16": "61c49a439ea92d86",
+  "rows": 135,
+  "cap_bytes": 5682984,
+  "quant_lora_bytes_by_bits": {
+   "8": 11852072,
+   "4": 6273320,
+   "3": 4878632,
+   "2": 3483944
+  },
+  "quant_feasible_bits": 3
+ },
+ "cifar_n250_b08": {
+  "file": "results\\cifar\\n250_b08\\runs_sev5_n250.csv",
+  "sha256_16": "5206b6d25656101b",
+  "rows": 135,
+  "cap_bytes": 3674633,
+  "quant_lora_bytes_by_bits": {
+   "8": 11852072,
+   "4": 6273320,
+   "3": 4878632,
+   "2": 3483944
+  },
+  "quant_feasible_bits": 2
+ },
+ "cifar_n250_b10": {
+  "file": "results\\cifar\\n250_b10\\runs_sev5_n250.csv",
+  "sha256_16": "7f4a2978608a32a5",
+  "rows": 135,
+  "cap_bytes": 4567233,
+  "quant_lora_bytes_by_bits": {
+   "8": 11852072,
+   "4": 6273320,
+   "3": 4878632,
+   "2": 3483944
+  },
+  "quant_feasible_bits": 2
+ },
+ "cifar_qbraca": {
+  "file": "results\\cifar\\qbraca\\runs_sev5_n1000.csv",
+  "sha256_16": "e2d6a3ceed346664",
+  "rows": 75,
+  "bits": 4
+ },
+ "speech_qbraca": {
+  "file": "results\\speech\\qbraca\\runs_snr0_n1000.csv",
+  "sha256_16": "4ba43f3026569071",
+  "rows": 45,
+  "bits": 4
+ },
+ "cifar_qbraca_n250": {
+  "file": "results\\cifar\\qbraca_n250\\runs_sev5_n250.csv",
+  "sha256_16": "de730b0dbb5659b7",
+  "rows": 45,
+  "bits": 4
+ },
+ "cifar_4-bit_baselines": {
+  "file": "results\\cifar\\qbase\\runs_sev5_n1000.csv",
+  "sha256_16": "b14e2c4625ea14af",
+  "rows": 90
+ },
+ "cifar_4-bit_scarce_baselines": {
+  "file": "results\\cifar\\qbase_n250\\runs_sev5_n250.csv",
+  "sha256_16": "ce19fb963f0b23d2",
+  "rows": 60
+ },
+ "cifar_4-bit_higher_baselines": {
+  "file": "results\\cifar\\qbase_higher\\runs_sev5_n1000.csv",
+  "sha256_16": "dd56aca672513cff",
+  "rows": 60
+ },
+ "speech_4-bit_baselines": {
+  "file": "results\\speech\\qbase\\runs_snr0_n1000.csv",
+  "sha256_16": "4efa39d3fe75abc9",
+  "rows": 90
+ },
+ "vit_main": {
+  "file": "results\\vit\\main\\runs_sev5_n1000.csv",
+  "sha256_16": "e6e636af920fa709",
+  "rows": 300
+ },
+ "vit_4-bit_baselines": {
+  "file": "results\\vit\\qbase\\runs_sev5_n1000.csv",
+  "sha256_16": "41be7618c0415786",
+  "rows": 120
+ },
+ "speech_speakers": {
+  "source": 2007,
+  "source_val": 105,
+  "adapt_pool": 204,
+  "target_val": 52,
+  "test": 250
+ },
+ "speech": {
+  "file": "results\\speech\\main\\runs_snr0_n1000.csv",
+  "sha256_16": "26503f69184361dd",
+  "rows": 645
+ },
+ "distortion_cifar": {
+  "rows": 540,
+  "cells": 15,
+  "methods": [
+   "adalora",
+   "braca_greedy",
+   "braca_sure",
+   "braca_wrel",
+   "magnitude_then_lora_r4",
+   "quant_then_lora_r4",
+   "random_base_control",
+   "svd_then_lora_r4",
+   "uniform_half",
+   "validation_ratio",
+   "zero_shot_compressed",
+   "zero_shot_compressed_wrel"
+  ]
+ },
+ "distortion_speech": {
+  "rows": 540,
+  "cells": 15,
+  "methods": [
+   "adalora",
+   "braca_greedy",
+   "braca_sure",
+   "braca_wrel",
+   "magnitude_then_lora_r4",
+   "quant_then_lora_r4",
+   "random_base_control",
+   "svd_then_lora_r4",
+   "uniform_half",
+   "validation_ratio",
+   "zero_shot_compressed",
+   "zero_shot_compressed_wrel"
+  ]
+ },
+ "independent_denoising": {
+  "cases": 2560,
+  "sha256_16": "33faa9eb26a0cce5"
+ },
+ "precision_bound": {
+  "file": "results\\theory_checks\\precision_bound.csv",
+  "sha256_16": "5e7c7178c86937b9",
+  "rows": 1460
+ },
+ "precision_certificate": {
+  "file": "results\\theory_checks\\precision_certificate.csv",
+  "sha256_16": "01076c2df61ea0a9",
+  "rows": 1460
+ },
+ "external_precision": {
+  "rows": 212,
+  "sha256_16": "bead0359bdb53c42"
+ },
+ "cifar100_transfer": {
+  "rows": 30,
+  "sha256_16": "2d3548644715ebbf"
+ },
+ "cifar100_residual": {
+  "rows": 12,
+  "sha256_16": "2f1eacfe2707938d"
+ },
+ "packed_inference": {
+  "file": "results\\theory_checks\\packed_inference.json",
+  "sha256_16": "d8082dfd7f785f8b"
+ },
+ "cifar100_timed_loftq": {
+  "file": "results\\cifar100_timed_loftq\\runs.csv",
+  "sha256_16": "941c36d12a223b18",
+  "rows": 24
+ },
+ "cifar100_timed_original_cap": {
+  "file": "results\\cifar100_timed_original_cap\\runs.csv",
+  "sha256_16": "41ceac33691d8bf8",
+  "rows": 12
+ }
+}

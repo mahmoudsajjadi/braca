@@ -1,0 +1,13 @@
+{
+  "seed": 20261204,
+  "rows": 32,
+  "cols": 24,
+  "true_rank": 3,
+  "rank_budget": 8,
+  "calibration_draws": 128,
+  "evaluation_draws": 128,
+  "independent_draw_streams": true,
+  "settings": 20,
+  "protocol": "1.17",
+  "loss": "squared Frobenius error / squared target norm"
+}

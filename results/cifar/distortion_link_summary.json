@@ -1,0 +1,102 @@
+{
+ "no_adaptation_D": {
+  "groups": 15,
+  "rows_per_group": 6.0,
+  "median_rho": -1.0,
+  "min_rho": -1.0,
+  "max_rho": -0.942857142857143,
+  "groups_negative": 15,
+  "cells": 15,
+  "cells_negative": 15
+ },
+ "no_adaptation_D_global": {
+  "groups": 15,
+  "rows_per_group": 6.0,
+  "median_rho": -1.0,
+  "min_rho": -1.0,
+  "max_rho": -0.942857142857143,
+  "groups_negative": 15,
+  "cells": 15,
+  "cells_negative": 15
+ },
+ "adapted_D": {
+  "groups": 15,
+  "rows_per_group": 30.0,
+  "median_rho": -0.9272992494227719,
+  "min_rho": -0.9617012755019748,
+  "max_rho": -0.90761373758465,
+  "groups_negative": 15,
+  "cells": 15,
+  "cells_negative": 15
+ },
+ "adapted_D_within_budget": {
+  "groups": 45,
+  "rows_per_group": 10.0,
+  "median_rho": -0.620798009891897,
+  "min_rho": -0.9633072567288059,
+  "max_rho": -0.3109813909927431,
+  "groups_negative": 45,
+  "cells": 45,
+  "cells_negative": 45
+ },
+ "adapted_D_global": {
+  "groups": 15,
+  "rows_per_group": 30.0,
+  "median_rho": -0.9312112495257765,
+  "min_rho": -0.9526833566227232,
+  "max_rho": -0.8880233503127715,
+  "groups_negative": 15,
+  "cells": 15,
+  "cells_negative": 15
+ },
+ "adapted_D_global_within_budget": {
+  "groups": 45,
+  "rows_per_group": 10.0,
+  "median_rho": -0.5548883643203848,
+  "min_rho": -0.8776799450195786,
+  "max_rho": -0.11009225791186354,
+  "groups_negative": 45,
+  "cells": 45,
+  "cells_negative": 45
+ },
+ "adapted_excl_random_base_D": {
+  "groups": 15,
+  "rows_per_group": 27.0,
+  "median_rho": -0.9002143148135909,
+  "min_rho": -0.9474329398274888,
+  "max_rho": -0.8732053775000306,
+  "groups_negative": 15,
+  "cells": 15,
+  "cells_negative": 15
+ },
+ "adapted_excl_random_base_D_within_budget": {
+  "groups": 45,
+  "rows_per_group": 9.0,
+  "median_rho": -0.47679749327578785,
+  "min_rho": -0.9493755397084271,
+  "max_rho": -0.050421948408961074,
+  "groups_negative": 45,
+  "cells": 45,
+  "cells_negative": 45
+ },
+ "adapted_excl_random_base_D_global": {
+  "groups": 15,
+  "rows_per_group": 27.0,
+  "median_rho": -0.9055915811441884,
+  "min_rho": -0.93505540525282,
+  "max_rho": -0.8463187178709183,
+  "groups_negative": 15,
+  "cells": 15,
+  "cells_negative": 15
+ },
+ "adapted_excl_random_base_D_global_within_budget": {
+  "groups": 45,
+  "rows_per_group": 9.0,
+  "median_rho": -0.3865682711353683,
+  "min_rho": -0.8312310281002673,
+  "max_rho": 0.22785012953002254,
+  "groups_negative": 39,
+  "cells": 45,
+  "cells_negative": 39
+ }
+}

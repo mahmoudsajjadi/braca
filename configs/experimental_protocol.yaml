@@ -1,0 +1,224 @@
+# Frozen experimental protocol. Written 2026-11-30 BEFORE any new experiment was run.
+# Changes after this date must be logged in the "amendments" list with reason and date;
+# results produced under an earlier version keep their protocol_version tag.
+protocol_version: 1.0
+frozen_on: 2026-11-30
+
+general:
+  selection_rule: "All choices (base rank, adapter rank, split, sparsity, learning rate, epochs/early stopping) use training or validation data only. Each selected configuration is evaluated once on the test set."
+  replicates: "Seeds are independent replicates (new data partition, initialisation, operator draw). Hyperparameter candidates are never counted as replicates."
+  seeds_smoke: [0, 1, 2]
+  seeds_primary: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+  report: [mean, sd, t_ci95, per_seed_values, paired_differences, cohen_dz, wilcoxon_p, win_tie_loss]
+  no_exclusion: "No run is excluded. Failed runs are recorded with status=failed."
+
+synthetic_sensing:
+  defaults: {m: 64, n: 64, spectrum: exp, rstar: 3, task_strength: 0.2, alignment: random, operator: gaussian, N_multiple: 4, noise_level: 0.3}
+  definitions:
+    spectra: {exp: "10 * 0.92^(i-1)", poly: "10 / i", flat: "10 * (1 - 0.5 (i-1)/(p-1))", spiked: "[10,8,6,4] then 1"}
+    task: "Delta* = gamma * sigma_1(W0) * U diag(1, 0.8, 0.6) V^T"
+    alignment: {random: "Haar U, V", head: "U, V = top-3 singular vectors of W0", tail: "U, V = bottom-3 singular vectors of W0"}
+    N: "N_multiple * rstar * (m + n)"
+    noise: "y = A(W*) + xi, xi ~ N(0, s^2 I), s = noise_level * ||Delta*||_F / sqrt(N)"
+  budgets_K: [4, 8, 16, 24]
+  one_factor_at_a_time:
+    m_n: [[32, 32], [128, 128], [64, 32]]
+    spectrum: [poly, flat, spiked]
+    operator: [rademacher, entry, rank_one]
+    noise_level: [0.0, 0.1, 1.0]
+    N_multiple: [2, 8]
+    alignment: [head, tail]
+    task_strength: [0.05, 0.1, 0.4]
+  phase_diagram: {K: 16, task_strength: [0.025, 0.05, 0.1, 0.2, 0.4], noise_level: [0.0, 0.1, 0.3, 1.0, 3.0]}
+  estimator: "singular value projection, spectral init, unit step with backtracking, <=300 iterations"
+  selection_methods:
+    oracle_best: "min true error over splits (not available in practice; reference only)"
+    base_only: "r = 0"
+    adapter_only: "k = 0"
+    half_half: "r = K/2"
+    validation: "hold out 20% of measurements, fit every split on 80%, pick min held-out residual, refit on 100%"
+    braca: "split-half backprojection pilot; gains sigma_j(mean)^2 - ||diff/2||_op^2; merged-spectrum split"
+  metrics: [rel_error_total, task_error, premise_check_theoremA, regret_vs_oracle_best]
+
+rpca:
+  sizes: [50, 100]
+  rank_fracs: [0.02, 0.05, 0.08, 0.12, 0.16, 0.2, 0.25, 0.3]
+  sparsity_fracs: [0.01, 0.03, 0.05, 0.08, 0.12, 0.16, 0.2, 0.25]
+  trials_per_cell: 20
+  conditions:
+    - {support: random, coherence: random, noise: 0.0}
+    - {support: random, coherence: random, noise: 0.01}
+    - {support: column_block, coherence: random, noise: 0.0}
+    - {support: random, coherence: coherent, noise: 0.0}
+  success: "relative Frobenius error of L below 1e-2"
+  metrics: [success_rate, rel_err_L, rank_recovered, support_precision, support_recall]
+  iht_sensitivity: {size: 100, rank_frac: 0.05, true_sparsity: 0.05, assumed_sparsity_multipliers: [0.25, 0.5, 1, 2, 4], trials: 20}
+
+tabular:
+  datasets:
+    pima: {source: "OpenML 37 (diabetes) / identical pima.csv", target_site: "Age >= 40 (real covariate shift)", source_site: "Age < 40"}
+    wdbc: {source: "sklearn load_breast_cancer", target_site: "synthetic feature offset: shift ~ N(0, 1.2^2) per feature, times feature SD, seeded", label_noise_on_target_train_only: [0.0, 0.25]}
+  target_split: "stratified: test 40% (fixed per seed), validation 20%, adaptation-train pool 40%; local training sizes drawn from the pool"
+  local_train_sizes: {pima: [25, 50, 100], wdbc: [25, 50]}
+  normalisation: "StandardScaler fit on source-train only"
+  model: "MLP in -> 128 -> 128 -> 1, ReLU, trained on source-train with Adam(lr 1e-3, wd 1e-4), early stopping on source-validation (patience 20, max 300 epochs)"
+  compressible_layers: [fc1, fc2, fc3]
+  budgets_fraction_of_dense_weight_bytes: [0.15, 0.3, 0.5]
+  adaptation_training: "Adam, lr in {1e-3, 3e-3, 1e-2} chosen on validation AUC, early stopping on validation (patience 30, max 300 full-batch epochs), biases trainable for every method"
+  methods: [zero_shot_dense, zero_shot_compressed, full_ft_dense, lora_dense, svd_then_lora_r4, magnitude_then_lora_r4, uniform_half, validation_ratio, braca_greedy]
+  validation_ratio_grid: [0.0, 0.125, 0.25, 0.5, 0.75]
+  braca_pilot: "two full fine-tunes on disjoint halves of the local training set (lr 3e-3, 100 epochs); gains weighted by mean input energy per coordinate of each layer"
+  metric: "test AUC"
+
+cifar:
+  source_model: "ResNet-18 (CIFAR stem: 3x3 conv, no max-pool) trained from scratch on CIFAR-10 train (45k train / 5k val), SGD momentum 0.9, lr 0.1 cosine, wd 5e-4, 30 epochs, standard crop+flip; seed 0"
+  target: "CIFAR-10-C (Hendrycks & Dietterich 2019), severity 3 and 5, corruptions: gaussian_noise, defocus_blur, fog, jpeg_compression, contrast"
+  target_split: "images of the 10k CIFAR-10 test set split by index: 0-4999 adaptation pool, 5000-5999 validation, 6000-9999 test; same indices for all corruptions"
+  local_train_sizes: [1000, 5000]
+  compressible_layers: "all conv layers except the stem, plus fc"
+  budgets_fraction_of_dense_weight_bytes: [0.1, 0.2, 0.35]
+  seeds: [0, 1, 2]
+  metric: "top-1 accuracy on the test indices"
+
+memory:
+  report: [analytical_bytes_by_component, serialized_bytes, peak_cuda_inference, peak_cuda_training, latency_median_iqr]
+  latency: {warmup: 20, reps: 100, batch_sizes: [1, 64], threads_cpu: 1}
+
+amendments:
+  - date: 2026-12-05
+    version: "1.23"
+    before_v1_original_cap_results: true
+    change: "Repeat the 1.22 uniform and BRaCA policies at the exact 10% eligible cap from 1.19. Use the same dataset indices, model and tuning deadline as 1.22. Alternate policy execution order by seed and sample size."
+    reason: "Separate the checkpoint change from the storage-cap change needed to fit the dense 4-bit LoftQ comparison."
+  - date: 2026-12-05
+    version: "1.22"
+    before_v1_transfer_results: true
+    change: "Repeat the six CIFAR-100 transfer cells with TorchVision ResNet-50 IMAGENET1K_V1 (0676ba61), the same sampled data and eligible layers, a 15% eligible-byte cap and a common 120-second synchronized tuning deadline per policy. Count allocation, pilots, candidate training and validation, and exclude dataset preparation and final test evaluation. Only candidate checkpoints validated before the deadline can be selected. The uniform policy tries ratios 0, 1/8, 1/4 and 1/2. The third policy implements all four alternating LoftQ Algorithm 1 initialization steps with symmetric uniform row quantization, followed by adapter fine-tuning at the same model cap. Include a one-step ablation at identical ranks. Use the previous five-epoch schedule and fixed learning rate. Report all cells, timing, deadline misses, and storage."
+    reason: "Independent-checkpoint replication under elapsed-time limits and a direct iterative LoftQ comparison."
+  - date: 2026-12-05
+    version: "1.21"
+    before_any_packed_performance_results: true
+    change: "Use the verified ResNet-50 V2 NPZ from 1.18 to compare native CUDA packed int4 factors with the same decoded bf16 factors in ordinary convolutions. Measure end-to-end synchronized latency and peak PyTorch allocated GPU memory on RTX 4070 at batches 1 and 8. Use seeded synthetic 224-by-224 inputs, 10 warmups and 30 measurements. Verify logits within 5% relative L2 and profile both int4 factor kernel launches for each eligible convolution. Measure steady-state execution, excluding offline packing and checkpoint load."
+    reason: "Separate serialized storage from implementation-specific inference time and temporary memory."
+  - date: 2026-12-05
+    version: "1.20"
+    after_seeing_transfer_results: true
+    before_any_residual_comparator_result: true
+    change: "Augment the fixed CIFAR-100 transfer cells of amendment 1.19 with a dense quantized base and fp32 adapter. Apply a 10% per-tensor cap to each of the same eligible convolutions, choose the highest feasible precision from 4, 3, 2 bits, and fill remaining layer bytes with maximum feasible adapter rank. Compare zero-update initialization against a single truncated SVD of the quantization residual at identical ranks. Keep source, train/validation/test indices, optimizer, epoch selection and fixed tensors identical. Report both comparators in every cell as a follow-up. Compare adaptation not inference speed."
+    reason: "Test the contribution of residual initialization at equal storage in a real transfer task."
+  - date: 2026-12-05
+    version: "1.19"
+    before_any_cifar100_target_results: true
+    change: "Frozen transfer experiment: TorchVision ImageNet ResNet-50 V2 checkpoint with a newly initialized 100-class head, on clean CIFAR-100 fine labels. Source head initialization and training permutations use seeds 0, 1, 2. The resize and normalization are deterministic. Within each training class take a deterministic held-out validation set of 5 images shared across seeds, then draw 5 and 20 training images per class as nested subsets. Use the complete official test split. Resize to 64x64 and apply ImageNet normalization. Compress only the pointwise convolutions of layer4 (including the projection); count every other tensor under the same cap. Cap eligible weights at 10% of dense fp32 bytes, use 4-bit bases and fp32 adapters. Keep the existing BRaCA rule, covariance estimation, two half-data pilots, BatchNorm recalibration and best validation epoch. Fix 5 epochs and learning rate 1e-3, with pilot learning rate 1e-4. The validation sweep uses ratios 0, 1/8, 1/4, 1/2 and a prespecified reduced sweep uses only 0 and 1/4. BRaCA and the reduced sweep both process 2 full-data equivalents of training examples before validation epoch selection; report timing including SVD, plan and validation stages, plus accuracy of every candidate, so differences in flop count remain visible. Report all 6 seed and sample-size cells and per-plan byte accounting. Primary endpoint is mean test top-1 accuracy by local sample size against the reduced sweep."
+    reason: "Measure a new label-space task at matched training examples, adapter precision and storage, with full split response curves. Do not use these results to retune the policy."
+  - date: 2026-12-05
+    version: "1.18"
+    before_any_resnet50_weight_results: true
+    after_seeing_earlier_architectures: true
+    change: "Use the official TorchVision ResNet-50 IMAGENET1K_V2 checkpoint (resnet50-11ad3fa6.pth), every convolution tensor and per-layer caps at 5%, 10%, 20% and 35% of dense fp32 convolution storage. At each cap choose among 4-, 8- and 32-bit factors by minimum predicted squared error, breaking ties toward higher precision. Within each precision buy the highest rank that fits. Report 4-bit and 8-bit crossover signs against fp32, aggregate relative Frobenius errors for each candidate, predicted rule and oracle, and a one-step dense uniformly quantized plus truncated residual SVD comparison. Its base uses the highest feasible precision from 4, 3 and 2 bits, with remaining bytes used for fp32 residual factors. Compare only where the dense base fits. Serialize uniform 4-bit factors at the 10% cap plus all other state tensors in an uncompressed NPZ and verify the packed payload, file size and round trip. No downstream task, training or calibration data."
+    reason: "Test transfer of the frozen weight-error model on an independently pretrained checkpoint. Preserve a distinction between this test and the exploratory adaptation benchmarks."
+  - date: 2026-12-04
+    version: "1.17"
+    after_seeing_results: true
+    before_independent_noise_draws: true
+    change: "Use experiments/sure_independent_regret.py with an independent seed. Fixed synthetic 32 by 24 target matrices, rank-3 updates, rank budget 8, exponential and polynomial spectra, strengths 0.1 and 0.3, relative noise levels 0.03, 0.1, 0.3, 1 and 3. Select the best fixed split from 128 calibration draws. Evaluate fixed, realized-best, known-noise SURE, estimated-noise SURE and base-only on 128 fresh draws per setting. Use squared Frobenius error normalized by the squared target norm and report mean paired gains and regret tails."
+    reason: "Distinguish expected fixed allocation from realized oracle comparisons and investigate adapter benefit in a controlled independent-draw experiment."
+  - date: 2026-12-04
+    version: "1.15"
+    after_seeing_results: true
+    before_any_run_for_this_amendment: true
+    change: "Compare the 4-bit validation split and magnitude plus rank-4 LoRA at 8% and 10% storage with 250 local CIFAR-10-C images (experiments/cifar_matched_extension.py --cohort scarce). Use seeds 0 to 2, five corruptions, the nested 250-image subset, caps and evaluation split used in amendments 1.8 and 1.11. Use the allocation rules, lr grid and precision of amendment 1.12. Tunable settings use validation only. Report paired effects and descriptive intervals relative to 4-bit BRaCA from amendment 1.11."
+    reason: "Compare the allocation rules at matched precision when the local sample is smaller."
+  - date: 2026-12-04
+    version: "1.16"
+    after_seeing_results: true
+    before_any_run_for_this_amendment: true
+    change: "Extend the two 4-bit matched baselines to 12.5% and 20% CIFAR-10-C storage with 1,000 local images (experiments/cifar_matched_extension.py --cohort higher). Use the same 15 cells, caps and train/validation/evaluation protocol as amendments 1.7 and 1.9. Keep the allocation rules and ratio grid from amendment 1.12. Report descriptive paired comparisons across every specified cell."
+    reason: "Test whether the precision matched observation extends to larger storage caps for which 4-bit BRaCA runs already exist."
+  - date: 2026-12-04
+    version: "1.14"
+    after_seeing_results: true
+    before_any_speech_qbase_run: true
+    change: "Add validation_ratio_q4 and magnitude_q4_lora_r4 to all 15 Speech Commands cells at 10, 20 and 35% (experiments/speech_qbaselines.py). Use the source checkpoint, 1,000 local clips, five noises at 0 dB, speaker splits, seeds 0 to 2, 20 epochs, learning rate grid, domain preprocessing and byte caps of amendments 1.5 and 1.10. Use amendment 1.12 allocation and packed accounting, including the same ratio grid and fp32 adapter factors. Select ratios, learning rates and epochs on validation only. Evaluate the chosen checkpoint on test once. Resume by complete cell. Compare paired test accuracy and exact byte caps. Report descriptive paired intervals and exact wins, ties and losses. Treat differences within 0.5 accuracy points as a descriptive band, with no equivalence claim."
+    reason: "Close the equal precision comparison gap in the speech benchmark. The existing fp32 and 4-bit BRaCA outcomes motivated this amendment."
+  - date: 2026-12-04
+    version: "1.13"
+    after_seeing_results: true
+    before_any_vit_run: true
+    change: "Added a compact vision transformer benchmark (src/braca/models.ViTTiny, experiments/vit_source.py, vit_adapt.py; results/vit/). Model: ViT-Tiny shape (width 192, depth 12, 3 heads, MLP ratio 4, 4x4 patches, class token, learned positions, pre-norm), trained from scratch on the CIFAR-10 45k/5k split of the ResNet-18 source (seed 0): AdamW lr 1e-3, weight decay 0.05 (not on norms, biases, class token, positions), batch 256, 5-epoch linear warm-up then cosine decay, 100 epochs, label smoothing 0.1, crop+flip, bf16; best validation epoch kept. The Q/K/V, attention-output and two MLP linear maps of every block (48 bias-free layers, written as 1x1 convolutions so the budgeted layers apply unchanged) are compressible; patch embedding, class token, positions, LayerNorms and head are fixed storage, and LayerNorms and head train as BatchNorm and fc do for ResNet-18 (no BN recalibration exists). Cells, data indices, seeds, epochs, lr grids, validation-only selection and the cap formula are those of the ResNet-18 study; budgets 5, 8, 10 and 20%. Methods: braca_wrel, braca_quant (4 bits, amendment 1.9 rule), quant_then_lora_r4 (largest of 8/4/3/2 bits that fits, else infeasible), magnitude_then_lora_r4, validation_ratio; references zero_shot_dense and full_ft_dense; in a second group the 4-bit baselines of amendment 1.12."
+    reason: "Reviewer comment R1-10 (no transformer benchmark). Written before the transformer was trained or adapted; added after the convolutional results were seen."
+  - date: 2026-12-04
+    version: "1.12"
+    after_seeing_results: true
+    change: "Added the validation-selected split and magnitude pruning with LoRA with a 4-bit frozen base (methods validation_ratio_q4, magnitude_q4_lora_r4; src/braca/qbraca.py, experiments/cifar_qbaselines.py; results/cifar/qbase/) on the 15 CIFAR-10-C cells at 5, 8 and 10% with the unchanged caps. validation_ratio_q4: the uniform-rank rule of protocol 1.2 with q-bit base units (ceil(q(m+n)/8)+8 bytes) or a dense q-bit base (ceil(qmn/8)+4m) when cheaper, adapter share rho in {0, 1/8, 1/4, 1/2} chosen on validation accuracy, base factors fake-quantized as in amendment 1.9. magnitude_q4_lora_r4: fp32 rank-4 LoRA in every layer; each layer's base allotment is its base bytes in the 4-bit compress-then-adapt plan (base-only greedy with the protocol 1.2 gains and 4-bit costs after reserving the adapters); the largest-magnitude entries that fit are kept and charged packed 4-bit values, indices (cheapest of CSR, COO and bitmap with the narrowest index type) and one fp32 scale per output row (an empty layer costs nothing), and are fake-quantized per row. Gains, data indices, seeds, epochs, lr grid, BN recalibration and validation-only selection are those of protocol 1.2; the fp32 plans of these baselines were checked to be reproduced exactly by the same code before the runs."
+    reason: "Owner request (anticipated reviewer objection): compare BRaCA's 4-bit base with baselines whose bases are also stored at 4 bits. Chosen after the amendment 1.9-1.11 results were seen; reported as added baselines."
+  - date: 2026-12-04
+    version: "1.11"
+    after_seeing_results: true
+    change: "Added braca_quant (4 bits, the bit width fixed by amendment 1.9) on the 15 CIFAR-10-C cells with 250 local images (the n_loc = 250 subset of amendment 1.8) at 5, 8 and 10% with the unchanged caps (experiments/cifar_qbraca.py --bench cifar --n_loc 250 --fracs 0.05,0.08,0.1 --tag qbraca_n250; results/cifar/qbraca_n250/). All other settings as in amendments 1.8 and 1.9. The other methods were run at n_loc = 250 only at 8 and 10% (amendment 1.8); at 5% braca_quant is compared with its own n_loc = 1000 run only."
+    reason: "Owner request: evaluate the quantized-base variant under scarce local data. Chosen after the amendment 1.8 and 1.9 results were seen; reported as an added method."
+  - date: 2026-12-04
+    version: "1.10"
+    after_seeing_results: true
+    change: "Added braca_quant (4 bits, fixed by amendment 1.9) on the 15 Speech Commands cells (5 noises x seeds 0-2, 0 dB, 1,000 local clips) at 10, 20 and 35% with the unchanged caps (experiments/cifar_qbraca.py --bench speech --fracs 0.1,0.2,0.35; results/speech/qbraca/). Data, splits, model, augmentation, gains, epochs, lr grid, BN recalibration and selection are those of protocol 1.5; only the base storage follows amendment 1.9."
+    reason: "Owner request: evaluate the quantized-base variant on both benchmarks. Chosen after the protocol 1.5 and amendment 1.9 results were seen; reported as an added method."
+  - date: 2026-12-04
+    version: 1.9
+    after_seeing_results: true
+    change: "Added BRaCA with a quantized frozen base (method braca_quant; src/braca/qbraca.py, experiments/cifar_qbraca.py; results/cifar/qbraca/) on the 15 CIFAR-10-C cells at 5, 8, 10, 12.5 and 20% with the unchanged byte caps. The BRaCA gains, data indices, seeds, epochs, lr grid, BN recalibration and validation-only selection are those of protocol 1.3. Only the base storage changes: each low-rank base unit is stored as int-q entries of one column of U and one row of V plus one fp32 scale for each (ceil((m+n)q/8)+8 bytes); a layer may switch to a dense int-q base with per-row fp32 scales (ceil(mnq/8)+4m bytes), as in quant_then_lora_r4; adapters stay fp32. The greedy gain-per-byte rule runs with these costs. Base factors are fake-quantized (symmetric round-to-nearest). The bit width q in {8, 4} was fixed before these runs by the rule: the larger mean test accuracy of a seed-0 diagnostic over the 5 corruptions and the 8, 10, 12.5 and 20% budgets (results/cifar/quantized_braca_diag/, identical code path). Seed-0 rows at 8-20% are taken from that diagnostic (reused_from_diag=True); seed 0 at 5% and seeds 1-2 are new runs. fp32 BRaCA and all other results are unchanged; braca_quant is reported as an added method next to fp32 BRaCA and the quantized base + LoRA."
+    reason: "Owner request after the seed-0 diagnostic: test whether quantizing BRaCA's own base, rather than only the baseline's, changes the budget ranges in which each method leads. Chosen after all fp32 results were seen; reported as an added method, not a pre-specified test."
+  - date: 2026-12-03
+    version: 1.8
+    after_seeing_results: true
+    change: "Scarce local data: n_loc = 250 at the 8% and 10% budgets on the same 15 CIFAR-10-C cells (experiments/cifar_budget5.py --n_loc 250 --frac 0.08 --tag n250_b08 and --frac 0.10 --tag n250_b10; results/cifar/n250_b08/, n250_b10/). Code, methods, seeds, epochs (20), lr grid, probes, BN recalibration, validation and test sets and validation-only selection are those of amendments 1.6-1.7; the 250 adaptation images are the first 250 of the same seeded permutation, so each n = 250 set is a subset of the n = 1000 set of its cell. quant_then_lora_r4 uses the largest bit width that fits (2 bits at both budgets). Reported: accuracies, BRaCA-minus-method paired differences, and the paired change of each margin from n = 1000 to n = 250 in the same cells. The n = 1000 results and pooled statistics are unchanged."
+    reason: "Owner request to test the sample-size dependence predicted by the analysis (a smaller sample raises the estimation cost of the adapter, favouring more base rank). Chosen after the n = 1000 results were seen; reported as an added check, not as a pre-specified test."
+  - date: 2026-12-03
+    version: 1.7
+    after_seeing_results: true
+    change: "Added 8% and 12.5% storage budgets on the same 15 CIFAR-10-C cells (experiments/cifar_budget5.py --frac 0.08 --tag b08 and --frac 0.125 --tag b125; results/cifar/b08/, b125/). Code, methods, data indices, seeds, epochs, lr grid, probes, BN recalibration and validation-only selection are exactly those of amendment 1.6. quant_then_lora_r4 uses the largest bit width in {8, 4, 3, 2} whose rank-4 adapter model fits the cap, the rule of the main run (2 bits at 8%, 3 bits at 12.5%); it was not forced to 2 bits. The 4-bit model needs 5.98 MiB and the 2-bit model 3.32 MiB, so caps between these allow only a sub-4-bit quantized base. The 5/10/20/35% results and pooled statistics are unchanged; 8% and 12.5% are reported separately. The 8% run stopped once on a CUDA out-of-memory error in its sixth cell (log kept as results/cifar/b08/run_attempt1_oom.log) and was resumed with the same code, skipping the five completed cells; the meta file wall_seconds covers only the resumed part."
+    reason: "Owner request to map the budget range in which a quantized base must use fewer than 4 bits. Chosen after the 5/10/20/35% results were seen; reported as added budget points, not as pre-specified tests."
+  - date: 2026-12-03
+    version: 1.6
+    after_seeing_results: true
+    change: "Added a 5% storage budget on the same 15 CIFAR-10-C cells (experiments/cifar_budget5.py; results/cifar/b05/). Methods: braca_wrel, validation_ratio, uniform_half, magnitude_then_lora_r4, svd_then_lora_r4, adalora, zero_shot_compressed, zero_shot_compressed_wrel, run through the unchanged code paths of protocols 1.2-1.4 (same data indices, seeds, epochs, lr grid, probes, BN recalibration, validation-only selection). quant_then_lora_r4 is run only if a rank-4 adapter on a quantized base fits the cap at 8, 4, 3 or 2 bits; otherwise it is recorded as infeasible in the meta file. Budget-independent references (full fine-tuning, dense LoRA, BN recalibration) are those of the main run. The 10/20/35% results and their pooled statistics are unchanged; 5% results are reported separately. The run was launched with the label protocol_version 1.5 in its meta file, a numbering slip corrected to 1.6 after the run (no other change)."
+    reason: "Owner request to test a tighter budget. Chosen after the 10/20/35% results were seen; reported as an added budget point, not as a pre-specified test."
+  - date: 2026-12-02
+    version: 1.5
+    before_any_speech_run: true
+    change: "Added a keyword-spotting benchmark (experiments/speech_common.py, speech_source.py, speech_adapt.py). Data: Google Speech Commands v0.02 (Warden 2018, CC BY 4.0; archive SHA-256 af14739e...ff58, equal to torchaudio's record), 35 words, official file lists. Features: 40 log-mel bands, 25 ms Hann window, 10 ms hop, 512-point FFT, 101 frames; per-band mean/SD from the clean source training clips. Source model: 7-layer CNN (stem 3x3 conv 1->64, six 3x3 convs 64-64 | 128-128 | 256-256 with BN, ReLU, 2x2 max-pool after each pair, global average pool, fc 35), trained on the training list minus 5% of its speakers (crc32(speaker) mod 20 = 0, used for epoch selection), SGD Nesterov 0.9, one-cycle peak lr 0.1, wd 5e-4, batch 256, 30 epochs, random time shift up to 10 frames, bf16; seed 0. Target shift: additive background noise from the dataset's own _background_noise_ recordings at 0 dB SNR (signal power over the clip's own samples), five noises: white_noise, pink_noise, running_tap, exercise_bike, doing_the_dishes (dude_miaowing excluded before any run because it contains human vocalisation, a different kind of shift). Noise segments for adaptation and validation clips come from the first half of each recording and for test clips from the second half; offsets are fixed per corruption (seeded by the noise index), so the corrupted data set is the same for every method and seed. Target split: official validation-list speakers with crc32(speaker) mod 5 = 0 form the target validation set, the remaining validation-list speakers the adaptation pool (n_loc = 1000 drawn per seed); test = the full official testing list. All speakers in source, adaptation, validation and test sets are disjoint. Adaptation: identical to CIFAR (same methods incl. braca_wrel and adalora, budgets 0.1/0.2/0.35, lr grids, 20 epochs, batch 128, BN recalibration on the local clips, validation-only selection), with time shift instead of crop+flip; seeds 0-2."
+    reason: "Reviewer comment R1-10 (no signal-processing workload beyond images). Option B of private/SPEECH_BENCHMARK_FEASIBILITY.md. Written before any speech model was trained or any speech result was seen."
+  - date: 2026-12-02
+    version: 1.4
+    after_seeing_results: true
+    before_any_adalora_run: true
+    change: "Added AdaLoRA baseline (Zhang et al. 2023) on the same CIFAR-10-C cells (experiments/cifar_adalora.py, src/braca/adalora.py). Base = the svd_then_lora_r4 base plan (energy-greedy truncated SVD with a rank-4 reserve per layer). Adapter = P diag(lambda) Q per conv, r0 = 6 triplets per layer, P,Q ~ N(0, 0.02^2), lambda = 0; orthogonality penalty weight 0.1; importance = EMA(|p*grad|) x EMA(uncertainty), beta1 = beta2 = 0.85; cubic budget schedule with t_init = 10% and t_final = 30% of steps, pruning every step. The budget is in bytes: final kept triplets (out+n+1 values each) may not exceed the rank-4 reserve, so total storage <= budget. Same lr grid {3e-4, 1e-3}, epochs, BN recalibration, data indices and seeds; best validation epoch selected only among epochs with the final budget enforced. PEFT's AdaLoRA does not support Conv2d, hence the own implementation (unit-tested)."
+    reason: "Reviewer comment R2-5 (AdaLoRA not compared). Written before any AdaLoRA result was seen; the hyperparameters are the reference implementation's defaults scaled to the step count, not tuned."
+  - date: 2026-11-30
+    version: 1.3
+    after_seeing_results: true
+    change: "New BRaCA variant braca_wrel (activation-aware): base gain of unit i in layer l = sigma_i(W_l S_l)^2 / ||W_l S_l||_F^2 with S_l = C_l^{1/2}, C_l the input (patch) covariance on 256 unlabeled local images; adapter gain = SURE decrease of (Dbar_l S_l) with sigma^2 = mean((N_l S_l)^2), divided by ||W_l S_l||_F^2, cumulative minimum; min base rank 1; base compressor unchanged (plain truncated SVD) for all methods. Also reported: zero_shot_compressed_wrel (same base plan, no training)."
+    reason: "Protocol 1.2 CIFAR cell (gaussian_noise, seed 0) showed the energy gain s_l*sigma^2 starving deep layers at the 10% budget (BRaCA 0.35 vs validation-selected ratio 0.69). The replacement gain was chosen on SOURCE-DOMAIN data only (5,000 held-out CIFAR-10 training images; results/cifar/gain_dev.json: compressed accuracy at 10% budget 0.18 energy, 0.20 relative, 0.85 whitened, 0.88 whitened-relative, 0.86 uniform). Evaluated on all CIFAR-10-C cells in a separate paired run (results/cifar/v13/); protocol-1.2 BRaCA results are reported unchanged. The (gaussian_noise, seed 0) cell informed the decision and is flagged in analyses."
+  - date: 2026-11-30
+    version: 1.2
+    after_seeing_results: false
+    change: "Owner addenda II/III: added methods to tabular and CIFAR runs (before they were run): braca_sure (greedy with SURE-based adapter gains from split-half pilots; entrywise noise variance = mean((D1-D2)/2)^2), random_base_control (braca_sure plan, pretrained singular values with random singular vectors), trainable_rankK (all factors of the base-only plan trainable, initialised at the truncated SVD, same storage), quant_then_lora_r4 (per-row symmetric round-to-nearest base at the largest of 8/4/3/2 bits that fits, plus LoRA r=4). Added direct-observation denoising study (experiments/denoising.py) for SURE split selection."
+  - date: 2026-11-30
+    version: 1.1
+    after_seeing_results: true
+    change: "All greedy-based allocations (BRaCA, compressed zero-shot, SVD-then-LoRA, magnitude-then-LoRA) keep base rank >= 1 in every compressible layer."
+    reason: "Protocol 1.0 tabular run: in 3/10 WDBC seeds at budget 0.15 the greedy rule gave fc2 base rank 0, so the network output was constant (AUC 0.5). Weight-space gains do not capture that a zero-rank layer breaks the composition. The 1.0 results are kept in results/tabular/main_v1_0_no_min_rank and reported as a failure case."
+  - date: 2026-11-30
+    before_any_tabular_run: true
+    change: "pima local_train_sizes [25, 50, 100] -> [25, 50, 83]; Age>=40 gives 207 target records, so the 40% adaptation pool holds 83 (100 infeasible)."
+  - date: 2026-11-30
+    before_any_tabular_run: true
+    change: "wdbc target site = 200 records drawn per seed (stratified), remaining 369 are the source; label noise applied to local train and validation labels, never to test labels."
+  - date: 2026-11-30
+    before_any_tabular_run: true
+    change: "CIFAR source schedule: one-cycle (15% warm-up, cosine annealing, peak lr 0.1), Nesterov momentum, bf16 autocast; set before the first source-training run."
+  - date: 2026-11-30
+    before_any_cifar_adaptation_run: true
+    change: "CIFAR adaptation details: Adam with cosine decay; lr grid {3e-4, 1e-3} (adapters, BN affine, fc) and {1e-4, 3e-4} (full fine-tuning); 20 epochs for n_loc=1000, 8 for 5000; batch 128 with crop+flip; best validation epoch kept. BatchNorm running statistics of every model are recalibrated on the unlabeled local training images before adaptation (also reported as a no-training baseline, bn_recal_dense). Stem conv, all BN parameters/statistics and fc are charged to every budget. Validation ratio grid {0, 0.125, 0.25, 0.5}. Probe fine-tunes for BRaCA use lr 1e-4 on each half for the same number of epochs."
+  - date: 2026-11-30
+    before_any_tabular_run: true
+    change: "Output layer fc3 (1 x 128) is cheaper to store densely than at any rank; for every method it is kept dense and trainable, its 128 values and all biases are charged to the budget, and allocation covers fc1 and fc2."

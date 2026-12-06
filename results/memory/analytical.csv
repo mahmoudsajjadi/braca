@@ -1,0 +1,8 @@
+representation,budget_frac,stored_bytes,fixed_bytes,base_values,base_indices_and_metadata,adapter_values,adam_training_state_bytes
+dense,,44772648,,,,,
+low-rank base + adapter,0.1,4532520,104232.0,3285504.0,0.0,1142784.0,4960416.0
+magnitude base + LoRA r=4,0.1,4567070,104232.0,3400948.0,490498.0,571392.0,2674848.0
+low-rank base + adapter,0.2,8958248,104232.0,6568448.0,0.0,2285568.0,9531552.0
+magnitude base + LoRA r=4,0.2,9027618,104232.0,7532108.0,819886.0,571392.0,2674848.0
+low-rank base + adapter,0.35,15669288,104232.0,11565312.0,0.0,3999744.0,16388256.0
+magnitude base + LoRA r=4,0.35,15722276,104232.0,13871100.0,1175552.0,571392.0,2674848.0

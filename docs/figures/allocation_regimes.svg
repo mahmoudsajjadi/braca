@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 275" font-family="system-ui,sans-serif">
+<title>Illustrative allocation regimes</title>
+<desc>Three conceptual storage allocation regions over adaptation data and estimation noise.</desc>
+<rect width="340" height="275" fill="#fff"/>
+<rect x="54" y="18" width="264" height="211" rx="3" fill="#dbe8f2"/>
+<path d="M54 135 C120 123 167 92 208 18 H318 V229 H54 Z" fill="#e6c78c"/>
+<path d="M54 201 C143 193 224 142 278 18 H318 V229 H54 Z" fill="#93c6b5"/>
+<path d="M54 135 C120 123 167 92 208 18 M54 201 C143 193 224 142 278 18"
+      stroke="#405b6b" stroke-width="1.5" stroke-dasharray="5 4" fill="none"/>
+<path d="M54 18 V229 H318" stroke="#182736" stroke-width="1.4" fill="none"/>
+<g fill="#182736" text-anchor="middle" font-size="12">
+<text x="121" y="58" font-weight="600">Base dominant</text>
+<text x="174" y="146" font-weight="600">Hybrid</text>
+<text x="257" y="202" font-weight="600">Adapter dominant</text>
+<text x="186" y="267">Effective adaptation data</text>
+<text x="61" y="246" text-anchor="start" font-size="10">Limited</text>
+<text x="318" y="246" text-anchor="end" font-size="10">Abundant</text>
+<text transform="translate(14 125) rotate(-90)">Estimation noise</text>
+<text x="45" y="24" text-anchor="end" font-size="10">High</text>
+<text x="45" y="228" text-anchor="end" font-size="10">Low</text>
+</g></svg>

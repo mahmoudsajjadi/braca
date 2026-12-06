@@ -1,0 +1,14 @@
+{
+ "plan_changed_frac":{
+  "energy":0.5833333333,
+  "wrel":0.4666666667
+ },
+ "mean_abs_auc_change":{
+  "energy":0.0129470284,
+  "wrel":0.0087821705
+ },
+ "max_output_change":{
+  "energy":0.0000076294,
+  "wrel":0.0000076294
+ }
+}

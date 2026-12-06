@@ -1,0 +1,11 @@
+{
+  "seed": 20261205,
+  "trials": 10000,
+  "joint_event_count": 9954,
+  "all_conclusions_on_joint_event": true,
+  "reuse_counterexample": true,
+  "sharpness_and_zero_example": [
+    4.0,
+    0.0
+  ]
+}

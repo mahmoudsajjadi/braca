@@ -1,0 +1,26 @@
+{
+ "wall_seconds": 206.49773454666138,
+ "epochs": 2,
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 4070",
+ "budgets": [
+  0.1,
+  0.2,
+  0.35
+ ],
+ "ratios": [
+  0.0,
+  0.125,
+  0.25,
+  0.5
+ ],
+ "lr_adapt": [
+  0.0003,
+  0.001
+ ],
+ "lr_full": [
+  0.0001,
+  0.0003
+ ],
+ "protocol_version": 1.2
+}

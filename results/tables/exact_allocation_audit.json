@@ -1,0 +1,2408 @@
+{
+  "seed": 20261204,
+  "cases": [
+    {
+      "run": 0,
+      "bits": 2,
+      "cap": 38,
+      "score_greedy": 8.387208010231387,
+      "score_exact": 8.387208010231387,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 0,
+      "bits": 4,
+      "cap": 58,
+      "score_greedy": 10.445593540334102,
+      "score_exact": 10.445593540334102,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 0,
+      "bits": 8,
+      "cap": 131,
+      "score_greedy": 15.287509461705518,
+      "score_exact": 16.892215541608525,
+      "relative_gap": 0.09499677978595118
+    },
+    {
+      "run": 1,
+      "bits": 2,
+      "cap": 74,
+      "score_greedy": 12.97639332157918,
+      "score_exact": 12.97639332157918,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 1,
+      "bits": 4,
+      "cap": 111,
+      "score_greedy": 13.30084353628736,
+      "score_exact": 16.17587688786715,
+      "relative_gap": 0.17773585762984098
+    },
+    {
+      "run": 1,
+      "bits": 8,
+      "cap": 217,
+      "score_greedy": 19.79317077013792,
+      "score_exact": 21.144478907809294,
+      "relative_gap": 0.06390832063363337
+    },
+    {
+      "run": 2,
+      "bits": 2,
+      "cap": 166,
+      "score_greedy": 19.14671868908601,
+      "score_exact": 20.24868373910889,
+      "relative_gap": 0.054421564592591905
+    },
+    {
+      "run": 2,
+      "bits": 4,
+      "cap": 318,
+      "score_greedy": 24.610845811705154,
+      "score_exact": 24.610845811705154,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 2,
+      "bits": 8,
+      "cap": 126,
+      "score_greedy": 12.478489963037775,
+      "score_exact": 12.478489963037775,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 3,
+      "bits": 2,
+      "cap": 172,
+      "score_greedy": 20.70816485586919,
+      "score_exact": 21.68407032137669,
+      "relative_gap": 0.045005640133228594
+    },
+    {
+      "run": 3,
+      "bits": 4,
+      "cap": 212,
+      "score_greedy": 20.70816485586919,
+      "score_exact": 21.68407032137669,
+      "relative_gap": 0.045005640133228594
+    },
+    {
+      "run": 3,
+      "bits": 8,
+      "cap": 365,
+      "score_greedy": 23.406687833997218,
+      "score_exact": 24.43300578735257,
+      "relative_gap": 0.04200539067062362
+    },
+    {
+      "run": 4,
+      "bits": 2,
+      "cap": 247,
+      "score_greedy": 25.121816499103694,
+      "score_exact": 25.121816499103694,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 4,
+      "bits": 4,
+      "cap": 284,
+      "score_greedy": 25.121816499103694,
+      "score_exact": 25.121816499103694,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 4,
+      "bits": 8,
+      "cap": 187,
+      "score_greedy": 18.768362836635205,
+      "score_exact": 18.768362836635205,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 5,
+      "bits": 2,
+      "cap": 178,
+      "score_greedy": 26.116828544820567,
+      "score_exact": 26.116828544820567,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 5,
+      "bits": 4,
+      "cap": 272,
+      "score_greedy": 29.28701664003831,
+      "score_exact": 29.287016640038313,
+      "relative_gap": 1.2130677980848285e-16
+    },
+    {
+      "run": 5,
+      "bits": 8,
+      "cap": 163,
+      "score_greedy": 18.608406747283013,
+      "score_exact": 21.480665560834915,
+      "relative_gap": 0.13371367872273052
+    },
+    {
+      "run": 6,
+      "bits": 2,
+      "cap": 164,
+      "score_greedy": 23.21623948455804,
+      "score_exact": 25.32665517783234,
+      "relative_gap": 0.08332784880024274
+    },
+    {
+      "run": 6,
+      "bits": 4,
+      "cap": 272,
+      "score_greedy": 28.06674984494687,
+      "score_exact": 28.06674984494687,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 6,
+      "bits": 8,
+      "cap": 158,
+      "score_greedy": 17.4316712211088,
+      "score_exact": 17.4316712211088,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 7,
+      "bits": 2,
+      "cap": 76,
+      "score_greedy": 18.873586679477526,
+      "score_exact": 18.873586679477526,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 7,
+      "bits": 4,
+      "cap": 211,
+      "score_greedy": 30.696381596335165,
+      "score_exact": 31.627851650146873,
+      "relative_gap": 0.02945094292572295
+    },
+    {
+      "run": 7,
+      "bits": 8,
+      "cap": 176,
+      "score_greedy": 20.285590219537067,
+      "score_exact": 22.18950724531314,
+      "relative_gap": 0.08580258248764037
+    },
+    {
+      "run": 8,
+      "bits": 2,
+      "cap": 116,
+      "score_greedy": 16.349681359335946,
+      "score_exact": 17.240963074632926,
+      "relative_gap": 0.05169558750510555
+    },
+    {
+      "run": 8,
+      "bits": 4,
+      "cap": 314,
+      "score_greedy": 27.122248490909044,
+      "score_exact": 27.12224849090904,
+      "relative_gap": -1.3098890676380743e-16
+    },
+    {
+      "run": 8,
+      "bits": 8,
+      "cap": 153,
+      "score_greedy": 13.834468669693168,
+      "score_exact": 13.834468669693166,
+      "relative_gap": -1.2840079961232427e-16
+    },
+    {
+      "run": 9,
+      "bits": 2,
+      "cap": 50,
+      "score_greedy": 4.691781339679698,
+      "score_exact": 4.7246947074443275,
+      "relative_gap": 0.006966242223602337
+    },
+    {
+      "run": 9,
+      "bits": 4,
+      "cap": 62,
+      "score_greedy": 4.691781339679698,
+      "score_exact": 4.7246947074443275,
+      "relative_gap": 0.006966242223602337
+    },
+    {
+      "run": 9,
+      "bits": 8,
+      "cap": 207,
+      "score_greedy": 10.835655976909624,
+      "score_exact": 11.483292069105802,
+      "relative_gap": 0.056398120704301585
+    },
+    {
+      "run": 10,
+      "bits": 2,
+      "cap": 103,
+      "score_greedy": 19.965133904694195,
+      "score_exact": 19.965133904694195,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 10,
+      "bits": 4,
+      "cap": 140,
+      "score_greedy": 19.229664714003828,
+      "score_exact": 20.786746061283896,
+      "relative_gap": 0.07490741180411066
+    },
+    {
+      "run": 10,
+      "bits": 8,
+      "cap": 115,
+      "score_greedy": 15.57422792343721,
+      "score_exact": 15.57422792343721,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 11,
+      "bits": 2,
+      "cap": 121,
+      "score_greedy": 24.65106790361639,
+      "score_exact": 24.651067903616386,
+      "relative_gap": -1.4412007190484867e-16
+    },
+    {
+      "run": 11,
+      "bits": 4,
+      "cap": 101,
+      "score_greedy": 18.548215206190076,
+      "score_exact": 18.729794471739517,
+      "relative_gap": 0.00969467475061819
+    },
+    {
+      "run": 11,
+      "bits": 8,
+      "cap": 118,
+      "score_greedy": 15.68644678668761,
+      "score_exact": 16.877305220745384,
+      "relative_gap": 0.07055974982273745
+    },
+    {
+      "run": 12,
+      "bits": 2,
+      "cap": 259,
+      "score_greedy": 22.84241207630359,
+      "score_exact": 22.84241207630359,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 12,
+      "bits": 4,
+      "cap": 264,
+      "score_greedy": 20.404467422505505,
+      "score_exact": 21.348569022759996,
+      "relative_gap": 0.04422317951371691
+    },
+    {
+      "run": 12,
+      "bits": 8,
+      "cap": 178,
+      "score_greedy": 14.262297068429502,
+      "score_exact": 15.585909096569475,
+      "relative_gap": 0.08492363325994924
+    },
+    {
+      "run": 13,
+      "bits": 2,
+      "cap": 221,
+      "score_greedy": 26.886218979447378,
+      "score_exact": 26.886218979447378,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 13,
+      "bits": 4,
+      "cap": 58,
+      "score_greedy": 13.736288974621989,
+      "score_exact": 13.736288974621987,
+      "relative_gap": -1.293185403045974e-16
+    },
+    {
+      "run": 13,
+      "bits": 8,
+      "cap": 231,
+      "score_greedy": 25.24043310942808,
+      "score_exact": 25.24043310942808,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 14,
+      "bits": 2,
+      "cap": 273,
+      "score_greedy": 28.097110629777347,
+      "score_exact": 28.097110629777344,
+      "relative_gap": -1.264440933309111e-16
+    },
+    {
+      "run": 14,
+      "bits": 4,
+      "cap": 247,
+      "score_greedy": 25.383776671825487,
+      "score_exact": 25.622386413129142,
+      "relative_gap": 0.009312549481393716
+    },
+    {
+      "run": 14,
+      "bits": 8,
+      "cap": 198,
+      "score_greedy": 17.345330374057852,
+      "score_exact": 18.671300619214136,
+      "relative_gap": 0.07101649061296586
+    },
+    {
+      "run": 15,
+      "bits": 2,
+      "cap": 104,
+      "score_greedy": 17.401923853255713,
+      "score_exact": 17.60389328069913,
+      "relative_gap": 0.01147299771834306
+    },
+    {
+      "run": 15,
+      "bits": 4,
+      "cap": 251,
+      "score_greedy": 22.037970574443506,
+      "score_exact": 22.037970574443506,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 15,
+      "bits": 8,
+      "cap": 331,
+      "score_greedy": 22.037970574443506,
+      "score_exact": 22.037970574443506,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 16,
+      "bits": 2,
+      "cap": 106,
+      "score_greedy": 17.425297648874633,
+      "score_exact": 19.065464702331454,
+      "relative_gap": 0.08602817078233872
+    },
+    {
+      "run": 16,
+      "bits": 4,
+      "cap": 281,
+      "score_greedy": 25.240853183130774,
+      "score_exact": 25.240853183130774,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 16,
+      "bits": 8,
+      "cap": 88,
+      "score_greedy": 8.531704225273337,
+      "score_exact": 8.531704225273337,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 17,
+      "bits": 2,
+      "cap": 189,
+      "score_greedy": 29.850053393928818,
+      "score_exact": 29.850053393928818,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 17,
+      "bits": 4,
+      "cap": 212,
+      "score_greedy": 29.850053393928818,
+      "score_exact": 29.850053393928818,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 17,
+      "bits": 8,
+      "cap": 78,
+      "score_greedy": 8.982712470076375,
+      "score_exact": 8.982712470076375,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 18,
+      "bits": 2,
+      "cap": 82,
+      "score_greedy": 27.90096683914022,
+      "score_exact": 27.90096683914022,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 18,
+      "bits": 4,
+      "cap": 253,
+      "score_greedy": 37.93154226907873,
+      "score_exact": 37.93154226907873,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 18,
+      "bits": 8,
+      "cap": 164,
+      "score_greedy": 27.90096683914022,
+      "score_exact": 27.90096683914022,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 19,
+      "bits": 2,
+      "cap": 299,
+      "score_greedy": 35.29862445748773,
+      "score_exact": 35.29862445748773,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 19,
+      "bits": 4,
+      "cap": 308,
+      "score_greedy": 32.92636365391716,
+      "score_exact": 32.92636365391716,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 19,
+      "bits": 8,
+      "cap": 83,
+      "score_greedy": 12.61856955883059,
+      "score_exact": 12.61856955883059,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 20,
+      "bits": 2,
+      "cap": 292,
+      "score_greedy": 29.56367164227556,
+      "score_exact": 29.56367164227556,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 20,
+      "bits": 4,
+      "cap": 274,
+      "score_greedy": 28.860118668822384,
+      "score_exact": 28.86011866882238,
+      "relative_gap": -1.2310114589509647e-16
+    },
+    {
+      "run": 20,
+      "bits": 8,
+      "cap": 71,
+      "score_greedy": 7.797777665247026,
+      "score_exact": 7.797777665247025,
+      "relative_gap": -1.1390148037415075e-16
+    },
+    {
+      "run": 21,
+      "bits": 2,
+      "cap": 264,
+      "score_greedy": 38.6417043066531,
+      "score_exact": 38.6417043066531,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 21,
+      "bits": 4,
+      "cap": 232,
+      "score_greedy": 36.39981862585885,
+      "score_exact": 36.399818625858856,
+      "relative_gap": 1.9520502095450617e-16
+    },
+    {
+      "run": 21,
+      "bits": 8,
+      "cap": 392,
+      "score_greedy": 38.6417043066531,
+      "score_exact": 38.6417043066531,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 22,
+      "bits": 2,
+      "cap": 223,
+      "score_greedy": 25.243406045157727,
+      "score_exact": 25.243406045157727,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 22,
+      "bits": 4,
+      "cap": 55,
+      "score_greedy": 7.219130823314007,
+      "score_exact": 7.219130823314007,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 22,
+      "bits": 8,
+      "cap": 178,
+      "score_greedy": 20.05125534639481,
+      "score_exact": 20.05125534639481,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 23,
+      "bits": 2,
+      "cap": 138,
+      "score_greedy": 22.906715665978822,
+      "score_exact": 22.906715665978822,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 23,
+      "bits": 4,
+      "cap": 104,
+      "score_greedy": 19.048805008723868,
+      "score_exact": 19.240731658129192,
+      "relative_gap": 0.009975018248551678
+    },
+    {
+      "run": 23,
+      "bits": 8,
+      "cap": 87,
+      "score_greedy": 9.818602411870211,
+      "score_exact": 11.523385644259163,
+      "relative_gap": 0.1479411767528806
+    },
+    {
+      "run": 24,
+      "bits": 2,
+      "cap": 98,
+      "score_greedy": 19.073993428327533,
+      "score_exact": 22.07754184815192,
+      "relative_gap": 0.1360454184837525
+    },
+    {
+      "run": 24,
+      "bits": 4,
+      "cap": 177,
+      "score_greedy": 28.11618883937746,
+      "score_exact": 28.116188839377457,
+      "relative_gap": -1.2635829482781226e-16
+    },
+    {
+      "run": 24,
+      "bits": 8,
+      "cap": 304,
+      "score_greedy": 31.049916554606362,
+      "score_exact": 31.049916554606362,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 25,
+      "bits": 2,
+      "cap": 100,
+      "score_greedy": 17.452064746934422,
+      "score_exact": 17.452064746934422,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 25,
+      "bits": 4,
+      "cap": 140,
+      "score_greedy": 17.452064746934422,
+      "score_exact": 17.479279122159966,
+      "relative_gap": 0.0015569506634310706
+    },
+    {
+      "run": 25,
+      "bits": 8,
+      "cap": 468,
+      "score_greedy": 25.465212631724228,
+      "score_exact": 25.919709423359684,
+      "relative_gap": 0.017534795016870414
+    },
+    {
+      "run": 26,
+      "bits": 2,
+      "cap": 169,
+      "score_greedy": 29.348434930958526,
+      "score_exact": 29.348434930958526,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 26,
+      "bits": 4,
+      "cap": 291,
+      "score_greedy": 32.34908515448166,
+      "score_exact": 32.34908515448166,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 26,
+      "bits": 8,
+      "cap": 329,
+      "score_greedy": 27.640047871751477,
+      "score_exact": 29.99414356284116,
+      "relative_gap": 0.07848517782004953
+    },
+    {
+      "run": 27,
+      "bits": 2,
+      "cap": 160,
+      "score_greedy": 29.293836811423393,
+      "score_exact": 29.293836811423393,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 27,
+      "bits": 4,
+      "cap": 196,
+      "score_greedy": 29.293836811423393,
+      "score_exact": 29.293836811423393,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 27,
+      "bits": 8,
+      "cap": 160,
+      "score_greedy": 19.619114869193695,
+      "score_exact": 20.186293292442713,
+      "relative_gap": 0.028097205119939326
+    },
+    {
+      "run": 28,
+      "bits": 2,
+      "cap": 156,
+      "score_greedy": 27.63913625178178,
+      "score_exact": 30.090763096491578,
+      "relative_gap": 0.08147439919845856
+    },
+    {
+      "run": 28,
+      "bits": 4,
+      "cap": 97,
+      "score_greedy": 13.944292822281994,
+      "score_exact": 13.993802713993281,
+      "relative_gap": 0.0035379869734606566
+    },
+    {
+      "run": 28,
+      "bits": 8,
+      "cap": 259,
+      "score_greedy": 21.23284798415036,
+      "score_exact": 24.13688941188238,
+      "relative_gap": 0.12031547968655745
+    },
+    {
+      "run": 29,
+      "bits": 2,
+      "cap": 201,
+      "score_greedy": 35.31821319682786,
+      "score_exact": 35.31821319682786,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 29,
+      "bits": 4,
+      "cap": 153,
+      "score_greedy": 28.302342185664138,
+      "score_exact": 28.302342185664138,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 29,
+      "bits": 8,
+      "cap": 225,
+      "score_greedy": 29.622257033066926,
+      "score_exact": 29.622257033066926,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 30,
+      "bits": 2,
+      "cap": 139,
+      "score_greedy": 17.345557422817077,
+      "score_exact": 17.345557422817077,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 30,
+      "bits": 4,
+      "cap": 243,
+      "score_greedy": 19.389285455270816,
+      "score_exact": 19.389285455270816,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 30,
+      "bits": 8,
+      "cap": 82,
+      "score_greedy": 5.638366158535135,
+      "score_exact": 5.638366158535135,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 31,
+      "bits": 2,
+      "cap": 241,
+      "score_greedy": 29.999479917264633,
+      "score_exact": 29.999479917264633,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 31,
+      "bits": 4,
+      "cap": 275,
+      "score_greedy": 29.999479917264633,
+      "score_exact": 29.999479917264633,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 31,
+      "bits": 8,
+      "cap": 294,
+      "score_greedy": 28.050768183131694,
+      "score_exact": 28.050768183131694,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 32,
+      "bits": 2,
+      "cap": 98,
+      "score_greedy": 13.403607933371841,
+      "score_exact": 14.267984975554189,
+      "relative_gap": 0.0605815778235899
+    },
+    {
+      "run": 32,
+      "bits": 4,
+      "cap": 199,
+      "score_greedy": 19.721971460657898,
+      "score_exact": 19.721971460657898,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 32,
+      "bits": 8,
+      "cap": 192,
+      "score_greedy": 12.663844310491779,
+      "score_exact": 14.267602342617137,
+      "relative_gap": 0.11240557408408797
+    },
+    {
+      "run": 33,
+      "bits": 2,
+      "cap": 153,
+      "score_greedy": 21.628981149021783,
+      "score_exact": 21.628981149021783,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 33,
+      "bits": 4,
+      "cap": 202,
+      "score_greedy": 22.143784684519627,
+      "score_exact": 22.143784684519627,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 33,
+      "bits": 8,
+      "cap": 394,
+      "score_greedy": 27.79263967754557,
+      "score_exact": 27.792639677545573,
+      "relative_gap": 1.2782930013196388e-16
+    },
+    {
+      "run": 34,
+      "bits": 2,
+      "cap": 159,
+      "score_greedy": 32.821516310661714,
+      "score_exact": 32.821516310661714,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 34,
+      "bits": 4,
+      "cap": 165,
+      "score_greedy": 30.462900447687524,
+      "score_exact": 30.462900447687524,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 34,
+      "bits": 8,
+      "cap": 74,
+      "score_greedy": 12.007155154793754,
+      "score_exact": 12.007155154793754,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 35,
+      "bits": 2,
+      "cap": 82,
+      "score_greedy": 14.076507135778307,
+      "score_exact": 14.149832619910239,
+      "relative_gap": 0.005182074311519076
+    },
+    {
+      "run": 35,
+      "bits": 4,
+      "cap": 49,
+      "score_greedy": 6.125552194801252,
+      "score_exact": 6.125552194801252,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 35,
+      "bits": 8,
+      "cap": 69,
+      "score_greedy": 6.125552194801252,
+      "score_exact": 6.125552194801252,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 36,
+      "bits": 2,
+      "cap": 121,
+      "score_greedy": 17.43462152841821,
+      "score_exact": 19.009342570242843,
+      "relative_gap": 0.0828393215602152
+    },
+    {
+      "run": 36,
+      "bits": 4,
+      "cap": 225,
+      "score_greedy": 25.23255134472689,
+      "score_exact": 25.315415528406813,
+      "relative_gap": 0.003273269742973027
+    },
+    {
+      "run": 36,
+      "bits": 8,
+      "cap": 71,
+      "score_greedy": 6.344733684511081,
+      "score_exact": 6.344733684511081,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 37,
+      "bits": 2,
+      "cap": 57,
+      "score_greedy": 8.673375964543606,
+      "score_exact": 8.673375964543606,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 37,
+      "bits": 4,
+      "cap": 227,
+      "score_greedy": 20.796862982344695,
+      "score_exact": 21.493335260617094,
+      "relative_gap": 0.03240410433408009
+    },
+    {
+      "run": 37,
+      "bits": 8,
+      "cap": 76,
+      "score_greedy": 6.106304526301268,
+      "score_exact": 6.106304526301268,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 38,
+      "bits": 2,
+      "cap": 329,
+      "score_greedy": 32.78251150451672,
+      "score_exact": 32.78251150451672,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 38,
+      "bits": 4,
+      "cap": 176,
+      "score_greedy": 22.400980624533112,
+      "score_exact": 24.994442319903378,
+      "relative_gap": 0.10376153475146996
+    },
+    {
+      "run": 38,
+      "bits": 8,
+      "cap": 312,
+      "score_greedy": 28.73151792903736,
+      "score_exact": 28.73151792903736,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 39,
+      "bits": 2,
+      "cap": 286,
+      "score_greedy": 29.136159443723518,
+      "score_exact": 30.20984893378138,
+      "relative_gap": 0.03554104134752019
+    },
+    {
+      "run": 39,
+      "bits": 4,
+      "cap": 146,
+      "score_greedy": 19.67922620600944,
+      "score_exact": 20.67798818000564,
+      "relative_gap": 0.048300732416606415
+    },
+    {
+      "run": 39,
+      "bits": 8,
+      "cap": 121,
+      "score_greedy": 13.183020697022702,
+      "score_exact": 13.183020697022702,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 40,
+      "bits": 2,
+      "cap": 123,
+      "score_greedy": 18.327439604488546,
+      "score_exact": 19.857935148289826,
+      "relative_gap": 0.07707224000744542
+    },
+    {
+      "run": 40,
+      "bits": 4,
+      "cap": 187,
+      "score_greedy": 21.04168063233311,
+      "score_exact": 21.363766084374824,
+      "relative_gap": 0.015076248764831827
+    },
+    {
+      "run": 40,
+      "bits": 8,
+      "cap": 253,
+      "score_greedy": 22.547511568418113,
+      "score_exact": 22.547511568418113,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 41,
+      "bits": 2,
+      "cap": 130,
+      "score_greedy": 24.62231830823575,
+      "score_exact": 26.5814248987151,
+      "relative_gap": 0.07370209076241234
+    },
+    {
+      "run": 41,
+      "bits": 4,
+      "cap": 298,
+      "score_greedy": 31.887889947259925,
+      "score_exact": 31.88788994725993,
+      "relative_gap": 1.1141262983146301e-16
+    },
+    {
+      "run": 41,
+      "bits": 8,
+      "cap": 175,
+      "score_greedy": 20.205809372936493,
+      "score_exact": 20.205809372936493,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 42,
+      "bits": 2,
+      "cap": 198,
+      "score_greedy": 22.627511412722452,
+      "score_exact": 22.627511412722452,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 42,
+      "bits": 4,
+      "cap": 183,
+      "score_greedy": 20.786175243231373,
+      "score_exact": 20.786175243231373,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 42,
+      "bits": 8,
+      "cap": 251,
+      "score_greedy": 19.580130312391013,
+      "score_exact": 20.858973720119266,
+      "relative_gap": 0.0613090281855411
+    },
+    {
+      "run": 43,
+      "bits": 2,
+      "cap": 264,
+      "score_greedy": 38.60878821248336,
+      "score_exact": 38.60878821248336,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 43,
+      "bits": 4,
+      "cap": 63,
+      "score_greedy": 12.727457302620842,
+      "score_exact": 12.727457302620842,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 43,
+      "bits": 8,
+      "cap": 231,
+      "score_greedy": 32.57339993396907,
+      "score_exact": 32.57339993396907,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 44,
+      "bits": 2,
+      "cap": 81,
+      "score_greedy": 14.503195130732427,
+      "score_exact": 14.503195130732426,
+      "relative_gap": -1.2248037921217314e-16
+    },
+    {
+      "run": 44,
+      "bits": 4,
+      "cap": 107,
+      "score_greedy": 14.503195130732427,
+      "score_exact": 14.503195130732426,
+      "relative_gap": -1.2248037921217314e-16
+    },
+    {
+      "run": 44,
+      "bits": 8,
+      "cap": 194,
+      "score_greedy": 16.080059354672862,
+      "score_exact": 16.080059354672862,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 45,
+      "bits": 2,
+      "cap": 171,
+      "score_greedy": 23.048104620228845,
+      "score_exact": 23.048104620228845,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 45,
+      "bits": 4,
+      "cap": 130,
+      "score_greedy": 18.753409642520428,
+      "score_exact": 18.753409642520428,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 45,
+      "bits": 8,
+      "cap": 125,
+      "score_greedy": 12.552918906405324,
+      "score_exact": 14.05671536138108,
+      "relative_gap": 0.10698064350845668
+    },
+    {
+      "run": 46,
+      "bits": 2,
+      "cap": 119,
+      "score_greedy": 17.659435835930726,
+      "score_exact": 17.659435835930726,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 46,
+      "bits": 4,
+      "cap": 138,
+      "score_greedy": 17.659435835930726,
+      "score_exact": 17.659435835930726,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 46,
+      "bits": 8,
+      "cap": 267,
+      "score_greedy": 20.119868665318965,
+      "score_exact": 22.136402261799088,
+      "relative_gap": 0.09109581460579375
+    },
+    {
+      "run": 47,
+      "bits": 2,
+      "cap": 170,
+      "score_greedy": 21.366019366662016,
+      "score_exact": 21.366019366662016,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 47,
+      "bits": 4,
+      "cap": 192,
+      "score_greedy": 20.140088169519853,
+      "score_exact": 20.317545797928624,
+      "relative_gap": 0.008734205901328033
+    },
+    {
+      "run": 47,
+      "bits": 8,
+      "cap": 127,
+      "score_greedy": 12.146599801558164,
+      "score_exact": 14.04212832874318,
+      "relative_gap": 0.13498869137273242
+    },
+    {
+      "run": 48,
+      "bits": 2,
+      "cap": 44,
+      "score_greedy": 7.425837009335934,
+      "score_exact": 7.425837009335933,
+      "relative_gap": -1.1960650611957775e-16
+    },
+    {
+      "run": 48,
+      "bits": 4,
+      "cap": 94,
+      "score_greedy": 12.609467545048746,
+      "score_exact": 12.609467545048746,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 48,
+      "bits": 8,
+      "cap": 321,
+      "score_greedy": 26.765063490332082,
+      "score_exact": 26.765063490332082,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 49,
+      "bits": 2,
+      "cap": 208,
+      "score_greedy": 21.680067083441994,
+      "score_exact": 21.68006708344199,
+      "relative_gap": -1.6387005008457112e-16
+    },
+    {
+      "run": 49,
+      "bits": 4,
+      "cap": 147,
+      "score_greedy": 14.379811195490944,
+      "score_exact": 15.723584669832135,
+      "relative_gap": 0.08546228500422079
+    },
+    {
+      "run": 49,
+      "bits": 8,
+      "cap": 210,
+      "score_greedy": 16.90874333870205,
+      "score_exact": 17.87498230338981,
+      "relative_gap": 0.05405538021173447
+    },
+    {
+      "run": 50,
+      "bits": 2,
+      "cap": 131,
+      "score_greedy": 23.534993683236696,
+      "score_exact": 23.534993683236696,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 50,
+      "bits": 4,
+      "cap": 48,
+      "score_greedy": 6.225740735698845,
+      "score_exact": 6.225740735698844,
+      "relative_gap": -1.426622882972377e-16
+    },
+    {
+      "run": 50,
+      "bits": 8,
+      "cap": 231,
+      "score_greedy": 25.190756863917105,
+      "score_exact": 25.190756863917105,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 51,
+      "bits": 2,
+      "cap": 70,
+      "score_greedy": 6.22345531950746,
+      "score_exact": 7.162871353261297,
+      "relative_gap": 0.13115076167410367
+    },
+    {
+      "run": 51,
+      "bits": 4,
+      "cap": 63,
+      "score_greedy": 4.384570644911495,
+      "score_exact": 4.384570644911495,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 51,
+      "bits": 8,
+      "cap": 62,
+      "score_greedy": 3.1790189571079277,
+      "score_exact": 3.1790189571079277,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 52,
+      "bits": 2,
+      "cap": 94,
+      "score_greedy": 20.44967170024289,
+      "score_exact": 20.449671700242895,
+      "relative_gap": 1.7372961927590764e-16
+    },
+    {
+      "run": 52,
+      "bits": 4,
+      "cap": 105,
+      "score_greedy": 16.119840493155973,
+      "score_exact": 16.32836245760756,
+      "relative_gap": 0.012770537461607822
+    },
+    {
+      "run": 52,
+      "bits": 8,
+      "cap": 332,
+      "score_greedy": 28.452498823334636,
+      "score_exact": 28.45249882333464,
+      "relative_gap": 1.2486473335293937e-16
+    },
+    {
+      "run": 53,
+      "bits": 2,
+      "cap": 40,
+      "score_greedy": 7.4823190362138865,
+      "score_exact": 7.4823190362138865,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 53,
+      "bits": 4,
+      "cap": 163,
+      "score_greedy": 16.318282781865626,
+      "score_exact": 18.620265278470285,
+      "relative_gap": 0.12362780348066951
+    },
+    {
+      "run": 53,
+      "bits": 8,
+      "cap": 79,
+      "score_greedy": 7.4823190362138865,
+      "score_exact": 7.4823190362138865,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 54,
+      "bits": 2,
+      "cap": 218,
+      "score_greedy": 20.4405134299478,
+      "score_exact": 20.4405134299478,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 54,
+      "bits": 4,
+      "cap": 265,
+      "score_greedy": 21.631038333533347,
+      "score_exact": 21.631038333533347,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 54,
+      "bits": 8,
+      "cap": 313,
+      "score_greedy": 21.631038333533347,
+      "score_exact": 21.631038333533347,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 55,
+      "bits": 2,
+      "cap": 71,
+      "score_greedy": 12.461747343562502,
+      "score_exact": 14.1255329664199,
+      "relative_gap": 0.11778568828607412
+    },
+    {
+      "run": 55,
+      "bits": 4,
+      "cap": 227,
+      "score_greedy": 30.909343588506886,
+      "score_exact": 32.16900825801678,
+      "relative_gap": 0.039157709165497094
+    },
+    {
+      "run": 55,
+      "bits": 8,
+      "cap": 147,
+      "score_greedy": 14.138332298712747,
+      "score_exact": 14.138332298712747,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 56,
+      "bits": 2,
+      "cap": 131,
+      "score_greedy": 14.249652297133613,
+      "score_exact": 14.249652297133615,
+      "relative_gap": 1.246596620296183e-16
+    },
+    {
+      "run": 56,
+      "bits": 4,
+      "cap": 73,
+      "score_greedy": 7.122195551090894,
+      "score_exact": 7.122195551090894,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 56,
+      "bits": 8,
+      "cap": 389,
+      "score_greedy": 16.300142088606968,
+      "score_exact": 16.516619392337745,
+      "relative_gap": 0.013106635116336408
+    },
+    {
+      "run": 57,
+      "bits": 2,
+      "cap": 185,
+      "score_greedy": 30.844820649777986,
+      "score_exact": 30.844820649777986,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 57,
+      "bits": 4,
+      "cap": 211,
+      "score_greedy": 28.049414159253608,
+      "score_exact": 28.944493556010055,
+      "relative_gap": 0.03092399578608596
+    },
+    {
+      "run": 57,
+      "bits": 8,
+      "cap": 186,
+      "score_greedy": 23.11511414000831,
+      "score_exact": 23.11511414000831,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 58,
+      "bits": 2,
+      "cap": 130,
+      "score_greedy": 18.95403182772979,
+      "score_exact": 20.762229203816602,
+      "relative_gap": 0.08709071450547431
+    },
+    {
+      "run": 58,
+      "bits": 4,
+      "cap": 155,
+      "score_greedy": 16.419235799364092,
+      "score_exact": 18.469514843261138,
+      "relative_gap": 0.11100881973871224
+    },
+    {
+      "run": 58,
+      "bits": 8,
+      "cap": 161,
+      "score_greedy": 12.625181871909081,
+      "score_exact": 12.644096884389073,
+      "relative_gap": 0.0014959559906050073
+    },
+    {
+      "run": 59,
+      "bits": 2,
+      "cap": 160,
+      "score_greedy": 17.330249338598403,
+      "score_exact": 17.330249338598403,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 59,
+      "bits": 4,
+      "cap": 180,
+      "score_greedy": 16.11346601436719,
+      "score_exact": 16.11346601436719,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 59,
+      "bits": 8,
+      "cap": 240,
+      "score_greedy": 15.764313862189656,
+      "score_exact": 15.764313862189656,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 60,
+      "bits": 2,
+      "cap": 116,
+      "score_greedy": 14.39021203705588,
+      "score_exact": 15.967879559499814,
+      "relative_gap": 0.0988025690302334
+    },
+    {
+      "run": 60,
+      "bits": 4,
+      "cap": 75,
+      "score_greedy": 7.224483884010668,
+      "score_exact": 7.5596225471913385,
+      "relative_gap": 0.044332724430161626
+    },
+    {
+      "run": 60,
+      "bits": 8,
+      "cap": 245,
+      "score_greedy": 16.846488883140662,
+      "score_exact": 18.078363781770417,
+      "relative_gap": 0.0681408402607726
+    },
+    {
+      "run": 61,
+      "bits": 2,
+      "cap": 112,
+      "score_greedy": 18.565627489043585,
+      "score_exact": 19.83114514697454,
+      "relative_gap": 0.06381465359422384
+    },
+    {
+      "run": 61,
+      "bits": 4,
+      "cap": 178,
+      "score_greedy": 21.546669822870193,
+      "score_exact": 21.546669822870193,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 61,
+      "bits": 8,
+      "cap": 251,
+      "score_greedy": 23.130193836786702,
+      "score_exact": 23.262701914920015,
+      "relative_gap": 0.005696160257649434
+    },
+    {
+      "run": 62,
+      "bits": 2,
+      "cap": 163,
+      "score_greedy": 16.70761928783374,
+      "score_exact": 18.651668111644046,
+      "relative_gap": 0.10422922025921402
+    },
+    {
+      "run": 62,
+      "bits": 4,
+      "cap": 68,
+      "score_greedy": 6.8634461513800575,
+      "score_exact": 6.8634461513800575,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 62,
+      "bits": 8,
+      "cap": 260,
+      "score_greedy": 16.63736046577734,
+      "score_exact": 18.651668111644046,
+      "relative_gap": 0.10799611240182817
+    },
+    {
+      "run": 63,
+      "bits": 2,
+      "cap": 50,
+      "score_greedy": 9.494151085376911,
+      "score_exact": 9.49415108537691,
+      "relative_gap": -1.8710012337345596e-16
+    },
+    {
+      "run": 63,
+      "bits": 4,
+      "cap": 137,
+      "score_greedy": 16.157752002000976,
+      "score_exact": 17.64645636661369,
+      "relative_gap": 0.084362794075148
+    },
+    {
+      "run": 63,
+      "bits": 8,
+      "cap": 129,
+      "score_greedy": 10.843265993408084,
+      "score_exact": 11.023138893184234,
+      "relative_gap": 0.016317756813113194
+    },
+    {
+      "run": 64,
+      "bits": 2,
+      "cap": 195,
+      "score_greedy": 22.179279050359575,
+      "score_exact": 22.347088917806786,
+      "relative_gap": 0.007509249552119312
+    },
+    {
+      "run": 64,
+      "bits": 4,
+      "cap": 128,
+      "score_greedy": 16.720360139951577,
+      "score_exact": 18.76343851709599,
+      "relative_gap": 0.10888613914144245
+    },
+    {
+      "run": 64,
+      "bits": 8,
+      "cap": 110,
+      "score_greedy": 10.536429005051005,
+      "score_exact": 10.536429005051005,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 65,
+      "bits": 2,
+      "cap": 265,
+      "score_greedy": 25.639028244010603,
+      "score_exact": 25.639028244010603,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 65,
+      "bits": 4,
+      "cap": 285,
+      "score_greedy": 25.639028244010603,
+      "score_exact": 25.639028244010603,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 65,
+      "bits": 8,
+      "cap": 169,
+      "score_greedy": 13.422192873272595,
+      "score_exact": 13.422192873272595,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 66,
+      "bits": 2,
+      "cap": 160,
+      "score_greedy": 27.56046552051636,
+      "score_exact": 27.56046552051636,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 66,
+      "bits": 4,
+      "cap": 237,
+      "score_greedy": 29.40625810101337,
+      "score_exact": 29.40625810101337,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 66,
+      "bits": 8,
+      "cap": 178,
+      "score_greedy": 20.04884415529088,
+      "score_exact": 20.04884415529088,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 67,
+      "bits": 2,
+      "cap": 197,
+      "score_greedy": 19.730937668075086,
+      "score_exact": 19.730937668075086,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 67,
+      "bits": 4,
+      "cap": 103,
+      "score_greedy": 13.554786110507825,
+      "score_exact": 14.581119426620937,
+      "relative_gap": 0.07038782730489965
+    },
+    {
+      "run": 67,
+      "bits": 8,
+      "cap": 229,
+      "score_greedy": 18.03944971468356,
+      "score_exact": 18.66652936079106,
+      "relative_gap": 0.03359379957501245
+    },
+    {
+      "run": 68,
+      "bits": 2,
+      "cap": 268,
+      "score_greedy": 25.784214814496192,
+      "score_exact": 25.800485313866936,
+      "relative_gap": 0.0006306276480000725
+    },
+    {
+      "run": 68,
+      "bits": 4,
+      "cap": 98,
+      "score_greedy": 13.824506921795141,
+      "score_exact": 13.824506921795141,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 68,
+      "bits": 8,
+      "cap": 395,
+      "score_greedy": 27.456150340979175,
+      "score_exact": 27.456150340979175,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 69,
+      "bits": 2,
+      "cap": 157,
+      "score_greedy": 34.34905976430098,
+      "score_exact": 38.55950171915192,
+      "relative_gap": 0.10919337043091698
+    },
+    {
+      "run": 69,
+      "bits": 4,
+      "cap": 144,
+      "score_greedy": 27.872636706180664,
+      "score_exact": 27.872636706180664,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 69,
+      "bits": 8,
+      "cap": 164,
+      "score_greedy": 21.762591308572254,
+      "score_exact": 23.217997971662133,
+      "relative_gap": 0.06268441684189226
+    },
+    {
+      "run": 70,
+      "bits": 2,
+      "cap": 119,
+      "score_greedy": 26.16031890766394,
+      "score_exact": 26.160318907663935,
+      "relative_gap": -1.3580544225551077e-16
+    },
+    {
+      "run": 70,
+      "bits": 4,
+      "cap": 247,
+      "score_greedy": 29.816500309735414,
+      "score_exact": 29.816500309735414,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 70,
+      "bits": 8,
+      "cap": 281,
+      "score_greedy": 29.19484536632027,
+      "score_exact": 29.19484536632027,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 71,
+      "bits": 2,
+      "cap": 224,
+      "score_greedy": 26.170760192930526,
+      "score_exact": 27.175440786306048,
+      "relative_gap": 0.03697016733880502
+    },
+    {
+      "run": 71,
+      "bits": 4,
+      "cap": 60,
+      "score_greedy": 7.617201999979205,
+      "score_exact": 7.617201999979205,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 71,
+      "bits": 8,
+      "cap": 250,
+      "score_greedy": 23.55227853452693,
+      "score_exact": 23.55227853452693,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 72,
+      "bits": 2,
+      "cap": 250,
+      "score_greedy": 32.51035033001156,
+      "score_exact": 32.51035033001157,
+      "relative_gap": 2.185589292478865e-16
+    },
+    {
+      "run": 72,
+      "bits": 4,
+      "cap": 188,
+      "score_greedy": 26.514299198630507,
+      "score_exact": 26.514299198630507,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 72,
+      "bits": 8,
+      "cap": 354,
+      "score_greedy": 32.51035033001156,
+      "score_exact": 32.51035033001157,
+      "relative_gap": 2.185589292478865e-16
+    },
+    {
+      "run": 73,
+      "bits": 2,
+      "cap": 265,
+      "score_greedy": 34.10783459446108,
+      "score_exact": 34.10783459446108,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 73,
+      "bits": 4,
+      "cap": 196,
+      "score_greedy": 25.211599469339266,
+      "score_exact": 27.573517349926156,
+      "relative_gap": 0.08565892594015453
+    },
+    {
+      "run": 73,
+      "bits": 8,
+      "cap": 71,
+      "score_greedy": 8.00761935898721,
+      "score_exact": 8.00761935898721,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 74,
+      "bits": 2,
+      "cap": 78,
+      "score_greedy": 24.22988477025313,
+      "score_exact": 24.22988477025313,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 74,
+      "bits": 4,
+      "cap": 107,
+      "score_greedy": 24.461240477527237,
+      "score_exact": 25.201295882141316,
+      "relative_gap": 0.02936576785872797
+    },
+    {
+      "run": 74,
+      "bits": 8,
+      "cap": 203,
+      "score_greedy": 30.68555623312711,
+      "score_exact": 31.080580182016014,
+      "relative_gap": 0.012709671009213525
+    },
+    {
+      "run": 75,
+      "bits": 2,
+      "cap": 182,
+      "score_greedy": 23.172824734446202,
+      "score_exact": 23.912102333645297,
+      "relative_gap": 0.030916461835264968
+    },
+    {
+      "run": 75,
+      "bits": 4,
+      "cap": 112,
+      "score_greedy": 13.468956142799467,
+      "score_exact": 14.012304708402878,
+      "relative_gap": 0.03877653083561455
+    },
+    {
+      "run": 75,
+      "bits": 8,
+      "cap": 260,
+      "score_greedy": 23.172824734446202,
+      "score_exact": 23.172824734446202,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 76,
+      "bits": 2,
+      "cap": 40,
+      "score_greedy": 8.440373800593568,
+      "score_exact": 8.44037380059357,
+      "relative_gap": 2.10459498757665e-16
+    },
+    {
+      "run": 76,
+      "bits": 4,
+      "cap": 379,
+      "score_greedy": 34.00457042718599,
+      "score_exact": 34.00457042718599,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 76,
+      "bits": 8,
+      "cap": 481,
+      "score_greedy": 34.00457042718599,
+      "score_exact": 34.00457042718599,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 77,
+      "bits": 2,
+      "cap": 272,
+      "score_greedy": 26.532248154395287,
+      "score_exact": 26.532248154395287,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 77,
+      "bits": 4,
+      "cap": 143,
+      "score_greedy": 18.53356508222132,
+      "score_exact": 18.533565082221315,
+      "relative_gap": -1.916907871226843e-16
+    },
+    {
+      "run": 77,
+      "bits": 8,
+      "cap": 93,
+      "score_greedy": 7.402784655658091,
+      "score_exact": 7.402784655658091,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 78,
+      "bits": 2,
+      "cap": 97,
+      "score_greedy": 19.500419763879517,
+      "score_exact": 20.111717239697562,
+      "relative_gap": 0.030395091007516452
+    },
+    {
+      "run": 78,
+      "bits": 4,
+      "cap": 304,
+      "score_greedy": 29.87817134769088,
+      "score_exact": 29.87817134769088,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 78,
+      "bits": 8,
+      "cap": 160,
+      "score_greedy": 17.855854925874777,
+      "score_exact": 17.85585492587478,
+      "relative_gap": 1.9896631628947049e-16
+    },
+    {
+      "run": 79,
+      "bits": 2,
+      "cap": 52,
+      "score_greedy": 8.056885274088964,
+      "score_exact": 8.361012622811334,
+      "relative_gap": 0.036374463530005854
+    },
+    {
+      "run": 79,
+      "bits": 4,
+      "cap": 65,
+      "score_greedy": 8.056885274088964,
+      "score_exact": 8.056885274088964,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 79,
+      "bits": 8,
+      "cap": 364,
+      "score_greedy": 26.07297096387816,
+      "score_exact": 26.07297096387816,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 80,
+      "bits": 2,
+      "cap": 145,
+      "score_greedy": 24.33581291223989,
+      "score_exact": 24.33581291223989,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 80,
+      "bits": 4,
+      "cap": 335,
+      "score_greedy": 29.3929849785086,
+      "score_exact": 29.392984978508604,
+      "relative_gap": 1.2086944151463876e-16
+    },
+    {
+      "run": 80,
+      "bits": 8,
+      "cap": 420,
+      "score_greedy": 29.3929849785086,
+      "score_exact": 29.392984978508604,
+      "relative_gap": 1.2086944151463876e-16
+    },
+    {
+      "run": 81,
+      "bits": 2,
+      "cap": 149,
+      "score_greedy": 21.404327059970093,
+      "score_exact": 21.404327059970093,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 81,
+      "bits": 4,
+      "cap": 85,
+      "score_greedy": 12.463556362586376,
+      "score_exact": 13.67241130020902,
+      "relative_gap": 0.08841563577041925
+    },
+    {
+      "run": 81,
+      "bits": 8,
+      "cap": 132,
+      "score_greedy": 13.595193542581146,
+      "score_exact": 14.212039021323399,
+      "relative_gap": 0.04340302456366413
+    },
+    {
+      "run": 82,
+      "bits": 2,
+      "cap": 208,
+      "score_greedy": 23.31334090350983,
+      "score_exact": 23.313340903509832,
+      "relative_gap": 1.5238972798899185e-16
+    },
+    {
+      "run": 82,
+      "bits": 4,
+      "cap": 261,
+      "score_greedy": 23.894241423793538,
+      "score_exact": 23.894241423793538,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 82,
+      "bits": 8,
+      "cap": 144,
+      "score_greedy": 17.37678939545951,
+      "score_exact": 17.37678939545951,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 83,
+      "bits": 2,
+      "cap": 189,
+      "score_greedy": 16.62504419801644,
+      "score_exact": 16.62504419801644,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 83,
+      "bits": 4,
+      "cap": 160,
+      "score_greedy": 15.20282380748527,
+      "score_exact": 15.20282380748527,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 83,
+      "bits": 8,
+      "cap": 220,
+      "score_greedy": 15.789102425968208,
+      "score_exact": 15.789102425968208,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 84,
+      "bits": 2,
+      "cap": 207,
+      "score_greedy": 20.613304187236558,
+      "score_exact": 20.613304187236558,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 84,
+      "bits": 4,
+      "cap": 270,
+      "score_greedy": 21.77634906165339,
+      "score_exact": 21.77634906165339,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 84,
+      "bits": 8,
+      "cap": 185,
+      "score_greedy": 16.54554603355747,
+      "score_exact": 16.545546033557468,
+      "relative_gap": -2.1472326580186185e-16
+    },
+    {
+      "run": 85,
+      "bits": 2,
+      "cap": 191,
+      "score_greedy": 21.90709150038968,
+      "score_exact": 22.342459822974405,
+      "relative_gap": 0.019486141008388122
+    },
+    {
+      "run": 85,
+      "bits": 4,
+      "cap": 147,
+      "score_greedy": 17.81405241936342,
+      "score_exact": 17.81405241936342,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 85,
+      "bits": 8,
+      "cap": 204,
+      "score_greedy": 18.473009873178697,
+      "score_exact": 19.042322118225158,
+      "relative_gap": 0.02989720694313747
+    },
+    {
+      "run": 86,
+      "bits": 2,
+      "cap": 76,
+      "score_greedy": 12.087838986330228,
+      "score_exact": 12.087838986330228,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 86,
+      "bits": 4,
+      "cap": 129,
+      "score_greedy": 16.029997924969162,
+      "score_exact": 16.02999792496916,
+      "relative_gap": -2.2162907914458362e-16
+    },
+    {
+      "run": 86,
+      "bits": 8,
+      "cap": 192,
+      "score_greedy": 15.524594583316626,
+      "score_exact": 16.02999792496916,
+      "relative_gap": 0.03152859682316556
+    },
+    {
+      "run": 87,
+      "bits": 2,
+      "cap": 68,
+      "score_greedy": 19.455800802768167,
+      "score_exact": 19.455800802768167,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 87,
+      "bits": 4,
+      "cap": 63,
+      "score_greedy": 15.048278321051406,
+      "score_exact": 15.048278321051406,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 87,
+      "bits": 8,
+      "cap": 489,
+      "score_greedy": 38.287577120137655,
+      "score_exact": 38.287577120137655,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 88,
+      "bits": 2,
+      "cap": 125,
+      "score_greedy": 20.046804507067858,
+      "score_exact": 20.046804507067858,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 88,
+      "bits": 4,
+      "cap": 251,
+      "score_greedy": 28.871707920741493,
+      "score_exact": 28.871707920741493,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 88,
+      "bits": 8,
+      "cap": 79,
+      "score_greedy": 5.886708223224977,
+      "score_exact": 5.886708223224977,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 89,
+      "bits": 2,
+      "cap": 93,
+      "score_greedy": 15.536289017911583,
+      "score_exact": 17.314750942360973,
+      "relative_gap": 0.10271368790516866
+    },
+    {
+      "run": 89,
+      "bits": 4,
+      "cap": 288,
+      "score_greedy": 30.99814636172198,
+      "score_exact": 30.99814636172198,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 89,
+      "bits": 8,
+      "cap": 368,
+      "score_greedy": 30.99814636172198,
+      "score_exact": 30.99814636172198,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 90,
+      "bits": 2,
+      "cap": 154,
+      "score_greedy": 24.22671243850257,
+      "score_exact": 24.226712438502574,
+      "relative_gap": 1.4664448128563705e-16
+    },
+    {
+      "run": 90,
+      "bits": 4,
+      "cap": 92,
+      "score_greedy": 14.067737161217016,
+      "score_exact": 14.067737161217016,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 90,
+      "bits": 8,
+      "cap": 327,
+      "score_greedy": 29.821565162855606,
+      "score_exact": 29.821565162855606,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 91,
+      "bits": 2,
+      "cap": 230,
+      "score_greedy": 31.97565371926145,
+      "score_exact": 31.97565371926145,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 91,
+      "bits": 4,
+      "cap": 383,
+      "score_greedy": 34.57669053326747,
+      "score_exact": 34.57669053326747,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 91,
+      "bits": 8,
+      "cap": 467,
+      "score_greedy": 33.200061687493594,
+      "score_exact": 33.200757821514365,
+      "relative_gap": 2.0967413590778187e-05
+    },
+    {
+      "run": 92,
+      "bits": 2,
+      "cap": 76,
+      "score_greedy": 15.130878876502663,
+      "score_exact": 17.135426366062642,
+      "relative_gap": 0.11698264441963702
+    },
+    {
+      "run": 92,
+      "bits": 4,
+      "cap": 267,
+      "score_greedy": 33.548754084012934,
+      "score_exact": 33.548754084012934,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 92,
+      "bits": 8,
+      "cap": 88,
+      "score_greedy": 9.497733959167178,
+      "score_exact": 9.497733959167178,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 93,
+      "bits": 2,
+      "cap": 325,
+      "score_greedy": 30.677219393211285,
+      "score_exact": 30.67721939321129,
+      "relative_gap": 1.1580950780652232e-16
+    },
+    {
+      "run": 93,
+      "bits": 4,
+      "cap": 88,
+      "score_greedy": 10.53480876081969,
+      "score_exact": 10.53480876081969,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 93,
+      "bits": 8,
+      "cap": 494,
+      "score_greedy": 30.15106635775197,
+      "score_exact": 30.15106635775197,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 94,
+      "bits": 2,
+      "cap": 153,
+      "score_greedy": 25.470485149011115,
+      "score_exact": 25.470485149011118,
+      "relative_gap": 1.3948354960715908e-16
+    },
+    {
+      "run": 94,
+      "bits": 4,
+      "cap": 270,
+      "score_greedy": 31.529323271868048,
+      "score_exact": 31.529323271868048,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 94,
+      "bits": 8,
+      "cap": 285,
+      "score_greedy": 25.894508833232216,
+      "score_exact": 28.20277919083791,
+      "relative_gap": 0.08184549267242318
+    },
+    {
+      "run": 95,
+      "bits": 2,
+      "cap": 171,
+      "score_greedy": 21.587358649445495,
+      "score_exact": 21.587358649445495,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 95,
+      "bits": 4,
+      "cap": 332,
+      "score_greedy": 25.81899048676155,
+      "score_exact": 25.818990486761546,
+      "relative_gap": -1.3760079739066958e-16
+    },
+    {
+      "run": 95,
+      "bits": 8,
+      "cap": 144,
+      "score_greedy": 11.722440826209182,
+      "score_exact": 11.722440826209183,
+      "relative_gap": 1.5153472435780175e-16
+    },
+    {
+      "run": 96,
+      "bits": 2,
+      "cap": 339,
+      "score_greedy": 32.26467337893564,
+      "score_exact": 32.397852521465026,
+      "relative_gap": 0.00411073982268265
+    },
+    {
+      "run": 96,
+      "bits": 4,
+      "cap": 244,
+      "score_greedy": 29.960470295030948,
+      "score_exact": 29.992797683476454,
+      "relative_gap": 0.0010778383792891468
+    },
+    {
+      "run": 96,
+      "bits": 8,
+      "cap": 337,
+      "score_greedy": 29.960470295030948,
+      "score_exact": 30.094834887728204,
+      "relative_gap": 0.004464706093205591
+    },
+    {
+      "run": 97,
+      "bits": 2,
+      "cap": 124,
+      "score_greedy": 16.844413853984427,
+      "score_exact": 16.844413853984427,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 97,
+      "bits": 4,
+      "cap": 284,
+      "score_greedy": 23.044612828782846,
+      "score_exact": 23.65875781634945,
+      "relative_gap": 0.025958462922436167
+    },
+    {
+      "run": 97,
+      "bits": 8,
+      "cap": 233,
+      "score_greedy": 16.106736891110828,
+      "score_exact": 17.81641993270835,
+      "relative_gap": 0.09596108803311226
+    },
+    {
+      "run": 98,
+      "bits": 2,
+      "cap": 167,
+      "score_greedy": 25.01927494113496,
+      "score_exact": 25.471897692081946,
+      "relative_gap": 0.01776949469641149
+    },
+    {
+      "run": 98,
+      "bits": 4,
+      "cap": 225,
+      "score_greedy": 27.229667934572433,
+      "score_exact": 27.809726155940595,
+      "relative_gap": 0.020858106193334544
+    },
+    {
+      "run": 98,
+      "bits": 8,
+      "cap": 302,
+      "score_greedy": 28.739433836017895,
+      "score_exact": 28.739433836017895,
+      "relative_gap": 0.0
+    },
+    {
+      "run": 99,
+      "bits": 2,
+      "cap": 74,
+      "score_greedy": 10.155883672874552,
+      "score_exact": 10.651345879737967,
+      "relative_gap": 0.04651639449676795
+    },
+    {
+      "run": 99,
+      "bits": 4,
+      "cap": 205,
+      "score_greedy": 20.1482738792985,
+      "score_exact": 20.284984671795613,
+      "relative_gap": 0.006739506817927052
+    },
+    {
+      "run": 99,
+      "bits": 8,
+      "cap": 385,
+      "score_greedy": 26.55632007015557,
+      "score_exact": 26.55632007015557,
+      "relative_gap": 0.0
+    }
+  ],
+  "strictly_suboptimal": 105,
+  "median_relative_gap": 0.0,
+  "max_relative_gap": 0.17773585762984098
+}

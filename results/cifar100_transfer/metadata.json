@@ -1,0 +1,73 @@
+{
+  "protocol": "1.19",
+  "epochs": 5,
+  "lr": 0.001,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "per_class": [
+    5,
+    20
+  ],
+  "ratios": [
+    0.0,
+    0.125,
+    0.25,
+    0.5
+  ],
+  "reduced_ratios": [
+    0.0,
+    0.25
+  ],
+  "checkpoint_sha256": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+  "dataset_md5": "eb9058c3a382ffc7106e4002c42a8d85",
+  "cuda": "NVIDIA GeForce RTX 4070",
+  "torch": "2.11.0+cu128",
+  "layer_shapes": {
+    "layer4.0.conv1": [
+      512,
+      1024,
+      1,
+      1
+    ],
+    "layer4.0.conv3": [
+      2048,
+      512,
+      1,
+      1
+    ],
+    "layer4.0.downsample.0": [
+      2048,
+      1024,
+      1,
+      1
+    ],
+    "layer4.1.conv1": [
+      512,
+      2048,
+      1,
+      1
+    ],
+    "layer4.1.conv3": [
+      2048,
+      512,
+      1,
+      1
+    ],
+    "layer4.2.conv1": [
+      512,
+      2048,
+      1,
+      1
+    ],
+    "layer4.2.conv3": [
+      2048,
+      512,
+      1,
+      1
+    ]
+  },
+  "run_at": "2026-12-05T19:04:11+00:00"
+}

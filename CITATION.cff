@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "BRaCA: Budgeted Rank Compression and Adaptation"
+version: 0.1.0.dev0
+type: software
+authors:
+  - family-names: "Sajjadi Mohammadabadi"
+    given-names: "Seyed Mahmoud"
+    affiliation: "University of Nevada, Reno"
+license: MIT
+keywords:
+  - low-rank approximation
+  - model compression
+  - parameter-efficient fine-tuning
+  - rank allocation
+  - Stein's unbiased risk estimate
+preferred-citation:
+  type: unpublished
+  title: "Joint Low-Rank Matrix Compression and Adaptation for Resource-Constrained IoT Edge Devices"
+  authors:
+    - family-names: "Sajjadi Mohammadabadi"
+      given-names: "Seyed Mahmoud"
+  year: 2026
+  doi: "10.20944/preprints202612.0440.v1"
+repository-code: "https://github.com/mahmoudsajjadi/braca"
+url: "https://mahmoudsajjadi.github.io/braca/"

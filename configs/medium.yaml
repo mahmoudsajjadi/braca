@@ -1,0 +1,6 @@
+# About one hour on a desktop CPU: denoising + synthetic phase + tabular.
+steps:
+  - scripts/check_theory_numerics.py
+  - experiments/denoising.py --seeds 20 --workers 8
+  - experiments/synthetic.py --suite phase --workers 8
+  - experiments/tabular.py --seeds 0-9 --workers 6

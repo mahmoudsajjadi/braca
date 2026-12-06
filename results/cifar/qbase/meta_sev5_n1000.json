@@ -1,0 +1,29 @@
+{
+ "wall_seconds_this_invocation": 7284.750534772873,
+ "epochs": 20,
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 4070",
+ "bits": 4,
+ "fracs": [
+  0.05,
+  0.08,
+  0.1
+ ],
+ "n_loc": 1000,
+ "ratios": [
+  0.0,
+  0.125,
+  0.25,
+  0.5
+ ],
+ "lr_adapt": [
+  0.0003,
+  0.001
+ ],
+ "budget_bytes_by_frac": {
+  "0.05": 2335732,
+  "0.08": 3674633,
+  "0.1": 4567233
+ },
+ "protocol_version": "1.12"
+}

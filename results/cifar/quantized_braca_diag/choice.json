@@ -1,0 +1,8 @@
+{
+ "mean_test_acc": {
+  "8": 0.8299875,
+  "4": 0.831775
+ },
+ "chosen_bits": 4,
+ "rule": "larger mean over 5 corruptions x 4 budgets, seed 0"
+}

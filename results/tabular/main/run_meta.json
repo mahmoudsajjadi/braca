@@ -1,0 +1,510 @@
+{
+ "jobs": [
+  {
+   "dataset": "pima",
+   "n_loc": 25,
+   "noise": 0.0,
+   "seed": 5,
+   "seconds": 48.117287158966064
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 25,
+   "noise": 0.0,
+   "seed": 2,
+   "seconds": 57.62914752960205
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 25,
+   "noise": 0.0,
+   "seed": 3,
+   "seconds": 57.4480676651001
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 25,
+   "noise": 0.0,
+   "seed": 4,
+   "seconds": 63.68421244621277
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 25,
+   "noise": 0.0,
+   "seed": 0,
+   "seconds": 76.86368751525879
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 25,
+   "noise": 0.0,
+   "seed": 1,
+   "seconds": 77.17116117477417
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 25,
+   "noise": 0.0,
+   "seed": 9,
+   "seconds": 47.910141468048096
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 25,
+   "noise": 0.0,
+   "seed": 7,
+   "seconds": 63.225053787231445
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 25,
+   "noise": 0.0,
+   "seed": 8,
+   "seconds": 66.51887798309326
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 25,
+   "noise": 0.0,
+   "seed": 6,
+   "seconds": 93.1032509803772
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 50,
+   "noise": 0.0,
+   "seed": 1,
+   "seconds": 113.24176526069641
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 50,
+   "noise": 0.0,
+   "seed": 2,
+   "seconds": 79.94520950317383
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 50,
+   "noise": 0.0,
+   "seed": 3,
+   "seconds": 98.16046190261841
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 50,
+   "noise": 0.0,
+   "seed": 0,
+   "seconds": 147.57722401618958
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 50,
+   "noise": 0.0,
+   "seed": 4,
+   "seconds": 108.36519575119019
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 50,
+   "noise": 0.0,
+   "seed": 5,
+   "seconds": 128.40853190422058
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 50,
+   "noise": 0.0,
+   "seed": 7,
+   "seconds": 85.81186127662659
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 50,
+   "noise": 0.0,
+   "seed": 6,
+   "seconds": 97.82826352119446
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 50,
+   "noise": 0.0,
+   "seed": 9,
+   "seconds": 69.46923422813416
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 50,
+   "noise": 0.0,
+   "seed": 8,
+   "seconds": 91.3323187828064
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 82,
+   "noise": 0.0,
+   "seed": 0,
+   "seconds": 114.22912979125977
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 82,
+   "noise": 0.0,
+   "seed": 3,
+   "seconds": 61.02139329910278
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 82,
+   "noise": 0.0,
+   "seed": 1,
+   "seconds": 83.93278884887695
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 82,
+   "noise": 0.0,
+   "seed": 2,
+   "seconds": 85.81895017623901
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 82,
+   "noise": 0.0,
+   "seed": 4,
+   "seconds": 85.24595022201538
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 82,
+   "noise": 0.0,
+   "seed": 5,
+   "seconds": 76.13533043861389
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 82,
+   "noise": 0.0,
+   "seed": 9,
+   "seconds": 27.718173265457153
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 82,
+   "noise": 0.0,
+   "seed": 7,
+   "seconds": 44.28253173828125
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 82,
+   "noise": 0.0,
+   "seed": 6,
+   "seconds": 47.80980563163757
+  },
+  {
+   "dataset": "pima",
+   "n_loc": 82,
+   "noise": 0.0,
+   "seed": 8,
+   "seconds": 62.22936725616455
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 25,
+   "noise": 0.0,
+   "seed": 1,
+   "seconds": 32.39451456069946
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 25,
+   "noise": 0.0,
+   "seed": 0,
+   "seconds": 40.747435092926025
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 25,
+   "noise": 0.0,
+   "seed": 2,
+   "seconds": 31.490992784500122
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 25,
+   "noise": 0.0,
+   "seed": 4,
+   "seconds": 31.279715538024902
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 25,
+   "noise": 0.0,
+   "seed": 3,
+   "seconds": 43.226754903793335
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 25,
+   "noise": 0.0,
+   "seed": 5,
+   "seconds": 32.86184501647949
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 25,
+   "noise": 0.0,
+   "seed": 6,
+   "seconds": 31.224834442138672
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 25,
+   "noise": 0.0,
+   "seed": 9,
+   "seconds": 31.082707166671753
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 25,
+   "noise": 0.0,
+   "seed": 7,
+   "seconds": 38.22248339653015
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 25,
+   "noise": 0.0,
+   "seed": 8,
+   "seconds": 34.811331272125244
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 50,
+   "noise": 0.0,
+   "seed": 0,
+   "seconds": 40.04010343551636
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 50,
+   "noise": 0.0,
+   "seed": 1,
+   "seconds": 30.976402759552002
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 50,
+   "noise": 0.0,
+   "seed": 2,
+   "seconds": 32.606030225753784
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 50,
+   "noise": 0.0,
+   "seed": 5,
+   "seconds": 32.49542570114136
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 50,
+   "noise": 0.0,
+   "seed": 4,
+   "seconds": 33.01746320724487
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 50,
+   "noise": 0.0,
+   "seed": 3,
+   "seconds": 42.52910280227661
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 50,
+   "noise": 0.0,
+   "seed": 6,
+   "seconds": 28.242537260055542
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 50,
+   "noise": 0.0,
+   "seed": 8,
+   "seconds": 31.37840485572815
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 50,
+   "noise": 0.0,
+   "seed": 7,
+   "seconds": 35.968796491622925
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 50,
+   "noise": 0.0,
+   "seed": 9,
+   "seconds": 28.351988077163696
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 25,
+   "noise": 0.25,
+   "seed": 0,
+   "seconds": 35.51211619377136
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 25,
+   "noise": 0.25,
+   "seed": 1,
+   "seconds": 34.84608030319214
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 25,
+   "noise": 0.25,
+   "seed": 3,
+   "seconds": 27.823983669281006
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 25,
+   "noise": 0.25,
+   "seed": 2,
+   "seconds": 41.13661980628967
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 25,
+   "noise": 0.25,
+   "seed": 5,
+   "seconds": 34.472832679748535
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 25,
+   "noise": 0.25,
+   "seed": 4,
+   "seconds": 45.39738655090332
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 25,
+   "noise": 0.25,
+   "seed": 6,
+   "seconds": 38.52904295921326
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 25,
+   "noise": 0.25,
+   "seed": 7,
+   "seconds": 39.76070427894592
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 25,
+   "noise": 0.25,
+   "seed": 9,
+   "seconds": 32.830509662628174
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 50,
+   "noise": 0.25,
+   "seed": 0,
+   "seconds": 34.17484927177429
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 25,
+   "noise": 0.25,
+   "seed": 8,
+   "seconds": 46.61849784851074
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 50,
+   "noise": 0.25,
+   "seed": 1,
+   "seconds": 42.46923017501831
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 50,
+   "noise": 0.25,
+   "seed": 3,
+   "seconds": 30.379098653793335
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 50,
+   "noise": 0.25,
+   "seed": 2,
+   "seconds": 53.01437067985535
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 50,
+   "noise": 0.25,
+   "seed": 5,
+   "seconds": 48.47871422767639
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 50,
+   "noise": 0.25,
+   "seed": 4,
+   "seconds": 57.313753843307495
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 50,
+   "noise": 0.25,
+   "seed": 6,
+   "seconds": 48.65833926200867
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 50,
+   "noise": 0.25,
+   "seed": 7,
+   "seconds": 35.82377219200134
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 50,
+   "noise": 0.25,
+   "seed": 9,
+   "seconds": 35.95753216743469
+  },
+  {
+   "dataset": "wdbc",
+   "n_loc": 50,
+   "noise": 0.25,
+   "seed": 8,
+   "seconds": 61.79390740394592
+  }
+ ],
+ "wall_seconds": 677.8514714241028,
+ "torch": "2.11.0+cu128",
+ "numpy": "2.5.5",
+ "protocol_version": 1.2,
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ]
+}

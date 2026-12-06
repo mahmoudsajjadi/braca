@@ -1,0 +1,22 @@
+{
+ "wall_seconds_this_invocation": 1759.7259809970856,
+ "fracs": [
+  0.08,
+  0.1,
+  0.125,
+  0.2
+ ],
+ "qbits": [
+  8,
+  4
+ ],
+ "seed": 0,
+ "epochs": 20,
+ "lr_adapt": [
+  0.0003,
+  0.001
+ ],
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 4070",
+ "note": "diagnostic only; not part of the paper protocol"
+}

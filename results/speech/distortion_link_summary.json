@@ -1,0 +1,102 @@
+{
+ "no_adaptation_D": {
+  "groups": 15,
+  "rows_per_group": 6.0,
+  "median_rho": -0.8285714285714287,
+  "min_rho": -0.942857142857143,
+  "max_rho": -0.7714285714285715,
+  "groups_negative": 15,
+  "cells": 15,
+  "cells_negative": 15
+ },
+ "no_adaptation_D_global": {
+  "groups": 15,
+  "rows_per_group": 6.0,
+  "median_rho": -0.2,
+  "min_rho": -0.2571428571428572,
+  "max_rho": -0.08571428571428573,
+  "groups_negative": 15,
+  "cells": 15,
+  "cells_negative": 15
+ },
+ "adapted_D": {
+  "groups": 15,
+  "rows_per_group": 30.0,
+  "median_rho": -0.688557588999098,
+  "min_rho": -0.7044418323770545,
+  "max_rho": -0.6651826950951518,
+  "groups_negative": 15,
+  "cells": 15,
+  "cells_negative": 15
+ },
+ "adapted_D_within_budget": {
+  "groups": 45,
+  "rows_per_group": 10.0,
+  "median_rho": -0.4695209236557102,
+  "min_rho": -0.8963581269790831,
+  "max_rho": 0.2500046476608327,
+  "groups_negative": 31,
+  "cells": 45,
+  "cells_negative": 31
+ },
+ "adapted_D_global": {
+  "groups": 15,
+  "rows_per_group": 30.0,
+  "median_rho": -0.4372704673794358,
+  "min_rho": -0.46349075340967405,
+  "max_rho": -0.3844613502106182,
+  "groups_negative": 15,
+  "cells": 15,
+  "cells_negative": 15
+ },
+ "adapted_D_global_within_budget": {
+  "groups": 45,
+  "rows_per_group": 10.0,
+  "median_rho": -0.1036604636642477,
+  "min_rho": -0.3231767396591252,
+  "max_rho": 0.45122790065613705,
+  "groups_negative": 30,
+  "cells": 45,
+  "cells_negative": 30
+ },
+ "adapted_excl_random_base_D": {
+  "groups": 15,
+  "rows_per_group": 27.0,
+  "median_rho": -0.5725636380108667,
+  "min_rho": -0.5970971948615953,
+  "max_rho": -0.5410940250358831,
+  "groups_negative": 15,
+  "cells": 15,
+  "cells_negative": 15
+ },
+ "adapted_excl_random_base_D_within_budget": {
+  "groups": 45,
+  "rows_per_group": 9.0,
+  "median_rho": -0.2689170581811257,
+  "min_rho": -0.8571731229523382,
+  "max_rho": 0.7227145938617754,
+  "groups_negative": 30,
+  "cells": 45,
+  "cells_negative": 30
+ },
+ "adapted_excl_random_base_D_global": {
+  "groups": 15,
+  "rows_per_group": 27.0,
+  "median_rho": -0.2322384176534352,
+  "min_rho": -0.26428364294525064,
+  "max_rho": -0.15582041375962755,
+  "groups_negative": 15,
+  "cells": 15,
+  "cells_negative": 15
+ },
+ "adapted_excl_random_base_D_global_within_budget": {
+  "groups": 45,
+  "rows_per_group": 9.0,
+  "median_rho": 0.235302425908485,
+  "min_rho": -0.06722926454528143,
+  "max_rho": 0.9580170197702604,
+  "groups_negative": 1,
+  "cells": 45,
+  "cells_negative": 1
+ }
+}

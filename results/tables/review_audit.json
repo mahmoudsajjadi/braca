@@ -1,0 +1,146 @@
+{
+  "sensing": {
+    "phase": {
+      "solves": 4250,
+      "objective_passed": 4250,
+      "dimension_impossible": 1000,
+      "ruled_out": 1000,
+      "eligible_uncertified": 3250
+    },
+    "ofat": {
+      "solves": 11144,
+      "objective_passed": 11142,
+      "dimension_impossible": 3224,
+      "ruled_out": 3584,
+      "eligible_uncertified": 7560
+    }
+  },
+  "sure": {
+    "all": {
+      "adapter_only": {
+        "cases": 2800,
+        "rank_agreement": 0.6885714285714286,
+        "mean_regret": 0.13439400272779406,
+        "median_regret": 0.0,
+        "p95_regret": 0.6567944808893436,
+        "worst_regret": 5.078890419300631
+      },
+      "base_only": {
+        "cases": 2800,
+        "rank_agreement": 0.13392857142857142,
+        "mean_regret": 0.4224148828949394,
+        "median_regret": 0.01292249207770211,
+        "p95_regret": 1.903419923474814,
+        "worst_regret": 6.29815653920328
+      },
+      "merged_mp_edge": {
+        "cases": 2800,
+        "rank_agreement": 0.17357142857142857,
+        "mean_regret": 0.023922799380897964,
+        "median_regret": 0.010129726711250217,
+        "p95_regret": 0.08707144537956421,
+        "worst_regret": 0.4137353865731737
+      },
+      "oracle_best": {
+        "cases": 2800,
+        "rank_agreement": 1.0,
+        "mean_regret": 0.0,
+        "median_regret": 0.0,
+        "p95_regret": 0.0,
+        "worst_regret": 0.0
+      },
+      "sure_est_sigma": {
+        "cases": 2800,
+        "rank_agreement": 0.9307142857142857,
+        "mean_regret": 0.0007455297021439838,
+        "median_regret": 0.0,
+        "p95_regret": 0.0001478501555405909,
+        "worst_regret": 0.23026355923408548
+      },
+      "sure_true_sigma": {
+        "cases": 2800,
+        "rank_agreement": 0.9357142857142857,
+        "mean_regret": 0.0008525553059475725,
+        "median_regret": 0.0,
+        "p95_regret": 7.492253136947378e-05,
+        "worst_regret": 0.23026355923408548
+      },
+      "task_rank": {
+        "cases": 2800,
+        "rank_agreement": 0.06035714285714286,
+        "mean_regret": 0.03459758716104164,
+        "median_regret": 0.00942865762725917,
+        "p95_regret": 0.1629832355471004,
+        "worst_regret": 0.632820855694337
+      }
+    },
+    "interior": {
+      "adapter_only": {
+        "cases": 497,
+        "rank_agreement": 0.0,
+        "mean_regret": 0.4436553403462517,
+        "median_regret": 0.011668427810468873,
+        "p95_regret": 2.93173392043084,
+        "worst_regret": 5.078890419300631
+      },
+      "base_only": {
+        "cases": 497,
+        "rank_agreement": 0.0,
+        "mean_regret": 0.7630652105841987,
+        "median_regret": 0.02769274016191667,
+        "p95_regret": 5.510375472144395,
+        "worst_regret": 6.058518642727839
+      },
+      "merged_mp_edge": {
+        "cases": 497,
+        "rank_agreement": 0.32193158953722334,
+        "mean_regret": 0.01330655998331812,
+        "median_regret": 0.0005071478656475455,
+        "p95_regret": 0.06927237678143527,
+        "worst_regret": 0.34791677477435007
+      },
+      "oracle_best": {
+        "cases": 497,
+        "rank_agreement": 1.0,
+        "mean_regret": 0.0,
+        "median_regret": 0.0,
+        "p95_regret": 0.0,
+        "worst_regret": 0.0
+      },
+      "sure_est_sigma": {
+        "cases": 497,
+        "rank_agreement": 0.6680080482897385,
+        "mean_regret": 0.00330745094746604,
+        "median_regret": 0.0,
+        "p95_regret": 0.006849796711615365,
+        "worst_regret": 0.23026355923408548
+      },
+      "sure_true_sigma": {
+        "cases": 497,
+        "rank_agreement": 0.6881287726358148,
+        "mean_regret": 0.0033311035898362625,
+        "median_regret": 0.0,
+        "p95_regret": 0.005206982284165275,
+        "worst_regret": 0.23026355923408548
+      },
+      "task_rank": {
+        "cases": 497,
+        "rank_agreement": 0.34004024144869216,
+        "mean_regret": 0.04267093213176572,
+        "median_regret": 0.00043839861992316917,
+        "p95_regret": 0.37160779979243724,
+        "worst_regret": 0.632820855694337
+      }
+    }
+  },
+  "tuning": {
+    "ratios": 4,
+    "learning_rates": 2,
+    "validation_fit_calls_per_cell": 8,
+    "braca_pilot_fits_per_cell": 2,
+    "braca_final_fit_calls_per_cell": 2,
+    "validation_selected_fit_median_minutes": 0.3779300610224406,
+    "validation_grid_timing_recorded": false,
+    "braca_plan_median_minutes": 3.4440270443757375
+  }
+}

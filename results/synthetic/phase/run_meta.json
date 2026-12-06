@@ -1,0 +1,1525 @@
+{
+ "suite": "phase",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "budgets": [
+  16
+ ],
+ "n_jobs": 250,
+ "wall_seconds": 4674.968912363052,
+ "workers": 20,
+ "jobs": [
+  {
+   "cfg_id": "phase_g0.025_eta0.0",
+   "seed": 1,
+   "seconds": 327.95888209342957,
+   "pilot_noise_op_sq": 0.0185078875805266
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.0",
+   "seed": 2,
+   "seconds": 337.82623863220215,
+   "pilot_noise_op_sq": 0.01972260308872735
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.0",
+   "seed": 6,
+   "seconds": 340.9600598812103,
+   "pilot_noise_op_sq": 0.020280559463989815
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.1",
+   "seed": 9,
+   "seconds": 352.78495693206787,
+   "pilot_noise_op_sq": 0.0212899461853256
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.1",
+   "seed": 2,
+   "seconds": 354.72927045822144,
+   "pilot_noise_op_sq": 0.019833588463237305
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.0",
+   "seed": 4,
+   "seconds": 360.2335093021393,
+   "pilot_noise_op_sq": 0.02179455772169629
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.0",
+   "seed": 9,
+   "seconds": 367.6587085723877,
+   "pilot_noise_op_sq": 0.021487464344220747
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.0",
+   "seed": 8,
+   "seconds": 375.2056338787079,
+   "pilot_noise_op_sq": 0.019562621896255992
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.1",
+   "seed": 8,
+   "seconds": 375.86963844299316,
+   "pilot_noise_op_sq": 0.019700997048383
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.0",
+   "seed": 3,
+   "seconds": 377.28756380081177,
+   "pilot_noise_op_sq": 0.019404276259838316
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.1",
+   "seed": 3,
+   "seconds": 382.94186186790466,
+   "pilot_noise_op_sq": 0.019322538201126924
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.1",
+   "seed": 7,
+   "seconds": 382.74554800987244,
+   "pilot_noise_op_sq": 0.02324288218355775
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.0",
+   "seed": 0,
+   "seconds": 384.81218814849854,
+   "pilot_noise_op_sq": 0.019005937168663577
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.1",
+   "seed": 1,
+   "seconds": 386.27820205688477,
+   "pilot_noise_op_sq": 0.01847317685171981
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.1",
+   "seed": 6,
+   "seconds": 389.3159806728363,
+   "pilot_noise_op_sq": 0.02012315394985309
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.0",
+   "seed": 5,
+   "seconds": 396.7566249370575,
+   "pilot_noise_op_sq": 0.021789428202946753
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.0",
+   "seed": 7,
+   "seconds": 397.3378403186798,
+   "pilot_noise_op_sq": 0.02259747241266493
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.1",
+   "seed": 0,
+   "seconds": 401.46715807914734,
+   "pilot_noise_op_sq": 0.0191596546997371
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.1",
+   "seed": 4,
+   "seconds": 406.482302904129,
+   "pilot_noise_op_sq": 0.021974059763524092
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.1",
+   "seed": 5,
+   "seconds": 418.40410447120667,
+   "pilot_noise_op_sq": 0.022028704474596462
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.3",
+   "seed": 2,
+   "seconds": 365.34907698631287,
+   "pilot_noise_op_sq": 0.021284785840196663
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.3",
+   "seed": 3,
+   "seconds": 361.55228781700134,
+   "pilot_noise_op_sq": 0.020172015690818987
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.3",
+   "seed": 1,
+   "seconds": 382.1933219432831,
+   "pilot_noise_op_sq": 0.019933196525524763
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.3",
+   "seed": 9,
+   "seconds": 344.8588089942932,
+   "pilot_noise_op_sq": 0.022005118347816002
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.3",
+   "seed": 0,
+   "seconds": 394.49412536621094,
+   "pilot_noise_op_sq": 0.020881226656766342
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.3",
+   "seed": 5,
+   "seconds": 380.27112674713135,
+   "pilot_noise_op_sq": 0.02372003089798085
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.3",
+   "seed": 4,
+   "seconds": 387.7316846847534,
+   "pilot_noise_op_sq": 0.023137769864995782
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.3",
+   "seed": 6,
+   "seconds": 379.67295241355896,
+   "pilot_noise_op_sq": 0.020812104863439974
+  },
+  {
+   "cfg_id": "phase_g0.025_eta1.0",
+   "seed": 2,
+   "seconds": 374.2634665966034,
+   "pilot_noise_op_sq": 0.04091290289886799
+  },
+  {
+   "cfg_id": "phase_g0.025_eta1.0",
+   "seed": 0,
+   "seconds": 376.5768733024597,
+   "pilot_noise_op_sq": 0.04025093613532743
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.3",
+   "seed": 8,
+   "seconds": 383.92464780807495,
+   "pilot_noise_op_sq": 0.02158280481849168
+  },
+  {
+   "cfg_id": "phase_g0.025_eta1.0",
+   "seed": 1,
+   "seconds": 382.5923550128937,
+   "pilot_noise_op_sq": 0.03497633610597829
+  },
+  {
+   "cfg_id": "phase_g0.025_eta1.0",
+   "seed": 3,
+   "seconds": 380.9624562263489,
+   "pilot_noise_op_sq": 0.03702504343223924
+  },
+  {
+   "cfg_id": "phase_g0.025_eta0.3",
+   "seed": 7,
+   "seconds": 393.55640506744385,
+   "pilot_noise_op_sq": 0.025531571578081273
+  },
+  {
+   "cfg_id": "phase_g0.025_eta1.0",
+   "seed": 6,
+   "seconds": 374.3240406513214,
+   "pilot_noise_op_sq": 0.03497385129906915
+  },
+  {
+   "cfg_id": "phase_g0.025_eta1.0",
+   "seed": 4,
+   "seconds": 383.938444852829,
+   "pilot_noise_op_sq": 0.03939885467138379
+  },
+  {
+   "cfg_id": "phase_g0.025_eta1.0",
+   "seed": 7,
+   "seconds": 376.6995804309845,
+   "pilot_noise_op_sq": 0.0431205935547944
+  },
+  {
+   "cfg_id": "phase_g0.025_eta1.0",
+   "seed": 9,
+   "seconds": 362.35212421417236,
+   "pilot_noise_op_sq": 0.04157103045428551
+  },
+  {
+   "cfg_id": "phase_g0.025_eta1.0",
+   "seed": 8,
+   "seconds": 375.2147579193115,
+   "pilot_noise_op_sq": 0.04095213124299051
+  },
+  {
+   "cfg_id": "phase_g0.025_eta1.0",
+   "seed": 5,
+   "seconds": 386.196462392807,
+   "pilot_noise_op_sq": 0.04550322736789642
+  },
+  {
+   "cfg_id": "phase_g0.025_eta3.0",
+   "seed": 2,
+   "seconds": 582.401150226593,
+   "pilot_noise_op_sq": 0.21093792303798964
+  },
+  {
+   "cfg_id": "phase_g0.025_eta3.0",
+   "seed": 1,
+   "seconds": 589.7250607013702,
+   "pilot_noise_op_sq": 0.18787642737280133
+  },
+  {
+   "cfg_id": "phase_g0.025_eta3.0",
+   "seed": 0,
+   "seconds": 603.5383439064026,
+   "pilot_noise_op_sq": 0.19820059796161746
+  },
+  {
+   "cfg_id": "phase_g0.025_eta3.0",
+   "seed": 3,
+   "seconds": 595.7291052341461,
+   "pilot_noise_op_sq": 0.2108419232362322
+  },
+  {
+   "cfg_id": "phase_g0.025_eta3.0",
+   "seed": 4,
+   "seconds": 602.2747936248779,
+   "pilot_noise_op_sq": 0.21387834952154702
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.0",
+   "seed": 0,
+   "seconds": 565.8034718036652,
+   "pilot_noise_op_sq": 0.07602374867465495
+  },
+  {
+   "cfg_id": "phase_g0.025_eta3.0",
+   "seed": 7,
+   "seconds": 586.2847299575806,
+   "pilot_noise_op_sq": 0.19883641911945274
+  },
+  {
+   "cfg_id": "phase_g0.025_eta3.0",
+   "seed": 6,
+   "seconds": 595.8213348388672,
+   "pilot_noise_op_sq": 0.1820400559517671
+  },
+  {
+   "cfg_id": "phase_g0.025_eta3.0",
+   "seed": 5,
+   "seconds": 602.3811645507812,
+   "pilot_noise_op_sq": 0.22581680591447795
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.0",
+   "seed": 1,
+   "seconds": 579.0246868133545,
+   "pilot_noise_op_sq": 0.07403155032210758
+  },
+  {
+   "cfg_id": "phase_g0.025_eta3.0",
+   "seed": 9,
+   "seconds": 593.906512260437,
+   "pilot_noise_op_sq": 0.20904459093448055
+  },
+  {
+   "cfg_id": "phase_g0.025_eta3.0",
+   "seed": 8,
+   "seconds": 595.2533457279205,
+   "pilot_noise_op_sq": 0.20527657839592622
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.0",
+   "seed": 2,
+   "seconds": 588.1765067577362,
+   "pilot_noise_op_sq": 0.07889041235490955
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.0",
+   "seed": 9,
+   "seconds": 578.7607545852661,
+   "pilot_noise_op_sq": 0.08594985737688253
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.0",
+   "seed": 3,
+   "seconds": 598.4529054164886,
+   "pilot_noise_op_sq": 0.07761710503935451
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.0",
+   "seed": 4,
+   "seconds": 597.008772611618,
+   "pilot_noise_op_sq": 0.08717823088678457
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.0",
+   "seed": 5,
+   "seconds": 605.275666475296,
+   "pilot_noise_op_sq": 0.08715771281178641
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.0",
+   "seed": 6,
+   "seconds": 607.7968857288361,
+   "pilot_noise_op_sq": 0.08112223785595897
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.0",
+   "seed": 7,
+   "seconds": 608.2193510532379,
+   "pilot_noise_op_sq": 0.09038988965065906
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.0",
+   "seed": 8,
+   "seconds": 616.9051480293274,
+   "pilot_noise_op_sq": 0.07825048758502415
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.1",
+   "seed": 0,
+   "seconds": 270.1211152076721,
+   "pilot_noise_op_sq": 0.0766386187989491
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.1",
+   "seed": 3,
+   "seconds": 258.37099504470825,
+   "pilot_noise_op_sq": 0.0772901528045089
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.1",
+   "seed": 8,
+   "seconds": 262.78354930877686,
+   "pilot_noise_op_sq": 0.07880398819353228
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.1",
+   "seed": 2,
+   "seconds": 301.21224570274353,
+   "pilot_noise_op_sq": 0.0793343538529494
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.1",
+   "seed": 1,
+   "seconds": 321.38270711898804,
+   "pilot_noise_op_sq": 0.07389270740687975
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.3",
+   "seed": 3,
+   "seconds": 270.6180601119995,
+   "pilot_noise_op_sq": 0.08068806276327743
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.1",
+   "seed": 5,
+   "seconds": 308.9785850048065,
+   "pilot_noise_op_sq": 0.08811481789838518
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.1",
+   "seed": 4,
+   "seconds": 317.341677904129,
+   "pilot_noise_op_sq": 0.08789623905409558
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.1",
+   "seed": 9,
+   "seconds": 305.7197811603546,
+   "pilot_noise_op_sq": 0.08515978474130233
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.3",
+   "seed": 1,
+   "seconds": 302.8339173793793,
+   "pilot_noise_op_sq": 0.079732786102099
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.3",
+   "seed": 5,
+   "seconds": 292.6030628681183,
+   "pilot_noise_op_sq": 0.09488012359192319
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.1",
+   "seed": 7,
+   "seconds": 323.18154668807983,
+   "pilot_noise_op_sq": 0.09297152873423031
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.1",
+   "seed": 6,
+   "seconds": 328.5031328201294,
+   "pilot_noise_op_sq": 0.08049261579941192
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.3",
+   "seed": 6,
+   "seconds": 290.21662640571594,
+   "pilot_noise_op_sq": 0.08324841945375913
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.3",
+   "seed": 4,
+   "seconds": 304.4941692352295,
+   "pilot_noise_op_sq": 0.09255107945998205
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.3",
+   "seed": 2,
+   "seconds": 317.45141220092773,
+   "pilot_noise_op_sq": 0.0851391433607867
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.3",
+   "seed": 9,
+   "seconds": 279.31662917137146,
+   "pilot_noise_op_sq": 0.08802047339126466
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.3",
+   "seed": 0,
+   "seconds": 348.3886752128601,
+   "pilot_noise_op_sq": 0.08352490662706571
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.3",
+   "seed": 7,
+   "seconds": 331.21596789360046,
+   "pilot_noise_op_sq": 0.10212628631232434
+  },
+  {
+   "cfg_id": "phase_g0.05_eta0.3",
+   "seed": 8,
+   "seconds": 344.9464726448059,
+   "pilot_noise_op_sq": 0.08633121927396624
+  },
+  {
+   "cfg_id": "phase_g0.05_eta1.0",
+   "seed": 1,
+   "seconds": 290.6301016807556,
+   "pilot_noise_op_sq": 0.13990534442391248
+  },
+  {
+   "cfg_id": "phase_g0.05_eta1.0",
+   "seed": 0,
+   "seconds": 297.8861491680145,
+   "pilot_noise_op_sq": 0.16100374454130925
+  },
+  {
+   "cfg_id": "phase_g0.05_eta1.0",
+   "seed": 3,
+   "seconds": 269.8441925048828,
+   "pilot_noise_op_sq": 0.14810017372895715
+  },
+  {
+   "cfg_id": "phase_g0.05_eta1.0",
+   "seed": 6,
+   "seconds": 254.812926530838,
+   "pilot_noise_op_sq": 0.13989540519627627
+  },
+  {
+   "cfg_id": "phase_g0.05_eta1.0",
+   "seed": 7,
+   "seconds": 251.81653571128845,
+   "pilot_noise_op_sq": 0.1724823742191777
+  },
+  {
+   "cfg_id": "phase_g0.05_eta1.0",
+   "seed": 2,
+   "seconds": 294.289999961853,
+   "pilot_noise_op_sq": 0.1636516115954727
+  },
+  {
+   "cfg_id": "phase_g0.05_eta1.0",
+   "seed": 4,
+   "seconds": 289.7225329875946,
+   "pilot_noise_op_sq": 0.1575954186855346
+  },
+  {
+   "cfg_id": "phase_g0.05_eta1.0",
+   "seed": 9,
+   "seconds": 281.4272382259369,
+   "pilot_noise_op_sq": 0.16628412181714197
+  },
+  {
+   "cfg_id": "phase_g0.05_eta1.0",
+   "seed": 5,
+   "seconds": 307.4522168636322,
+   "pilot_noise_op_sq": 0.1820129094715859
+  },
+  {
+   "cfg_id": "phase_g0.05_eta3.0",
+   "seed": 3,
+   "seconds": 270.8715355396271,
+   "pilot_noise_op_sq": 0.8433676929449306
+  },
+  {
+   "cfg_id": "phase_g0.05_eta1.0",
+   "seed": 8,
+   "seconds": 292.83383440971375,
+   "pilot_noise_op_sq": 0.16380852497196305
+  },
+  {
+   "cfg_id": "phase_g0.05_eta3.0",
+   "seed": 5,
+   "seconds": 272.9826018810272,
+   "pilot_noise_op_sq": 0.9032672236579079
+  },
+  {
+   "cfg_id": "phase_g0.05_eta3.0",
+   "seed": 1,
+   "seconds": 284.4916784763336,
+   "pilot_noise_op_sq": 0.7515057094912022
+  },
+  {
+   "cfg_id": "phase_g0.05_eta3.0",
+   "seed": 2,
+   "seconds": 286.3892447948456,
+   "pilot_noise_op_sq": 0.8437516921519601
+  },
+  {
+   "cfg_id": "phase_g0.05_eta3.0",
+   "seed": 4,
+   "seconds": 281.1735849380493,
+   "pilot_noise_op_sq": 0.8555133980861873
+  },
+  {
+   "cfg_id": "phase_g0.05_eta3.0",
+   "seed": 0,
+   "seconds": 295.3815004825592,
+   "pilot_noise_op_sq": 0.7928023918464658
+  },
+  {
+   "cfg_id": "phase_g0.05_eta3.0",
+   "seed": 6,
+   "seconds": 304.4293134212494,
+   "pilot_noise_op_sq": 0.7281602238070686
+  },
+  {
+   "cfg_id": "phase_g0.05_eta3.0",
+   "seed": 7,
+   "seconds": 313.4191949367523,
+   "pilot_noise_op_sq": 0.7953456764778137
+  },
+  {
+   "cfg_id": "phase_g0.05_eta3.0",
+   "seed": 8,
+   "seconds": 317.7772057056427,
+   "pilot_noise_op_sq": 0.8211063135837074
+  },
+  {
+   "cfg_id": "phase_g0.05_eta3.0",
+   "seed": 9,
+   "seconds": 305.0668377876282,
+   "pilot_noise_op_sq": 0.8361783637379214
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.0",
+   "seed": 1,
+   "seconds": 301.9343264102936,
+   "pilot_noise_op_sq": 0.2961262012884296
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.0",
+   "seed": 2,
+   "seconds": 298.0615801811218,
+   "pilot_noise_op_sq": 0.3155616494196387
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.0",
+   "seed": 0,
+   "seconds": 316.061354637146,
+   "pilot_noise_op_sq": 0.30409499469862006
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.0",
+   "seed": 4,
+   "seconds": 299.28180599212646,
+   "pilot_noise_op_sq": 0.34871292354713895
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.0",
+   "seed": 3,
+   "seconds": 313.47836923599243,
+   "pilot_noise_op_sq": 0.31046842015741877
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.0",
+   "seed": 6,
+   "seconds": 301.33317971229553,
+   "pilot_noise_op_sq": 0.3244889514238364
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.0",
+   "seed": 5,
+   "seconds": 319.42189359664917,
+   "pilot_noise_op_sq": 0.3486308512471424
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.0",
+   "seed": 7,
+   "seconds": 299.45010018348694,
+   "pilot_noise_op_sq": 0.36155955860263805
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.0",
+   "seed": 9,
+   "seconds": 301.02758169174194,
+   "pilot_noise_op_sq": 0.3437994295075308
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.0",
+   "seed": 8,
+   "seconds": 303.57138442993164,
+   "pilot_noise_op_sq": 0.31300195034009537
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.1",
+   "seed": 2,
+   "seconds": 298.9425628185272,
+   "pilot_noise_op_sq": 0.3173374154117983
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.1",
+   "seed": 1,
+   "seconds": 313.71589255332947,
+   "pilot_noise_op_sq": 0.2955708296275182
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.1",
+   "seed": 4,
+   "seconds": 308.2817897796631,
+   "pilot_noise_op_sq": 0.3515849562163827
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.1",
+   "seed": 3,
+   "seconds": 320.9688091278076,
+   "pilot_noise_op_sq": 0.30916061121803706
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.1",
+   "seed": 0,
+   "seconds": 334.59498286247253,
+   "pilot_noise_op_sq": 0.3065544751957966
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.1",
+   "seed": 5,
+   "seconds": 342.22475814819336,
+   "pilot_noise_op_sq": 0.35245927159353774
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.1",
+   "seed": 6,
+   "seconds": 333.66432332992554,
+   "pilot_noise_op_sq": 0.32197046319764805
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.1",
+   "seed": 7,
+   "seconds": 327.11206817626953,
+   "pilot_noise_op_sq": 0.3718861149369238
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.1",
+   "seed": 8,
+   "seconds": 309.9614169597626,
+   "pilot_noise_op_sq": 0.31521595277412773
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.1",
+   "seed": 9,
+   "seconds": 306.6745979785919,
+   "pilot_noise_op_sq": 0.3406391389652101
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.3",
+   "seed": 0,
+   "seconds": 310.74548149108887,
+   "pilot_noise_op_sq": 0.33409962650826375
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.3",
+   "seed": 2,
+   "seconds": 307.7847559452057,
+   "pilot_noise_op_sq": 0.340556573443147
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.3",
+   "seed": 1,
+   "seconds": 322.07462668418884,
+   "pilot_noise_op_sq": 0.3189311444083955
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.3",
+   "seed": 3,
+   "seconds": 318.46739196777344,
+   "pilot_noise_op_sq": 0.3227522510531116
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.3",
+   "seed": 4,
+   "seconds": 317.8127975463867,
+   "pilot_noise_op_sq": 0.37020431783992913
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.3",
+   "seed": 6,
+   "seconds": 321.4435613155365,
+   "pilot_noise_op_sq": 0.332993677815036
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.3",
+   "seed": 5,
+   "seconds": 329.4067795276642,
+   "pilot_noise_op_sq": 0.3795204943676895
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.3",
+   "seed": 9,
+   "seconds": 306.28315114974976,
+   "pilot_noise_op_sq": 0.3520818935650593
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.3",
+   "seed": 7,
+   "seconds": 320.53163981437683,
+   "pilot_noise_op_sq": 0.4085051452492998
+  },
+  {
+   "cfg_id": "phase_g0.1_eta1.0",
+   "seed": 0,
+   "seconds": 317.50100469589233,
+   "pilot_noise_op_sq": 0.6440149781652382
+  },
+  {
+   "cfg_id": "phase_g0.1_eta1.0",
+   "seed": 1,
+   "seconds": 305.35699701309204,
+   "pilot_noise_op_sq": 0.5596213776956469
+  },
+  {
+   "cfg_id": "phase_g0.1_eta0.3",
+   "seed": 8,
+   "seconds": 325.05386996269226,
+   "pilot_noise_op_sq": 0.34532487709586407
+  },
+  {
+   "cfg_id": "phase_g0.1_eta1.0",
+   "seed": 2,
+   "seconds": 313.43352937698364,
+   "pilot_noise_op_sq": 0.6546064463818896
+  },
+  {
+   "cfg_id": "phase_g0.1_eta1.0",
+   "seed": 3,
+   "seconds": 308.98544478416443,
+   "pilot_noise_op_sq": 0.5924006949158319
+  },
+  {
+   "cfg_id": "phase_g0.1_eta1.0",
+   "seed": 4,
+   "seconds": 309.62331676483154,
+   "pilot_noise_op_sq": 0.6303816747421387
+  },
+  {
+   "cfg_id": "phase_g0.1_eta1.0",
+   "seed": 5,
+   "seconds": 296.7953498363495,
+   "pilot_noise_op_sq": 0.7280516378863443
+  },
+  {
+   "cfg_id": "phase_g0.1_eta1.0",
+   "seed": 6,
+   "seconds": 288.14785289764404,
+   "pilot_noise_op_sq": 0.559581620785104
+  },
+  {
+   "cfg_id": "phase_g0.1_eta1.0",
+   "seed": 7,
+   "seconds": 279.40594696998596,
+   "pilot_noise_op_sq": 0.6899294968767111
+  },
+  {
+   "cfg_id": "phase_g0.1_eta1.0",
+   "seed": 8,
+   "seconds": 280.8410665988922,
+   "pilot_noise_op_sq": 0.6552340998878501
+  },
+  {
+   "cfg_id": "phase_g0.1_eta1.0",
+   "seed": 9,
+   "seconds": 283.3651034832001,
+   "pilot_noise_op_sq": 0.6651364872685659
+  },
+  {
+   "cfg_id": "phase_g0.1_eta3.0",
+   "seed": 0,
+   "seconds": 281.96649050712585,
+   "pilot_noise_op_sq": 3.1712095673858633
+  },
+  {
+   "cfg_id": "phase_g0.1_eta3.0",
+   "seed": 1,
+   "seconds": 281.81668186187744,
+   "pilot_noise_op_sq": 3.006022837964809
+  },
+  {
+   "cfg_id": "phase_g0.1_eta3.0",
+   "seed": 2,
+   "seconds": 288.92617177963257,
+   "pilot_noise_op_sq": 3.375006768607838
+  },
+  {
+   "cfg_id": "phase_g0.1_eta3.0",
+   "seed": 3,
+   "seconds": 281.40323781967163,
+   "pilot_noise_op_sq": 3.3734707717797283
+  },
+  {
+   "cfg_id": "phase_g0.1_eta3.0",
+   "seed": 4,
+   "seconds": 283.3156945705414,
+   "pilot_noise_op_sq": 3.42205359234475
+  },
+  {
+   "cfg_id": "phase_g0.1_eta3.0",
+   "seed": 6,
+   "seconds": 273.4860098361969,
+   "pilot_noise_op_sq": 2.912640895228275
+  },
+  {
+   "cfg_id": "phase_g0.1_eta3.0",
+   "seed": 5,
+   "seconds": 285.6530513763428,
+   "pilot_noise_op_sq": 3.61306889463164
+  },
+  {
+   "cfg_id": "phase_g0.1_eta3.0",
+   "seed": 7,
+   "seconds": 286.4108567237854,
+   "pilot_noise_op_sq": 3.181382705911254
+  },
+  {
+   "cfg_id": "phase_g0.1_eta3.0",
+   "seed": 8,
+   "seconds": 286.3636271953583,
+   "pilot_noise_op_sq": 3.284425254334834
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.0",
+   "seed": 1,
+   "seconds": 287.63047194480896,
+   "pilot_noise_op_sq": 1.1845048051537221
+  },
+  {
+   "cfg_id": "phase_g0.1_eta3.0",
+   "seed": 9,
+   "seconds": 291.8644711971283,
+   "pilot_noise_op_sq": 3.3447134549516813
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.0",
+   "seed": 0,
+   "seconds": 289.29148721694946,
+   "pilot_noise_op_sq": 1.2163799787944851
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.0",
+   "seed": 2,
+   "seconds": 284.18490743637085,
+   "pilot_noise_op_sq": 1.2622465976785573
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.0",
+   "seed": 3,
+   "seconds": 284.58720541000366,
+   "pilot_noise_op_sq": 1.241873680629676
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.0",
+   "seed": 4,
+   "seconds": 279.7981562614441,
+   "pilot_noise_op_sq": 1.3948516941885485
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.0",
+   "seed": 6,
+   "seconds": 271.8776652812958,
+   "pilot_noise_op_sq": 1.2979558056953395
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.0",
+   "seed": 5,
+   "seconds": 283.1307291984558,
+   "pilot_noise_op_sq": 1.3945234049885717
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.0",
+   "seed": 9,
+   "seconds": 280.4911894798279,
+   "pilot_noise_op_sq": 1.37519771803012
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.0",
+   "seed": 8,
+   "seconds": 284.9096291065216,
+   "pilot_noise_op_sq": 1.252007801360382
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.0",
+   "seed": 7,
+   "seconds": 289.5615305900574,
+   "pilot_noise_op_sq": 1.446238234410554
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.1",
+   "seed": 0,
+   "seconds": 285.14742064476013,
+   "pilot_noise_op_sq": 1.2262179007831888
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.1",
+   "seed": 1,
+   "seconds": 304.31444811820984,
+   "pilot_noise_op_sq": 1.182283318510076
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.1",
+   "seed": 2,
+   "seconds": 288.9676067829132,
+   "pilot_noise_op_sq": 1.2693496616471955
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.1",
+   "seed": 3,
+   "seconds": 308.86855244636536,
+   "pilot_noise_op_sq": 1.2366424448721478
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.1",
+   "seed": 4,
+   "seconds": 301.3535158634186,
+   "pilot_noise_op_sq": 1.406339824865524
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.1",
+   "seed": 6,
+   "seconds": 298.35699796676636,
+   "pilot_noise_op_sq": 1.287881852790587
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.1",
+   "seed": 5,
+   "seconds": 313.35789155960083,
+   "pilot_noise_op_sq": 1.4098370863741518
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.1",
+   "seed": 7,
+   "seconds": 314.96572756767273,
+   "pilot_noise_op_sq": 1.4875444597476948
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.1",
+   "seed": 8,
+   "seconds": 310.5027973651886,
+   "pilot_noise_op_sq": 1.2608638110965114
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.1",
+   "seed": 9,
+   "seconds": 304.0145103931427,
+   "pilot_noise_op_sq": 1.3625565558608352
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.3",
+   "seed": 2,
+   "seconds": 309.693400144577,
+   "pilot_noise_op_sq": 1.3622262937725904
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.3",
+   "seed": 3,
+   "seconds": 312.0058090686798,
+   "pilot_noise_op_sq": 1.291009004212448
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.3",
+   "seed": 1,
+   "seconds": 322.06332421302795,
+   "pilot_noise_op_sq": 1.2757245776335833
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.3",
+   "seed": 4,
+   "seconds": 309.0323760509491,
+   "pilot_noise_op_sq": 1.4808172713597123
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.3",
+   "seed": 0,
+   "seconds": 322.34758615493774,
+   "pilot_noise_op_sq": 1.3363985060330537
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.3",
+   "seed": 6,
+   "seconds": 302.1059091091156,
+   "pilot_noise_op_sq": 1.3319747112601414
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.3",
+   "seed": 5,
+   "seconds": 306.2066226005554,
+   "pilot_noise_op_sq": 1.5180819774707617
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.3",
+   "seed": 7,
+   "seconds": 304.5079789161682,
+   "pilot_noise_op_sq": 1.6340205809971997
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.3",
+   "seed": 8,
+   "seconds": 315.5581011772156,
+   "pilot_noise_op_sq": 1.3812995083834563
+  },
+  {
+   "cfg_id": "phase_g0.2_eta0.3",
+   "seed": 9,
+   "seconds": 315.18219327926636,
+   "pilot_noise_op_sq": 1.4083275742602337
+  },
+  {
+   "cfg_id": "phase_g0.2_eta1.0",
+   "seed": 0,
+   "seconds": 349.9356083869934,
+   "pilot_noise_op_sq": 2.5760599126609542
+  },
+  {
+   "cfg_id": "phase_g0.2_eta1.0",
+   "seed": 1,
+   "seconds": 326.78858709335327,
+   "pilot_noise_op_sq": 2.2384855107825916
+  },
+  {
+   "cfg_id": "phase_g0.2_eta1.0",
+   "seed": 2,
+   "seconds": 327.0934784412384,
+   "pilot_noise_op_sq": 2.6184257855275592
+  },
+  {
+   "cfg_id": "phase_g0.2_eta1.0",
+   "seed": 4,
+   "seconds": 325.3864076137543,
+   "pilot_noise_op_sq": 2.5215266989685565
+  },
+  {
+   "cfg_id": "phase_g0.2_eta1.0",
+   "seed": 5,
+   "seconds": 310.9156255722046,
+   "pilot_noise_op_sq": 2.9122065515453777
+  },
+  {
+   "cfg_id": "phase_g0.2_eta1.0",
+   "seed": 3,
+   "seconds": 350.8582293987274,
+   "pilot_noise_op_sq": 2.36960277966332
+  },
+  {
+   "cfg_id": "phase_g0.2_eta1.0",
+   "seed": 6,
+   "seconds": 331.61001205444336,
+   "pilot_noise_op_sq": 2.2383264831404146
+  },
+  {
+   "cfg_id": "phase_g0.2_eta1.0",
+   "seed": 7,
+   "seconds": 318.17634654045105,
+   "pilot_noise_op_sq": 2.7597179875068445
+  },
+  {
+   "cfg_id": "phase_g0.2_eta3.0",
+   "seed": 6,
+   "seconds": 307.1683511734009,
+   "pilot_noise_op_sq": 11.650563580913127
+  },
+  {
+   "cfg_id": "phase_g0.2_eta1.0",
+   "seed": 8,
+   "seconds": 353.08329224586487,
+   "pilot_noise_op_sq": 2.6209363995514066
+  },
+  {
+   "cfg_id": "phase_g0.2_eta3.0",
+   "seed": 2,
+   "seconds": 345.4686756134033,
+   "pilot_noise_op_sq": 13.500027074431339
+  },
+  {
+   "cfg_id": "phase_g0.2_eta3.0",
+   "seed": 0,
+   "seconds": 355.4511501789093,
+   "pilot_noise_op_sq": 12.684838269543466
+  },
+  {
+   "cfg_id": "phase_g0.2_eta3.0",
+   "seed": 4,
+   "seconds": 348.22812938690186,
+   "pilot_noise_op_sq": 13.688214369378993
+  },
+  {
+   "cfg_id": "phase_g0.2_eta1.0",
+   "seed": 9,
+   "seconds": 381.82666659355164,
+   "pilot_noise_op_sq": 2.660545949074268
+  },
+  {
+   "cfg_id": "phase_g0.2_eta3.0",
+   "seed": 1,
+   "seconds": 374.1198036670685,
+   "pilot_noise_op_sq": 12.024091351859239
+  },
+  {
+   "cfg_id": "phase_g0.2_eta3.0",
+   "seed": 3,
+   "seconds": 379.4603841304779,
+   "pilot_noise_op_sq": 13.493883087118899
+  },
+  {
+   "cfg_id": "phase_g0.2_eta3.0",
+   "seed": 5,
+   "seconds": 386.70614528656006,
+   "pilot_noise_op_sq": 14.452275578526555
+  },
+  {
+   "cfg_id": "phase_g0.2_eta3.0",
+   "seed": 9,
+   "seconds": 370.584618806839,
+   "pilot_noise_op_sq": 13.37885381980674
+  },
+  {
+   "cfg_id": "phase_g0.2_eta3.0",
+   "seed": 7,
+   "seconds": 390.0112793445587,
+   "pilot_noise_op_sq": 12.72553082364502
+  },
+  {
+   "cfg_id": "phase_g0.2_eta3.0",
+   "seed": 8,
+   "seconds": 391.0323987007141,
+   "pilot_noise_op_sq": 13.137701017339339
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.0",
+   "seed": 0,
+   "seconds": 407.97442412376404,
+   "pilot_noise_op_sq": 4.8655199151779325
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.0",
+   "seed": 1,
+   "seconds": 410.81054401397705,
+   "pilot_noise_op_sq": 4.73801922061489
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.0",
+   "seed": 2,
+   "seconds": 425.646271944046,
+   "pilot_noise_op_sq": 5.048986390714221
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.0",
+   "seed": 3,
+   "seconds": 426.6146719455719,
+   "pilot_noise_op_sq": 4.967494722518702
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.0",
+   "seed": 4,
+   "seconds": 428.93721652030945,
+   "pilot_noise_op_sq": 5.5794067767542
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.0",
+   "seed": 6,
+   "seconds": 430.609769821167,
+   "pilot_noise_op_sq": 5.191823222781364
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.0",
+   "seed": 8,
+   "seconds": 410.5050253868103,
+   "pilot_noise_op_sq": 5.008031205441526
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.0",
+   "seed": 5,
+   "seconds": 474.1886954307556,
+   "pilot_noise_op_sq": 5.578093619954276
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.0",
+   "seed": 7,
+   "seconds": 554.8602321147919,
+   "pilot_noise_op_sq": 5.784952937642207
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.1",
+   "seed": 2,
+   "seconds": 604.2523164749146,
+   "pilot_noise_op_sq": 5.077398646588772
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.1",
+   "seed": 0,
+   "seconds": 655.0105304718018,
+   "pilot_noise_op_sq": 4.904871603132747
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.1",
+   "seed": 1,
+   "seconds": 658.7204387187958,
+   "pilot_noise_op_sq": 4.729133274040306
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.0",
+   "seed": 9,
+   "seconds": 674.8256409168243,
+   "pilot_noise_op_sq": 5.50079087212048
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.1",
+   "seed": 5,
+   "seconds": 630.5270698070526,
+   "pilot_noise_op_sq": 5.639348345496599
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.1",
+   "seed": 4,
+   "seconds": 638.9995336532593,
+   "pilot_noise_op_sq": 5.625359299462102
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.1",
+   "seed": 3,
+   "seconds": 664.5371699333191,
+   "pilot_noise_op_sq": 4.9465697794885894
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.1",
+   "seed": 6,
+   "seconds": 636.8194942474365,
+   "pilot_noise_op_sq": 5.151527411162348
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.1",
+   "seed": 8,
+   "seconds": 626.9996912479401,
+   "pilot_noise_op_sq": 5.04345524438605
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.1",
+   "seed": 7,
+   "seconds": 646.3912854194641,
+   "pilot_noise_op_sq": 5.950177838990772
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.1",
+   "seed": 9,
+   "seconds": 665.6486036777496,
+   "pilot_noise_op_sq": 5.450226223443338
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.3",
+   "seed": 1,
+   "seconds": 578.6984770298004,
+   "pilot_noise_op_sq": 5.102898310534331
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.3",
+   "seed": 0,
+   "seconds": 587.5807530879974,
+   "pilot_noise_op_sq": 5.34559402413221
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.3",
+   "seed": 2,
+   "seconds": 589.5457098484039,
+   "pilot_noise_op_sq": 5.448905175090346
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.3",
+   "seed": 4,
+   "seconds": 557.6354200839996,
+   "pilot_noise_op_sq": 5.923269085438849
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.3",
+   "seed": 3,
+   "seconds": 577.1172232627869,
+   "pilot_noise_op_sq": 5.1640360168497885
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.3",
+   "seed": 6,
+   "seconds": 550.3110868930817,
+   "pilot_noise_op_sq": 5.327898845040574
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.3",
+   "seed": 5,
+   "seconds": 577.380756855011,
+   "pilot_noise_op_sq": 6.072327909883045
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.3",
+   "seed": 9,
+   "seconds": 345.15403866767883,
+   "pilot_noise_op_sq": 5.633310297040924
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.3",
+   "seed": 7,
+   "seconds": 558.1643898487091,
+   "pilot_noise_op_sq": 6.536082323988793
+  },
+  {
+   "cfg_id": "phase_g0.4_eta0.3",
+   "seed": 8,
+   "seconds": 465.1470971107483,
+   "pilot_noise_op_sq": 5.525198033533829
+  },
+  {
+   "cfg_id": "phase_g0.4_eta1.0",
+   "seed": 4,
+   "seconds": 322.82911705970764,
+   "pilot_noise_op_sq": 10.086106795874212
+  },
+  {
+   "cfg_id": "phase_g0.4_eta1.0",
+   "seed": 0,
+   "seconds": 343.71541023254395,
+   "pilot_noise_op_sq": 10.304239650643803
+  },
+  {
+   "cfg_id": "phase_g0.4_eta1.0",
+   "seed": 1,
+   "seconds": 342.7980568408966,
+   "pilot_noise_op_sq": 8.953942043130349
+  },
+  {
+   "cfg_id": "phase_g0.4_eta1.0",
+   "seed": 2,
+   "seconds": 343.1587655544281,
+   "pilot_noise_op_sq": 10.473703142110233
+  },
+  {
+   "cfg_id": "phase_g0.4_eta1.0",
+   "seed": 3,
+   "seconds": 346.14045000076294,
+   "pilot_noise_op_sq": 9.478411118653293
+  },
+  {
+   "cfg_id": "phase_g0.4_eta1.0",
+   "seed": 5,
+   "seconds": 333.2803966999054,
+   "pilot_noise_op_sq": 11.648826206181514
+  },
+  {
+   "cfg_id": "phase_g0.4_eta1.0",
+   "seed": 6,
+   "seconds": 337.63090085983276,
+   "pilot_noise_op_sq": 8.953305932561653
+  },
+  {
+   "cfg_id": "phase_g0.4_eta1.0",
+   "seed": 7,
+   "seconds": 318.75451469421387,
+   "pilot_noise_op_sq": 11.038871950027378
+  },
+  {
+   "cfg_id": "phase_g0.4_eta1.0",
+   "seed": 8,
+   "seconds": 329.9145495891571,
+   "pilot_noise_op_sq": 10.483745598205616
+  },
+  {
+   "cfg_id": "phase_g0.4_eta1.0",
+   "seed": 9,
+   "seconds": 299.5662417411804,
+   "pilot_noise_op_sq": 10.642183796297061
+  },
+  {
+   "cfg_id": "phase_g0.4_eta3.0",
+   "seed": 1,
+   "seconds": 244.2997055053711,
+   "pilot_noise_op_sq": 48.09636540743696
+  },
+  {
+   "cfg_id": "phase_g0.4_eta3.0",
+   "seed": 0,
+   "seconds": 251.83811283111572,
+   "pilot_noise_op_sq": 50.73935307817386
+  },
+  {
+   "cfg_id": "phase_g0.4_eta3.0",
+   "seed": 2,
+   "seconds": 224.19645166397095,
+   "pilot_noise_op_sq": 54.00010829772538
+  },
+  {
+   "cfg_id": "phase_g0.4_eta3.0",
+   "seed": 4,
+   "seconds": 214.50460624694824,
+   "pilot_noise_op_sq": 54.75285747751596
+  },
+  {
+   "cfg_id": "phase_g0.4_eta3.0",
+   "seed": 3,
+   "seconds": 229.81484460830688,
+   "pilot_noise_op_sq": 53.97553234847553
+  },
+  {
+   "cfg_id": "phase_g0.4_eta3.0",
+   "seed": 5,
+   "seconds": 210.5366382598877,
+   "pilot_noise_op_sq": 57.809102314106134
+  },
+  {
+   "cfg_id": "phase_g0.4_eta3.0",
+   "seed": 6,
+   "seconds": 193.07719826698303,
+   "pilot_noise_op_sq": 46.602254323652495
+  },
+  {
+   "cfg_id": "phase_g0.4_eta3.0",
+   "seed": 9,
+   "seconds": 177.69678902626038,
+   "pilot_noise_op_sq": 53.515415279226914
+  },
+  {
+   "cfg_id": "phase_g0.4_eta3.0",
+   "seed": 7,
+   "seconds": 189.86783862113953,
+   "pilot_noise_op_sq": 50.90212329458003
+  },
+  {
+   "cfg_id": "phase_g0.4_eta3.0",
+   "seed": 8,
+   "seconds": 180.91010808944702,
+   "pilot_noise_op_sq": 52.55080406935738
+  }
+ ],
+ "numpy": "2.5.5",
+ "protocol_version": 1.0
+}

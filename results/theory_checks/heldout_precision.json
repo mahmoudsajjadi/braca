@@ -1,0 +1,97 @@
+{
+  "layers": 53,
+  "cases": 212,
+  "sign_hits": 424,
+  "sign_total": 424,
+  "signs_by_precision": {
+    "4": 212,
+    "8": 212
+  },
+  "by_cap_pct": {
+    "5": {
+      "relative_errors": {
+        "sq_error_32": 0.9113782372303048,
+        "sq_error_8": 0.7475638731932738,
+        "sq_error_4": 0.6189665084227479,
+        "selected_sq_error": 0.6189665084227479,
+        "oracle_sq_error": 0.6189665084227479
+      },
+      "selected_precision_counts": {
+        "4": 53
+      },
+      "residual_comparison_layers": 0,
+      "paired_relative_errors": {},
+      "selected_wins_against_residual": 0
+    },
+    "10": {
+      "relative_errors": {
+        "sq_error_32": 0.8495789434576733,
+        "sq_error_8": 0.5704454924577737,
+        "sq_error_4": 0.39530907432966056,
+        "selected_sq_error": 0.39530907432966056,
+        "oracle_sq_error": 0.39530907432966056
+      },
+      "selected_precision_counts": {
+        "4": 53
+      },
+      "residual_comparison_layers": 53,
+      "paired_relative_errors": {
+        "selected_sq_error": 0.39530907432966056,
+        "residual_sq_error": 0.5243597399989143
+      },
+      "selected_wins_against_residual": 50
+    },
+    "20": {
+      "relative_errors": {
+        "sq_error_32": 0.745169707743714,
+        "sq_error_8": 0.2969991860583686,
+        "sq_error_4": 0.2668247414291254,
+        "selected_sq_error": 0.256655116296305,
+        "oracle_sq_error": 0.25380754808448835
+      },
+      "selected_precision_counts": {
+        "4": 36,
+        "8": 17
+      },
+      "residual_comparison_layers": 53,
+      "paired_relative_errors": {
+        "selected_sq_error": 0.256655116296305,
+        "residual_sq_error": 0.22147272036267415
+      },
+      "selected_wins_against_residual": 10
+    },
+    "35": {
+      "relative_errors": {
+        "sq_error_32": 0.6094772699575148,
+        "sq_error_8": 0.03040938930600991,
+        "sq_error_4": 0.26679100996523314,
+        "selected_sq_error": 0.03040938930600991,
+        "oracle_sq_error": 0.03040938930600991
+      },
+      "selected_precision_counts": {
+        "8": 53
+      },
+      "residual_comparison_layers": 53,
+      "paired_relative_errors": {
+        "selected_sq_error": 0.03040938930600991,
+        "residual_sq_error": 0.1849610985158491
+      },
+      "selected_wins_against_residual": 53
+    }
+  },
+  "serialization": {
+    "file_bytes": 18077284,
+    "conv_payload_bytes": 9362114,
+    "fixed_tensor_bytes": 8621384,
+    "overhead_bytes": 93786,
+    "conv_cap_bytes": 9381938,
+    "sha256": "94ed59e5de25a5766eda434f6a82da142ff08d3a0c3252c71593915d4f94907c",
+    "all_round_trips_passed": true
+  },
+  "protocol": "1.18",
+  "run_at": "2026-12-05T18:49:42+00:00",
+  "checkpoint_url": "https://download.pytorch.org/models/resnet50-11ad3fa6.pth",
+  "checkpoint_sha256": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+  "torch": "2.11.0+cu128",
+  "numpy": "2.5.4"
+}

@@ -1,0 +1,582 @@
+{
+  "seed": 20261204,
+  "cases": [
+    {
+      "m": 3,
+      "n": 5,
+      "bits": 2,
+      "k": 0,
+      "r": 0,
+      "factor_bytes": 0,
+      "dense_bytes": 16
+    },
+    {
+      "m": 3,
+      "n": 5,
+      "bits": 2,
+      "k": 1,
+      "r": 0,
+      "factor_bytes": 10,
+      "dense_bytes": 16
+    },
+    {
+      "m": 3,
+      "n": 5,
+      "bits": 2,
+      "k": 1,
+      "r": 1,
+      "factor_bytes": 42,
+      "dense_bytes": 48
+    },
+    {
+      "m": 3,
+      "n": 5,
+      "bits": 2,
+      "k": 3,
+      "r": 2,
+      "factor_bytes": 94,
+      "dense_bytes": 80
+    },
+    {
+      "m": 3,
+      "n": 5,
+      "bits": 3,
+      "k": 0,
+      "r": 0,
+      "factor_bytes": 0,
+      "dense_bytes": 18
+    },
+    {
+      "m": 3,
+      "n": 5,
+      "bits": 3,
+      "k": 1,
+      "r": 0,
+      "factor_bytes": 11,
+      "dense_bytes": 18
+    },
+    {
+      "m": 3,
+      "n": 5,
+      "bits": 3,
+      "k": 1,
+      "r": 1,
+      "factor_bytes": 43,
+      "dense_bytes": 50
+    },
+    {
+      "m": 3,
+      "n": 5,
+      "bits": 3,
+      "k": 3,
+      "r": 2,
+      "factor_bytes": 97,
+      "dense_bytes": 82
+    },
+    {
+      "m": 3,
+      "n": 5,
+      "bits": 4,
+      "k": 0,
+      "r": 0,
+      "factor_bytes": 0,
+      "dense_bytes": 20
+    },
+    {
+      "m": 3,
+      "n": 5,
+      "bits": 4,
+      "k": 1,
+      "r": 0,
+      "factor_bytes": 12,
+      "dense_bytes": 20
+    },
+    {
+      "m": 3,
+      "n": 5,
+      "bits": 4,
+      "k": 1,
+      "r": 1,
+      "factor_bytes": 44,
+      "dense_bytes": 52
+    },
+    {
+      "m": 3,
+      "n": 5,
+      "bits": 4,
+      "k": 3,
+      "r": 2,
+      "factor_bytes": 100,
+      "dense_bytes": 84
+    },
+    {
+      "m": 3,
+      "n": 5,
+      "bits": 8,
+      "k": 0,
+      "r": 0,
+      "factor_bytes": 0,
+      "dense_bytes": 27
+    },
+    {
+      "m": 3,
+      "n": 5,
+      "bits": 8,
+      "k": 1,
+      "r": 0,
+      "factor_bytes": 16,
+      "dense_bytes": 27
+    },
+    {
+      "m": 3,
+      "n": 5,
+      "bits": 8,
+      "k": 1,
+      "r": 1,
+      "factor_bytes": 48,
+      "dense_bytes": 59
+    },
+    {
+      "m": 3,
+      "n": 5,
+      "bits": 8,
+      "k": 3,
+      "r": 2,
+      "factor_bytes": 112,
+      "dense_bytes": 91
+    },
+    {
+      "m": 7,
+      "n": 10,
+      "bits": 2,
+      "k": 0,
+      "r": 0,
+      "factor_bytes": 0,
+      "dense_bytes": 46
+    },
+    {
+      "m": 7,
+      "n": 10,
+      "bits": 2,
+      "k": 1,
+      "r": 0,
+      "factor_bytes": 13,
+      "dense_bytes": 46
+    },
+    {
+      "m": 7,
+      "n": 10,
+      "bits": 2,
+      "k": 1,
+      "r": 1,
+      "factor_bytes": 81,
+      "dense_bytes": 114
+    },
+    {
+      "m": 7,
+      "n": 10,
+      "bits": 2,
+      "k": 7,
+      "r": 2,
+      "factor_bytes": 227,
+      "dense_bytes": 182
+    },
+    {
+      "m": 7,
+      "n": 10,
+      "bits": 3,
+      "k": 0,
+      "r": 0,
+      "factor_bytes": 0,
+      "dense_bytes": 55
+    },
+    {
+      "m": 7,
+      "n": 10,
+      "bits": 3,
+      "k": 1,
+      "r": 0,
+      "factor_bytes": 15,
+      "dense_bytes": 55
+    },
+    {
+      "m": 7,
+      "n": 10,
+      "bits": 3,
+      "k": 1,
+      "r": 1,
+      "factor_bytes": 83,
+      "dense_bytes": 123
+    },
+    {
+      "m": 7,
+      "n": 10,
+      "bits": 3,
+      "k": 7,
+      "r": 2,
+      "factor_bytes": 241,
+      "dense_bytes": 191
+    },
+    {
+      "m": 7,
+      "n": 10,
+      "bits": 4,
+      "k": 0,
+      "r": 0,
+      "factor_bytes": 0,
+      "dense_bytes": 63
+    },
+    {
+      "m": 7,
+      "n": 10,
+      "bits": 4,
+      "k": 1,
+      "r": 0,
+      "factor_bytes": 17,
+      "dense_bytes": 63
+    },
+    {
+      "m": 7,
+      "n": 10,
+      "bits": 4,
+      "k": 1,
+      "r": 1,
+      "factor_bytes": 85,
+      "dense_bytes": 131
+    },
+    {
+      "m": 7,
+      "n": 10,
+      "bits": 4,
+      "k": 7,
+      "r": 2,
+      "factor_bytes": 255,
+      "dense_bytes": 199
+    },
+    {
+      "m": 7,
+      "n": 10,
+      "bits": 8,
+      "k": 0,
+      "r": 0,
+      "factor_bytes": 0,
+      "dense_bytes": 98
+    },
+    {
+      "m": 7,
+      "n": 10,
+      "bits": 8,
+      "k": 1,
+      "r": 0,
+      "factor_bytes": 25,
+      "dense_bytes": 98
+    },
+    {
+      "m": 7,
+      "n": 10,
+      "bits": 8,
+      "k": 1,
+      "r": 1,
+      "factor_bytes": 93,
+      "dense_bytes": 166
+    },
+    {
+      "m": 7,
+      "n": 10,
+      "bits": 8,
+      "k": 7,
+      "r": 2,
+      "factor_bytes": 311,
+      "dense_bytes": 234
+    },
+    {
+      "m": 32,
+      "n": 17,
+      "bits": 2,
+      "k": 0,
+      "r": 0,
+      "factor_bytes": 0,
+      "dense_bytes": 264
+    },
+    {
+      "m": 32,
+      "n": 17,
+      "bits": 2,
+      "k": 1,
+      "r": 0,
+      "factor_bytes": 21,
+      "dense_bytes": 264
+    },
+    {
+      "m": 32,
+      "n": 17,
+      "bits": 2,
+      "k": 1,
+      "r": 1,
+      "factor_bytes": 217,
+      "dense_bytes": 460
+    },
+    {
+      "m": 32,
+      "n": 17,
+      "bits": 2,
+      "k": 17,
+      "r": 2,
+      "factor_bytes": 749,
+      "dense_bytes": 656
+    },
+    {
+      "m": 32,
+      "n": 17,
+      "bits": 3,
+      "k": 0,
+      "r": 0,
+      "factor_bytes": 0,
+      "dense_bytes": 332
+    },
+    {
+      "m": 32,
+      "n": 17,
+      "bits": 3,
+      "k": 1,
+      "r": 0,
+      "factor_bytes": 27,
+      "dense_bytes": 332
+    },
+    {
+      "m": 32,
+      "n": 17,
+      "bits": 3,
+      "k": 1,
+      "r": 1,
+      "factor_bytes": 223,
+      "dense_bytes": 528
+    },
+    {
+      "m": 32,
+      "n": 17,
+      "bits": 3,
+      "k": 17,
+      "r": 2,
+      "factor_bytes": 851,
+      "dense_bytes": 724
+    },
+    {
+      "m": 32,
+      "n": 17,
+      "bits": 4,
+      "k": 0,
+      "r": 0,
+      "factor_bytes": 0,
+      "dense_bytes": 400
+    },
+    {
+      "m": 32,
+      "n": 17,
+      "bits": 4,
+      "k": 1,
+      "r": 0,
+      "factor_bytes": 33,
+      "dense_bytes": 400
+    },
+    {
+      "m": 32,
+      "n": 17,
+      "bits": 4,
+      "k": 1,
+      "r": 1,
+      "factor_bytes": 229,
+      "dense_bytes": 596
+    },
+    {
+      "m": 32,
+      "n": 17,
+      "bits": 4,
+      "k": 17,
+      "r": 2,
+      "factor_bytes": 953,
+      "dense_bytes": 792
+    },
+    {
+      "m": 32,
+      "n": 17,
+      "bits": 8,
+      "k": 0,
+      "r": 0,
+      "factor_bytes": 0,
+      "dense_bytes": 672
+    },
+    {
+      "m": 32,
+      "n": 17,
+      "bits": 8,
+      "k": 1,
+      "r": 0,
+      "factor_bytes": 57,
+      "dense_bytes": 672
+    },
+    {
+      "m": 32,
+      "n": 17,
+      "bits": 8,
+      "k": 1,
+      "r": 1,
+      "factor_bytes": 253,
+      "dense_bytes": 868
+    },
+    {
+      "m": 32,
+      "n": 17,
+      "bits": 8,
+      "k": 17,
+      "r": 2,
+      "factor_bytes": 1361,
+      "dense_bytes": 1064
+    },
+    {
+      "m": 32,
+      "n": 64,
+      "bits": 2,
+      "k": 0,
+      "r": 0,
+      "factor_bytes": 0,
+      "dense_bytes": 640
+    },
+    {
+      "m": 32,
+      "n": 64,
+      "bits": 2,
+      "k": 1,
+      "r": 0,
+      "factor_bytes": 32,
+      "dense_bytes": 640
+    },
+    {
+      "m": 32,
+      "n": 64,
+      "bits": 2,
+      "k": 1,
+      "r": 1,
+      "factor_bytes": 416,
+      "dense_bytes": 1024
+    },
+    {
+      "m": 32,
+      "n": 64,
+      "bits": 2,
+      "k": 32,
+      "r": 2,
+      "factor_bytes": 1792,
+      "dense_bytes": 1408
+    },
+    {
+      "m": 32,
+      "n": 64,
+      "bits": 3,
+      "k": 0,
+      "r": 0,
+      "factor_bytes": 0,
+      "dense_bytes": 896
+    },
+    {
+      "m": 32,
+      "n": 64,
+      "bits": 3,
+      "k": 1,
+      "r": 0,
+      "factor_bytes": 44,
+      "dense_bytes": 896
+    },
+    {
+      "m": 32,
+      "n": 64,
+      "bits": 3,
+      "k": 1,
+      "r": 1,
+      "factor_bytes": 428,
+      "dense_bytes": 1280
+    },
+    {
+      "m": 32,
+      "n": 64,
+      "bits": 3,
+      "k": 32,
+      "r": 2,
+      "factor_bytes": 2176,
+      "dense_bytes": 1664
+    },
+    {
+      "m": 32,
+      "n": 64,
+      "bits": 4,
+      "k": 0,
+      "r": 0,
+      "factor_bytes": 0,
+      "dense_bytes": 1152
+    },
+    {
+      "m": 32,
+      "n": 64,
+      "bits": 4,
+      "k": 1,
+      "r": 0,
+      "factor_bytes": 56,
+      "dense_bytes": 1152
+    },
+    {
+      "m": 32,
+      "n": 64,
+      "bits": 4,
+      "k": 1,
+      "r": 1,
+      "factor_bytes": 440,
+      "dense_bytes": 1536
+    },
+    {
+      "m": 32,
+      "n": 64,
+      "bits": 4,
+      "k": 32,
+      "r": 2,
+      "factor_bytes": 2560,
+      "dense_bytes": 1920
+    },
+    {
+      "m": 32,
+      "n": 64,
+      "bits": 8,
+      "k": 0,
+      "r": 0,
+      "factor_bytes": 0,
+      "dense_bytes": 2176
+    },
+    {
+      "m": 32,
+      "n": 64,
+      "bits": 8,
+      "k": 1,
+      "r": 0,
+      "factor_bytes": 104,
+      "dense_bytes": 2176
+    },
+    {
+      "m": 32,
+      "n": 64,
+      "bits": 8,
+      "k": 1,
+      "r": 1,
+      "factor_bytes": 488,
+      "dense_bytes": 2560
+    },
+    {
+      "m": 32,
+      "n": 64,
+      "bits": 8,
+      "k": 32,
+      "r": 2,
+      "factor_bytes": 4096,
+      "dense_bytes": 2944
+    }
+  ],
+  "all_passed": true
+}

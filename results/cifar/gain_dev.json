@@ -1,0 +1,216 @@
+{
+ "rows": [
+  {
+   "budget_frac": 0.1,
+   "gain": "energy",
+   "source_val_acc": 0.182,
+   "sum_k": 1008,
+   "min_k": 1,
+   "layer4_k": [
+    51,
+    1,
+    170,
+    11,
+    1
+   ]
+  },
+  {
+   "budget_frac": 0.1,
+   "gain": "relative",
+   "source_val_acc": 0.2036,
+   "sum_k": 1065,
+   "min_k": 1,
+   "layer4_k": [
+    18,
+    1,
+    151,
+    1,
+    1
+   ]
+  },
+  {
+   "budget_frac": 0.1,
+   "gain": "whitened",
+   "source_val_acc": 0.853,
+   "sum_k": 655,
+   "min_k": 10,
+   "layer4_k": [
+    50,
+    27,
+    47,
+    37,
+    10
+   ]
+  },
+  {
+   "budget_frac": 0.1,
+   "gain": "whitened_rel",
+   "source_val_acc": 0.8844,
+   "sum_k": 757,
+   "min_k": 10,
+   "layer4_k": [
+    37,
+    23,
+    69,
+    20,
+    10
+   ]
+  },
+  {
+   "budget_frac": 0.1,
+   "gain": "uniform",
+   "source_val_acc": 0.8562,
+   "sum_k": 589,
+   "min_k": 31,
+   "layer4_k": [
+    31,
+    31,
+    31,
+    31,
+    31
+   ]
+  },
+  {
+   "budget_frac": 0.2,
+   "gain": "energy",
+   "source_val_acc": 0.9026,
+   "sum_k": 1488,
+   "min_k": 9,
+   "layer4_k": [
+    156,
+    12,
+    170,
+    41,
+    9
+   ]
+  },
+  {
+   "budget_frac": 0.2,
+   "gain": "relative",
+   "source_val_acc": 0.914,
+   "sum_k": 1553,
+   "min_k": 10,
+   "layer4_k": [
+    54,
+    13,
+    170,
+    11,
+    10
+   ]
+  },
+  {
+   "budget_frac": 0.2,
+   "gain": "whitened",
+   "source_val_acc": 0.9186,
+   "sum_k": 1228,
+   "min_k": 15,
+   "layer4_k": [
+    92,
+    61,
+    115,
+    73,
+    15
+   ]
+  },
+  {
+   "budget_frac": 0.2,
+   "gain": "whitened_rel",
+   "source_val_acc": 0.9204,
+   "sum_k": 1335,
+   "min_k": 19,
+   "layer4_k": [
+    68,
+    55,
+    161,
+    47,
+    19
+   ]
+  },
+  {
+   "budget_frac": 0.2,
+   "gain": "uniform",
+   "source_val_acc": 0.917,
+   "sum_k": 868,
+   "min_k": 62,
+   "layer4_k": [
+    62,
+    62,
+    62,
+    62,
+    62
+   ]
+  },
+  {
+   "budget_frac": 0.35,
+   "gain": "energy",
+   "source_val_acc": 0.9238,
+   "sum_k": 2009,
+   "min_k": 10,
+   "layer4_k": [
+    298,
+    29,
+    170,
+    175,
+    10
+   ]
+  },
+  {
+   "budget_frac": 0.35,
+   "gain": "relative",
+   "source_val_acc": 0.9284,
+   "sum_k": 2144,
+   "min_k": 13,
+   "layer4_k": [
+    174,
+    51,
+    170,
+    41,
+    13
+   ]
+  },
+  {
+   "budget_frac": 0.35,
+   "gain": "whitened",
+   "source_val_acc": 0.9262,
+   "sum_k": 1918,
+   "min_k": 43,
+   "layer4_k": [
+    170,
+    109,
+    170,
+    135,
+    43
+   ]
+  },
+  {
+   "budget_frac": 0.35,
+   "gain": "whitened_rel",
+   "source_val_acc": 0.9264,
+   "sum_k": 1962,
+   "min_k": 55,
+   "layer4_k": [
+    124,
+    107,
+    170,
+    91,
+    58
+   ]
+  },
+  {
+   "budget_frac": 0.35,
+   "gain": "uniform",
+   "source_val_acc": 0.9248,
+   "sum_k": 1368,
+   "min_k": 114,
+   "layer4_k": [
+    114,
+    114,
+    114,
+    114,
+    114
+   ]
+  }
+ ],
+ "dense_source_val_acc": 0.929,
+ "data": "CIFAR-10 training images only (45k/5k split of cifar_source.py)"
+}

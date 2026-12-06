@@ -1,0 +1,26 @@
+{
+  "instances": 2800,
+  "within_one_percent_instances": 2414,
+  "within_one_percent_exact_selection": 0.9324772162386081,
+  "median_regret_pct": 0.0,
+  "p95_regret_pct": 0.014785015554059089,
+  "worst_regret_pct": 23.02635592340855,
+  "controlled_coordinate_example": {
+    "feasible_plans": 265,
+    "sample_sizes": 300,
+    "threshold": 7.999999999999998,
+    "matched": true
+  },
+  "sensing": {
+    "phase": {
+      "solves": 4250,
+      "objective_checks_passed": 4250,
+      "uniform_restricted_bound_certified": false
+    },
+    "ofat": {
+      "solves": 11144,
+      "objective_checks_passed": 11142,
+      "uniform_restricted_bound_certified": false
+    }
+  }
+}

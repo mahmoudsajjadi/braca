@@ -1,0 +1,27 @@
+{
+  "rows": 32,
+  "columns": 3,
+  "budget_bytes": 160,
+  "base_bits": 4,
+  "adapter_bits": 32,
+  "singular_values": [
+    4,
+    2,
+    1
+  ],
+  "adapter_gains": [
+    0,
+    0,
+    0
+  ],
+  "base_column_steps": [
+    0.001,
+    0.001,
+    0.001
+  ],
+  "base_row_steps": [
+    0.001,
+    0.001,
+    0.001
+  ]
+}

@@ -1,0 +1,15 @@
+{
+ "gpu": "NVIDIA GeForce RTX 4070",
+ "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+ "cpu_model": "Intel Core i7-14700F",
+ "ram_gb": 31.7,
+ "torch": "2.11.0+cu128",
+ "cuda": "12.8",
+ "precision": "fp32 weights, fp32 compute (no autocast) for measurements",
+ "cpu_threads": 1,
+ "warmup_gpu": 20,
+ "reps_gpu": 100,
+ "warmup_cpu": 10,
+ "reps_cpu": 50,
+ "os": "Windows-11-10.0.26200-SP0"
+}

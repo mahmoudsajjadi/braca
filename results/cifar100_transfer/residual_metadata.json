@@ -1,0 +1,60 @@
+{
+  "protocol": "1.20",
+  "run_at": "2026-12-05T19:05:39+00:00",
+  "layer_shapes": {
+    "layer4.0.conv1": [
+      512,
+      1024,
+      1,
+      1
+    ],
+    "layer4.0.conv3": [
+      2048,
+      512,
+      1,
+      1
+    ],
+    "layer4.0.downsample.0": [
+      2048,
+      1024,
+      1,
+      1
+    ],
+    "layer4.1.conv1": [
+      512,
+      2048,
+      1,
+      1
+    ],
+    "layer4.1.conv3": [
+      2048,
+      512,
+      1,
+      1
+    ],
+    "layer4.2.conv1": [
+      512,
+      2048,
+      1,
+      1
+    ],
+    "layer4.2.conv3": [
+      2048,
+      512,
+      1,
+      1
+    ]
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "per_class": [
+    5,
+    20
+  ],
+  "checkpoint_sha256": "11ad3fa62ca79e40addfd354a8ec4b7c75143b3038b8d2a807fbc68deab379ca",
+  "epochs": 5,
+  "learning_rate": 0.001
+}

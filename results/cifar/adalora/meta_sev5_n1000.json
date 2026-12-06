@@ -1,0 +1,17 @@
+{
+ "wall_seconds": 2306.5175325870514,
+ "epochs": 20,
+ "torch": "2.11.0+cu128",
+ "gpu": "NVIDIA GeForce RTX 4070",
+ "r0": 6,
+ "r_target_bytes_equivalent": 4,
+ "orth_weight": 0.1,
+ "t_init": 0.1,
+ "t_final": 0.3,
+ "beta": 0.85,
+ "lr_adapt": [
+  0.0003,
+  0.001
+ ],
+ "protocol_version": 1.4
+}

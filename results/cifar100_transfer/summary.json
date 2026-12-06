@@ -1,0 +1,78 @@
+{
+  "cohorts": {
+    "500": {
+      "policies": {
+        "zero": {
+          "accuracy": 13.226666666666667,
+          "time_median": 1.1962166000157595
+        },
+        "reduced": {
+          "accuracy": 13.226666666666667,
+          "time_median": 2.6856858999235556
+        },
+        "full": {
+          "accuracy": 13.226666666666667,
+          "time_median": 5.543567399843596
+        },
+        "braca": {
+          "accuracy": 13.449999999999998,
+          "time_median": 34.694779700017534,
+          "adapter_bytes_max": 0
+        },
+        "residual_svd": {
+          "accuracy": 14.013333333333334,
+          "time_median": 1.5686348000308499
+        },
+        "zero_update": {
+          "accuracy": 11.546666666666667,
+          "time_median": 1.5280147000448778
+        }
+      },
+      "braca_minus_reduced_pp": 0.2233333333333328,
+      "reduced_zero_count": 3,
+      "full_zero_count": 3,
+      "evaluation_seeds": 3
+    },
+    "2000": {
+      "policies": {
+        "zero": {
+          "accuracy": 37.87666666666667,
+          "time_median": 3.6975003000115976
+        },
+        "reduced": {
+          "accuracy": 37.87666666666667,
+          "time_median": 7.744924900121987
+        },
+        "full": {
+          "accuracy": 37.32333333333334,
+          "time_median": 15.995144400163554
+        },
+        "braca": {
+          "accuracy": 38.083333333333336,
+          "time_median": 54.014853499946184,
+          "adapter_bytes_max": 10240
+        },
+        "residual_svd": {
+          "accuracy": 38.36666666666667,
+          "time_median": 4.258011199999601
+        },
+        "zero_update": {
+          "accuracy": 36.97666666666667,
+          "time_median": 4.415895499987528
+        }
+      },
+      "braca_minus_reduced_pp": 0.2066666666666661,
+      "reduced_zero_count": 3,
+      "full_zero_count": 2,
+      "evaluation_seeds": 3
+    }
+  },
+  "layers": 7,
+  "model_cap_mib": 63.66029357910156,
+  "eligible_cap_mib": 3.0,
+  "fixed_mib": 60.66029357910156,
+  "cells": 6,
+  "residual_baseline_bits": [
+    3
+  ]
+}

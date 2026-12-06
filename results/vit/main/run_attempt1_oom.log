@@ -1,0 +1,105 @@
+{'corruption': 'gaussian_noise', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'zero_shot_dense', 'budget_frac': nan, 'bytes': 21368104, 'val_acc': 0.516, 'test_acc': 0.5218}
+{'corruption': 'gaussian_noise', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'full_ft_dense', 'budget_frac': nan, 'bytes': 21368104, 'val_acc': 0.699, 'test_acc': 0.6847, 'lr': 0.0003, 'trainable': 5342026, 'train_seconds': 35.0354}
+{'corruption': 'gaussian_noise', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'braca_wrel', 'budget_frac': 0.05, 'budget_bytes': 1196123, 'bytes': 1195816, 'val_acc': 0.226, 'test_acc': 0.217, 'lr': 0.001, 'trainable': 11530, 'train_seconds': 44.6904, 'sum_k': 382, 'sum_r': 0, 'n_dense': 0, 'selection_seconds': 56.2496}
+{'corruption': 'gaussian_noise', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'braca_quant', 'budget_frac': 0.05, 'budget_bytes': 1196123, 'bytes': 1195928, 'val_acc': 0.622, 'test_acc': 0.6112, 'lr': 0.001, 'trainable': 11530, 'train_seconds': 36.4848, 'sum_k': 2510, 'sum_r': 0, 'n_dense': 0, 'bits': 4, 'selection_seconds': 56.2496}
+{'corruption': 'gaussian_noise', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'magnitude_then_lora_r4', 'budget_frac': 0.05, 'budget_bytes': 1196123, 'bytes': 1195671, 'val_acc': 0.301, 'test_acc': 0.3063, 'lr': 0.001, 'trainable': 158986, 'train_seconds': 63.2635, 'sum_k': 133, 'sum_r': 192, 'n_dense': 0}
+{'corruption': 'gaussian_noise', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'validation_ratio', 'budget_frac': 0.05, 'budget_bytes': 1196123, 'bytes': 1166632, 'val_acc': 0.265, 'test_acc': 0.2662, 'lr': 0.001, 'trainable': 85258, 'train_seconds': 56.8676, 'sum_k': 240, 'sum_r': 96, 'n_dense': 0, 'selected_ratio': 0.25}
+{'corruption': 'gaussian_noise', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'braca_wrel', 'budget_frac': 0.08, 'budget_bytes': 1833133, 'bytes': 1832488, 'val_acc': 0.294, 'test_acc': 0.3152, 'lr': 0.001, 'trainable': 11530, 'train_seconds': 28.1383, 'sum_k': 580, 'sum_r': 0, 'n_dense': 0, 'selection_seconds': 56.2496}
+{'corruption': 'gaussian_noise', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'braca_quant', 'budget_frac': 0.08, 'budget_bytes': 1833133, 'bytes': 1833080, 'val_acc': 0.649, 'test_acc': 0.6468, 'lr': 0.001, 'trainable': 28810, 'train_seconds': 53.9371, 'sum_k': 3182, 'sum_r': 26, 'n_dense': 4, 'bits': 4, 'selection_seconds': 56.2496}
+{'corruption': 'gaussian_noise', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'magnitude_then_lora_r4', 'budget_frac': 0.08, 'budget_bytes': 1833133, 'bytes': 1832381, 'val_acc': 0.322, 'test_acc': 0.321, 'lr': 0.001, 'trainable': 158986, 'train_seconds': 51.6653, 'sum_k': 303, 'sum_r': 192, 'n_dense': 0}
+{'corruption': 'gaussian_noise', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'validation_ratio', 'budget_frac': 0.08, 'budget_bytes': 1833133, 'bytes': 1756456, 'val_acc': 0.291, 'test_acc': 0.295, 'lr': 0.001, 'trainable': 232714, 'train_seconds': 64.2132, 'sum_k': 240, 'sum_r': 288, 'n_dense': 0, 'selected_ratio': 0.5}
+{'corruption': 'gaussian_noise', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'braca_wrel', 'budget_frac': 0.1, 'budget_bytes': 2257806, 'bytes': 2256424, 'val_acc': 0.282, 'test_acc': 0.294, 'lr': 0.001, 'trainable': 11530, 'train_seconds': 28.3647, 'sum_k': 707, 'sum_r': 0, 'n_dense': 0, 'selection_seconds': 56.2496}
+{'corruption': 'gaussian_noise', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'braca_quant', 'budget_frac': 0.1, 'budget_bytes': 2257806, 'bytes': 2257760, 'val_acc': 0.667, 'test_acc': 0.6595, 'lr': 0.001, 'trainable': 52618, 'train_seconds': 55.9192, 'sum_k': 3059, 'sum_r': 56, 'n_dense': 10, 'bits': 4, 'selection_seconds': 56.2496}
+{'corruption': 'gaussian_noise', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'quant_then_lora_r4', 'budget_frac': 0.1, 'budget_bytes': 2257806, 'bytes': 2134312, 'val_acc': 0.493, 'test_acc': 0.5058, 'lr': 0.001, 'trainable': 158986, 'train_seconds': 60.7282, 'sum_k': 0, 'sum_r': 192, 'n_dense': 48, 'bits': 2}
+{'corruption': 'gaussian_noise', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'magnitude_then_lora_r4', 'budget_frac': 0.1, 'budget_bytes': 2257806, 'bytes': 2257102, 'val_acc': 0.381, 'test_acc': 0.3782, 'lr': 0.001, 'trainable': 158986, 'train_seconds': 59.2472, 'sum_k': 424, 'sum_r': 192, 'n_dense': 0}
+{'corruption': 'gaussian_noise', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'validation_ratio', 'budget_frac': 0.1, 'budget_bytes': 2257806, 'bytes': 2198824, 'val_acc': 0.303, 'test_acc': 0.3108, 'lr': 0.001, 'trainable': 11530, 'train_seconds': 27.2598, 'sum_k': 672, 'sum_r': 0, 'n_dense': 0, 'selected_ratio': 0.0}
+{'corruption': 'gaussian_noise', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'braca_wrel', 'budget_frac': 0.2, 'budget_bytes': 4381172, 'bytes': 4380712, 'val_acc': 0.383, 'test_acc': 0.3862, 'lr': 0.001, 'trainable': 11530, 'train_seconds': 29.7629, 'sum_k': 1328, 'sum_r': 0, 'n_dense': 0, 'selection_seconds': 56.2496}
+{'corruption': 'gaussian_noise', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'braca_quant', 'budget_frac': 0.2, 'budget_bytes': 4381172, 'bytes': 4381016, 'val_acc': 0.697, 'test_acc': 0.695, 'lr': 0.001, 'trainable': 395722, 'train_seconds': 62.0323, 'sum_k': 326, 'sum_r': 482, 'n_dense': 45, 'bits': 4, 'selection_seconds': 56.2496}
+{'corruption': 'gaussian_noise', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'quant_then_lora_r4', 'budget_frac': 0.2, 'budget_bytes': 4381172, 'bytes': 3461416, 'val_acc': 0.699, 'test_acc': 0.6917, 'lr': 0.001, 'trainable': 158986, 'train_seconds': 59.765, 'sum_k': 0, 'sum_r': 192, 'n_dense': 48, 'bits': 4}
+{'corruption': 'gaussian_noise', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'magnitude_then_lora_r4', 'budget_frac': 0.2, 'budget_bytes': 4381172, 'bytes': 4379887, 'val_acc': 0.548, 'test_acc': 0.5483, 'lr': 0.001, 'trainable': 158986, 'train_seconds': 60.785, 'sum_k': 1076, 'sum_r': 192, 'n_dense': 0}
+{'corruption': 'gaussian_noise', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'validation_ratio', 'budget_frac': 0.2, 'budget_bytes': 4381172, 'bytes': 4263208, 'val_acc': 0.592, 'test_acc': 0.5875, 'lr': 0.001, 'trainable': 158986, 'train_seconds': 55.3644, 'sum_k': 1152, 'sum_r': 192, 'n_dense': 0, 'selected_ratio': 0.125}
+{'corruption': 'defocus_blur', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'zero_shot_dense', 'budget_frac': nan, 'bytes': 21368104, 'val_acc': 0.547, 'test_acc': 0.5735}
+{'corruption': 'defocus_blur', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'full_ft_dense', 'budget_frac': nan, 'bytes': 21368104, 'val_acc': 0.74, 'test_acc': 0.7368, 'lr': 0.0003, 'trainable': 5342026, 'train_seconds': 33.8736}
+{'corruption': 'defocus_blur', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'braca_wrel', 'budget_frac': 0.05, 'budget_bytes': 1196123, 'bytes': 1195048, 'val_acc': 0.227, 'test_acc': 0.2278, 'lr': 0.001, 'trainable': 11530, 'train_seconds': 22.2953, 'sum_k': 387, 'sum_r': 0, 'n_dense': 0, 'selection_seconds': 36.5918}
+{'corruption': 'defocus_blur', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'braca_quant', 'budget_frac': 0.05, 'budget_bytes': 1196123, 'bytes': 1195992, 'val_acc': 0.686, 'test_acc': 0.6885, 'lr': 0.001, 'trainable': 11530, 'train_seconds': 25.1572, 'sum_k': 2518, 'sum_r': 0, 'n_dense': 0, 'bits': 4, 'selection_seconds': 36.5918}
+{'corruption': 'defocus_blur', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'magnitude_then_lora_r4', 'budget_frac': 0.05, 'budget_bytes': 1196123, 'bytes': 1195671, 'val_acc': 0.343, 'test_acc': 0.341, 'lr': 0.001, 'trainable': 158986, 'train_seconds': 53.3445, 'sum_k': 133, 'sum_r': 192, 'n_dense': 0}
+{'corruption': 'defocus_blur', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'validation_ratio', 'budget_frac': 0.05, 'budget_bytes': 1196123, 'bytes': 1166632, 'val_acc': 0.295, 'test_acc': 0.2845, 'lr': 0.001, 'trainable': 158986, 'train_seconds': 56.1107, 'sum_k': 144, 'sum_r': 192, 'n_dense': 0, 'selected_ratio': 0.5}
+{'corruption': 'defocus_blur', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'braca_wrel', 'budget_frac': 0.08, 'budget_bytes': 1833133, 'bytes': 1832488, 'val_acc': 0.308, 'test_acc': 0.3315, 'lr': 0.001, 'trainable': 11530, 'train_seconds': 27.9092, 'sum_k': 588, 'sum_r': 0, 'n_dense': 0, 'selection_seconds': 36.5918}
+{'corruption': 'defocus_blur', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'braca_quant', 'budget_frac': 0.08, 'budget_bytes': 1833133, 'bytes': 1833040, 'val_acc': 0.712, 'test_acc': 0.7135, 'lr': 0.001, 'trainable': 22282, 'train_seconds': 39.0415, 'sum_k': 3093, 'sum_r': 17, 'n_dense': 5, 'bits': 4, 'selection_seconds': 36.5918}
+{'corruption': 'defocus_blur', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'magnitude_then_lora_r4', 'budget_frac': 0.08, 'budget_bytes': 1833133, 'bytes': 1831606, 'val_acc': 0.371, 'test_acc': 0.3578, 'lr': 0.001, 'trainable': 158986, 'train_seconds': 59.2095, 'sum_k': 304, 'sum_r': 192, 'n_dense': 0}
+{'corruption': 'defocus_blur', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'validation_ratio', 'budget_frac': 0.08, 'budget_bytes': 1833133, 'bytes': 1756456, 'val_acc': 0.312, 'test_acc': 0.327, 'lr': 0.001, 'trainable': 122122, 'train_seconds': 53.9192, 'sum_k': 384, 'sum_r': 144, 'n_dense': 0, 'selected_ratio': 0.25}
+{'corruption': 'defocus_blur', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'braca_wrel', 'budget_frac': 0.1, 'budget_bytes': 2257806, 'bytes': 2257192, 'val_acc': 0.299, 'test_acc': 0.3245, 'lr': 0.001, 'trainable': 11530, 'train_seconds': 28.8602, 'sum_k': 714, 'sum_r': 0, 'n_dense': 0, 'selection_seconds': 36.5918}
+{'corruption': 'defocus_blur', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'braca_quant', 'budget_frac': 0.1, 'budget_bytes': 2257806, 'bytes': 2257800, 'val_acc': 0.721, 'test_acc': 0.7228, 'lr': 0.001, 'trainable': 53770, 'train_seconds': 57.6596, 'sum_k': 3052, 'sum_r': 58, 'n_dense': 10, 'bits': 4, 'selection_seconds': 36.5918}
+{'corruption': 'defocus_blur', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'quant_then_lora_r4', 'budget_frac': 0.1, 'budget_bytes': 2257806, 'bytes': 2134312, 'val_acc': 0.53, 'test_acc': 0.546, 'lr': 0.001, 'trainable': 158986, 'train_seconds': 59.2614, 'sum_k': 0, 'sum_r': 192, 'n_dense': 48, 'bits': 2}
+{'corruption': 'defocus_blur', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'magnitude_then_lora_r4', 'budget_frac': 0.1, 'budget_bytes': 2257806, 'bytes': 2257103, 'val_acc': 0.402, 'test_acc': 0.4052, 'lr': 0.001, 'trainable': 158986, 'train_seconds': 59.5642, 'sum_k': 428, 'sum_r': 192, 'n_dense': 0}
+{'corruption': 'defocus_blur', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'validation_ratio', 'budget_frac': 0.1, 'budget_bytes': 2257806, 'bytes': 2198824, 'val_acc': 0.351, 'test_acc': 0.3688, 'lr': 0.001, 'trainable': 85258, 'train_seconds': 55.579, 'sum_k': 576, 'sum_r': 96, 'n_dense': 0, 'selected_ratio': 0.125}
+{'corruption': 'defocus_blur', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'braca_wrel', 'budget_frac': 0.2, 'budget_bytes': 4381172, 'bytes': 4379944, 'val_acc': 0.488, 'test_acc': 0.4985, 'lr': 0.001, 'trainable': 11530, 'train_seconds': 28.7218, 'sum_k': 1337, 'sum_r': 0, 'n_dense': 0, 'selection_seconds': 36.5918}
+{'corruption': 'defocus_blur', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'braca_quant', 'budget_frac': 0.2, 'budget_bytes': 4381172, 'bytes': 4381112, 'val_acc': 0.734, 'test_acc': 0.7455, 'lr': 0.001, 'trainable': 404938, 'train_seconds': 62.4819, 'sum_k': 482, 'sum_r': 505, 'n_dense': 43, 'bits': 4, 'selection_seconds': 36.5918}
+{'corruption': 'defocus_blur', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'quant_then_lora_r4', 'budget_frac': 0.2, 'budget_bytes': 4381172, 'bytes': 3461416, 'val_acc': 0.728, 'test_acc': 0.7482, 'lr': 0.001, 'trainable': 158986, 'train_seconds': 54.1942, 'sum_k': 0, 'sum_r': 192, 'n_dense': 48, 'bits': 4}
+{'corruption': 'defocus_blur', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'magnitude_then_lora_r4', 'budget_frac': 0.2, 'budget_bytes': 4381172, 'bytes': 4380646, 'val_acc': 0.579, 'test_acc': 0.584, 'lr': 0.001, 'trainable': 158986, 'train_seconds': 48.6689, 'sum_k': 1090, 'sum_r': 192, 'n_dense': 0}
+{'corruption': 'defocus_blur', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'validation_ratio', 'budget_frac': 0.2, 'budget_bytes': 4381172, 'bytes': 4263208, 'val_acc': 0.644, 'test_acc': 0.6635, 'lr': 0.001, 'trainable': 11530, 'train_seconds': 27.0445, 'sum_k': 1344, 'sum_r': 0, 'n_dense': 0, 'selected_ratio': 0.0}
+{'corruption': 'fog', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'zero_shot_dense', 'budget_frac': nan, 'bytes': 21368104, 'val_acc': 0.327, 'test_acc': 0.3483}
+{'corruption': 'fog', 'severity': 5, 'n_loc': 1000, 'seed': 0, 'method': 'full_ft_dense', 'budget_frac': nan, 'bytes': 21368104, 'val_acc': 0.649, 'test_acc': 0.6472, 'lr': 0.0003, 'trainable': 5342026, 'train_seconds': 30.3129}
+Traceback (most recent call last):
+  File "C:\Users\17756\OneDrive - University of Nevada, Reno\Projects\Automation\01_Research\Manuscripts\11_LowRankEdge\code\braca\experiments\vit_adapt.py", line 168, in <module>
+    main()
+  File "C:\Users\17756\OneDrive - University of Nevada, Reno\Projects\Automation\01_Research\Manuscripts\11_LowRankEdge\code\braca\experiments\vit_adapt.py", line 153, in main
+    new = (main_budget(source, d, wspecs, bspecs, frac, epochs, sel_s) if a.group == "main"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\17756\OneDrive - University of Nevada, Reno\Projects\Automation\01_Research\Manuscripts\11_LowRankEdge\code\braca\experiments\vit_adapt.py", line 86, in main_budget
+    res = select_lr(lambda: build(source, pu), d, LR_ADAPT, epochs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\17756\OneDrive - University of Nevada, Reno\Projects\Automation\01_Research\Manuscripts\11_LowRankEdge\code\braca\experiments\cifar_adapt.py", line 168, in select_lr
+    m, v = train(m, d["xtr"], d["ytr"], d["xva"], d["yva"], lr, epochs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\17756\OneDrive - University of Nevada, Reno\Projects\Automation\01_Research\Manuscripts\11_LowRankEdge\code\braca\experiments\cifar_adapt.py", line 155, in train
+    acc = DOMAIN["accuracy"](model, xva, yva)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\17756\.venvs\11_LowRankEdge\Lib\site-packages\torch\utils\_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\17756\OneDrive - University of Nevada, Reno\Projects\Automation\01_Research\Manuscripts\11_LowRankEdge\code\braca\experiments\cifar_common.py", line 104, in accuracy
+    out = model(norm(x[i:i + bs]))
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\17756\.venvs\11_LowRankEdge\Lib\site-packages\torch\nn\modules\module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\17756\.venvs\11_LowRankEdge\Lib\site-packages\torch\nn\modules\module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\17756\OneDrive - University of Nevada, Reno\Projects\Automation\01_Research\Manuscripts\11_LowRankEdge\code\braca\src\braca\models.py", line 73, in forward
+    return self.fc(self.norm(self.blocks(t))[:, :, 0, 0])
+                             ^^^^^^^^^^^^^^
+  File "C:\Users\17756\.venvs\11_LowRankEdge\Lib\site-packages\torch\nn\modules\module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\17756\.venvs\11_LowRankEdge\Lib\site-packages\torch\nn\modules\module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\17756\.venvs\11_LowRankEdge\Lib\site-packages\torch\nn\modules\container.py", line 253, in forward
+    input = module(input)
+            ^^^^^^^^^^^^^
+  File "C:\Users\17756\.venvs\11_LowRankEdge\Lib\site-packages\torch\nn\modules\module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\17756\.venvs\11_LowRankEdge\Lib\site-packages\torch\nn\modules\module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\17756\OneDrive - University of Nevada, Reno\Projects\Automation\01_Research\Manuscripts\11_LowRankEdge\code\braca\src\braca\models.py", line 48, in forward
+    return x + self.fc2(F.gelu(self.fc1(self.norm2(x))))
+                               ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\17756\.venvs\11_LowRankEdge\Lib\site-packages\torch\nn\modules\module.py", line 1779, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\17756\.venvs\11_LowRankEdge\Lib\site-packages\torch\nn\modules\module.py", line 1790, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\17756\OneDrive - University of Nevada, Reno\Projects\Automation\01_Research\Manuscripts\11_LowRankEdge\code\braca\src\braca\adapters.py", line 220, in forward
+    a = F.conv2d(self._conv(x, self.A), self.B) * self.scale
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch.AcceleratorError: CUDA error: out of memory
+Search for `cudaErrorMemoryAllocation' in https://docs.nvidia.com/cuda/cuda-runtime-api/group__CUDART__TYPES.html for more information.
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+

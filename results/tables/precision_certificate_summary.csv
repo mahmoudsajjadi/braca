@@ -1,0 +1,5 @@
+bits,cases,coherence,scales,observed_factor_errors,measured_wins
+2,365,0,0,0,0
+3,365,0,0,0,291
+4,365,0,37,286,362
+8,365,365,365,365,365

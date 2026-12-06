@@ -1,0 +1,28 @@
+{
+  "eym_frobenius_identity_rank1_errors": [
+    1.0,
+    1.0,
+    0.9999999999999999
+  ],
+  "eym_spectral_gap_case_errors": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "sandwich_checks": 69444,
+  "violations": {
+    "sandwich": 0,
+    "monotone": 0,
+    "lower": 0
+  },
+  "max_price_minus_bound": -0.00013475554482875272,
+  "orthogonal_tightness_max_abs_gap": 3.552713678800501e-15,
+  "block_lemma_max_slack": -12.46713193861131,
+  "basic_ineq": {
+    "objective_estimator": 4.975636594334281,
+    "objective_comparator": 5.340212040943179,
+    "premise_holds": true,
+    "norm_AH": 4.598091195028669,
+    "two_norm_w": 10.680424081886358
+  }
+}

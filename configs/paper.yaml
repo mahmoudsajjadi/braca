@@ -1,0 +1,27 @@
+# Everything reported in the paper, in the order it was run. CIFAR steps need a CUDA GPU, CIFAR-10 and CIFAR-10-C
+# in BRACA_CACHE, and run for many hours (measured on an RTX 4070: see results/cifar/*/meta_*.json).
+# Protocol versions: 1.2 (tabular.py, cifar_adapt.py) and the 1.3 amendment (activation-aware gains:
+# tabular_v13.py, cifar_adapt_v13.py), 1.4 (AdaLoRA baseline: cifar_adalora.py) and 1.5 (Speech Commands: speech_*.py;
+# downloads nothing itself: place speech_commands_v0.02.tar.gz extracted as BRACA_CACHE/speech/raw), see
+# configs/experimental_protocol.yaml.
+steps:
+  - scripts/check_theory_numerics.py
+  - scripts/check_sure_unbiased.py --reps 4000 --workers 16
+  - experiments/denoising.py --seeds 20 --workers 16
+  - experiments/denoising.py --seeds 20 --workers 16 --spectra flat,exp --noise t3,rowcorr --tag robustness
+  - experiments/synthetic.py --suite phase --workers 16
+  - experiments/synthetic.py --suite ofat --workers 16
+  - experiments/rpca.py --workers 16
+  - experiments/tabular.py --seeds 0-9 --workers 6
+  - experiments/tabular_v13.py --workers 6
+  - experiments/invariance.py
+  - experiments/cifar_source.py
+  - experiments/cifar_gain_dev.py
+  - experiments/cifar_adapt.py --corruptions all --severity 5 --n_loc 1000 --seeds 0-2
+  - experiments/cifar_adapt_v13.py --corruptions all --severity 5 --n_loc 1000 --seeds 0-2
+  - experiments/cifar_adalora.py --corruptions all --severity 5 --n_loc 1000 --seeds 0-2
+  - experiments/speech_source.py
+  - experiments/speech_adapt.py --noises all --n_loc 1000 --seeds 0-2
+  - experiments/distortion_link.py --bench cifar
+  - experiments/distortion_link.py --bench speech
+  - experiments/memory_profile.py

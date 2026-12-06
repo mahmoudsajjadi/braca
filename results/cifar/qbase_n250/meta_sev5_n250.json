@@ -1,0 +1,34 @@
+{
+ "protocol_version": "1.15",
+ "cohort": "scarce",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "fracs": [
+  0.08,
+  0.1
+ ],
+ "n_loc": 250,
+ "bits": 4,
+ "epochs": 20,
+ "lr_adapt": [
+  0.0003,
+  0.001
+ ],
+ "ratios": [
+  0.0,
+  0.125,
+  0.25,
+  0.5
+ ],
+ "budget_bytes_by_frac": {
+  "0.08": 3674633,
+  "0.1": 4567233
+ },
+ "device": "NVIDIA GeForce RTX 4070",
+ "torch": "2.11.0+cu128",
+ "wall_seconds_this_invocation": 1099.0,
+ "checkpoint": "resnet18_cifar10_seed0.pt"
+}

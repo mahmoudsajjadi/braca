@@ -1,0 +1,82 @@
+{
+ "fixed_values": 26058,
+ "dense_conv_values": 11157504,
+ "layers": {
+  "layer1.0.conv1": [
+   64,
+   576
+  ],
+  "layer1.0.conv2": [
+   64,
+   576
+  ],
+  "layer1.1.conv1": [
+   64,
+   576
+  ],
+  "layer1.1.conv2": [
+   64,
+   576
+  ],
+  "layer2.0.conv1": [
+   128,
+   576
+  ],
+  "layer2.0.conv2": [
+   128,
+   1152
+  ],
+  "layer2.0.downsample.0": [
+   128,
+   64
+  ],
+  "layer2.1.conv1": [
+   128,
+   1152
+  ],
+  "layer2.1.conv2": [
+   128,
+   1152
+  ],
+  "layer3.0.conv1": [
+   256,
+   1152
+  ],
+  "layer3.0.conv2": [
+   256,
+   2304
+  ],
+  "layer3.0.downsample.0": [
+   256,
+   128
+  ],
+  "layer3.1.conv1": [
+   256,
+   2304
+  ],
+  "layer3.1.conv2": [
+   256,
+   2304
+  ],
+  "layer4.0.conv1": [
+   512,
+   2304
+  ],
+  "layer4.0.conv2": [
+   512,
+   4608
+  ],
+  "layer4.0.downsample.0": [
+   512,
+   256
+  ],
+  "layer4.1.conv1": [
+   512,
+   4608
+  ],
+  "layer4.1.conv2": [
+   512,
+   4608
+  ]
+ }
+}
