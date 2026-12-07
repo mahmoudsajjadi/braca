@@ -6,6 +6,7 @@ the best validation accuracy is saved. The CIFAR-10 test set is not used here.
 """
 from __future__ import annotations
 
+import argparse
 import hashlib
 import json
 import pathlib
@@ -22,6 +23,15 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 
 
 def main(epochs=30, seed=0):
+    res = ROOT / "results" / ("cifar" if seed == 0 else "upgrade/source_robustness")
+    res.mkdir(parents=True, exist_ok=True)
+    record = res / ("source_training.json" if seed == 0 else f"source_{seed}.json")
+    checkpoint = CACHE / "checkpoints" / f"resnet18_cifar10_seed{seed}.pt"
+    if seed != 0 and record.is_file() and checkpoint.is_file():
+        existing = json.loads(record.read_text())
+        if existing["seed"] == seed and len(existing["history"]) == epochs:
+            print(f"Completed source seed {seed} is already recorded", flush=True)
+            return
     torch.manual_seed(seed)
     dev = "cuda"
     xtr, ytr, _, _ = load_cifar10(dev)
@@ -53,15 +63,21 @@ def main(epochs=30, seed=0):
         print(hist[-1], flush=True)
         if acc > best:
             best = acc
-            torch.save(model.state_dict(), out / "resnet18_cifar10_seed0.pt")
-    ck = out / "resnet18_cifar10_seed0.pt"
+            next_checkpoint = checkpoint.with_suffix(".part")
+            torch.save(model.state_dict(), next_checkpoint)
+            next_checkpoint.replace(checkpoint)
+        if seed != 0:
+            progress = record.with_suffix(".progress")
+            progress.write_text(json.dumps(dict(seed=seed,epochs=epochs,history=hist),indent=2),encoding="utf-8")
+    ck = checkpoint
     sha = hashlib.sha256(ck.read_bytes()).hexdigest()
-    res = ROOT / "results" / "cifar"
-    res.mkdir(parents=True, exist_ok=True)
-    (res / "source_training.json").write_text(json.dumps(dict(best_val_acc=best, history=hist, checkpoint=str(ck.name),
+    record.write_text(json.dumps(dict(best_val_acc=best, history=hist, checkpoint=str(ck.name),
                                                               sha256=sha, seed=seed, epochs=epochs, torch=torch.__version__,
                                                               gpu=torch.cuda.get_device_name(0)), indent=1))
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--seed", type=int, default=0)
+    args = parser.parse_args()
+    main(seed=args.seed)

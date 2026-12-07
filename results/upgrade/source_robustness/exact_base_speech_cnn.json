@@ -1,0 +1,35 @@
+[
+  {
+    "frac": 0.05,
+    "cap": 235929,
+    "greedy": 5.45167973667556,
+    "greedy_bytes": 235912,
+    "status": "ok",
+    "exact": 5.500735765625456,
+    "exact_bytes": 235816,
+    "gap": 0.049056028949896024,
+    "seconds": 0.1599971998948604
+  },
+  {
+    "frac": 0.1,
+    "cap": 471859,
+    "greedy": 5.972338351279048,
+    "greedy_bytes": 471352,
+    "status": "ok",
+    "exact": 5.972338351279048,
+    "exact_bytes": 471352,
+    "gap": 0.0,
+    "seconds": 0.24407760007306933
+  },
+  {
+    "frac": 0.2,
+    "cap": 943718,
+    "greedy": 6.0,
+    "greedy_bytes": 593408,
+    "status": "ok",
+    "exact": 6.0,
+    "exact_bytes": 593408,
+    "gap": 0.0,
+    "seconds": 0.21673989994451404
+  }
+]

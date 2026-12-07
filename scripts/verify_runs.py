@@ -623,6 +623,204 @@ for directory, pct, protocol, policies in (
         check(f"{directory}: seed {row.seed}, n {row.n_loc}, {row.policy} selection and bytes", valid)
     out[directory] = dict(file=str(path.relative_to(ROOT)), sha256_16=sha(path), rows=len(runs))
 
+# Upgrade campaign output is committed one completed cell or layer at a time.
+task = RES / "upgrade/task_shift"
+if (task / "runs.csv").is_file():
+    meta = json.loads((task/"design.json").read_text(encoding="utf-8"))
+    runs = pd.read_csv(task/"runs.csv")
+    keys = ["seed","size","cap","method"]
+    methods = ("base_only","braca","validation","dense_lora")
+    expected = set(itertools.product(meta["seeds"],meta["sizes"],meta["caps"],methods))
+    got = set(runs[keys].itertuples(index=False,name=None))
+    complete_cells = set(runs[keys[:3]].itertuples(index=False,name=None))
+    check("2.1 task shift: only prespecified, complete cell groups",
+          got <= expected and len(got)==len(runs) and len(got)==4*len(complete_cells),
+          f"{len(complete_cells)} of {len(expected)//4} cells")
+    valid=True
+    for row in runs.itertuples(index=False):
+        cap = meta["fixed_bytes"] + int(row.cap * 4 * meta["eligible_values"])
+        valid &= row.cap_bytes==cap
+        if row.status=="infeasible":
+            valid &= row.method=="dense_lora" and row.minimum_bytes>cap and pd.isna(row.test_acc)
+            continue
+        plan=json.loads(row.plan)
+        valid &= plan.keys()==meta["layers"].keys()
+        count=meta["fixed_bytes"]
+        count_adapter=0
+        for name, (m,n) in meta["layers"].items():
+            k,r,dense=plan[name]
+            valid &= 0<=k<=min(m,n) and 0<=r<=min(m,n)
+            count += (m*n+1)//2+4*m if dense else k*((m+n+1)//2+8)
+            count_adapter += 4*(m+n)*r
+        valid &= row.status=="ok" and count+count_adapter==row.bytes<=cap
+        valid &= count_adapter==row.adapter_bytes and all(0<=v<=1 for v in (row.val_acc,row.test_acc,row.macro_f1))
+        if row.method=="base_only":
+            valid &= count_adapter==0
+        if row.method=="validation":
+            valid &= row.ratio in meta["validation_ratios"]
+    check("2.1 task shift: byte accounting, infeasibility and metrics",valid)
+    split_ok=True
+    for seed in runs.seed.unique():
+        sample=json.loads((task/f"split_{seed}.json").read_text(encoding="utf-8"))
+        val=sample["validation"]
+        small=sample["train"]["256"]
+        large=sample["train"]["1024"]
+        split_ok &= (len(set(val))==len(val)==512 and len(set(small))==len(small)==256
+                     and len(set(large))==len(large)==1024 and set(small)<=set(large)
+                     and set(val).isdisjoint(large))
+    check("2.1 task shift: held-out validation and nested adaptation subsets",split_ok)
+    out["upgrade_task_shift"]=dict(rows=len(runs),complete_cells=len(complete_cells),
+                                   expected_cells=len(expected)//4,sha256_16=sha(task/"runs.csv"))
+
+held = RES / "upgrade/heldout"
+if (held / "runs.csv").is_file():
+    runs=pd.read_csv(held/"runs.csv")
+    fam=("vit_b","distilbert","decoder")
+    expected={(family,layer,pct,b) for family in fam
+              for layer in json.loads((held/f"{family}_complete.json").read_text(encoding="utf-8"))
+              for pct in (5,8,10,12.5,20,35) for b in (3,4,8)}
+    keys=["family","layer","pct","bits"]
+    check("2.2 held-out crossover: complete registered grids",set(runs[keys].itertuples(index=False,name=None))==expected
+          and len(runs)==len(expected),f"{len(runs)} cases")
+    cap=(4*runs.m*runs.n*runs.pct/100).astype(int)
+    ref=cap//(4*(runs.m+runs.n))
+    unit=(runs.bits*(runs.m+runs.n)+7)//8+8
+    check("2.2 held-out crossover: exact byte caps and rank ceilings",
+          (runs.cap_bytes.eq(cap) & runs.k.eq(np.minimum(cap//unit,np.minimum(runs.m,runs.n)))
+           & runs.k32.eq(np.minimum(ref,np.minimum(runs.m,runs.n)))).all())
+    check("2.2 held-out crossover: reconstruction bounds, sign tolerance and certificate consistency",
+          (runs.error.le(runs.scale_bound+5e-5) & runs.error.le(runs.observed_bound+5e-5)
+           & runs.measured_win.eq(runs.error.lt(runs.fp32-1e-6))
+           & runs.predicted_win.eq(runs.predicted.lt(runs.fp32-1e-6))
+           & runs.scale_cert.eq(runs.scale_bound.le(runs.fp32))
+           & runs.observed_cert.eq(runs.observed_bound.le(runs.fp32))).all())
+    out["upgrade_heldout"]=dict(rows=len(runs),sha256_16=sha(held/"runs.csv"))
+
+formats = RES / "upgrade/task_shift_formats/runs.csv"
+if formats.is_file():
+    runs = pd.read_csv(formats)
+    design = json.loads((RES / "upgrade/task_shift/design.json").read_text(encoding="utf-8"))
+    methods = ("nf4","loftq1","loftq4","pissa_nf4","fp16_factors","bf16_factors","lq_lora")
+    keys = ["seed","size","cap","method"]
+    expected = set(itertools.product(design["seeds"],design["sizes"],design["caps"],methods))
+    actual = set(runs[keys].itertuples(index=False,name=None))
+    cells=set(runs[keys[:3]].itertuples(index=False,name=None))
+    check("2.3 topic format controls: preregistered cell groups",actual<=expected and len(actual)==len(runs)
+          and len(actual)==len(cells)*len(methods),f"{len(cells)} of {len(expected)//len(methods)} cells")
+    formats_ok=True
+    for row in runs.itertuples(index=False):
+        cap = design["fixed_bytes"] + int(row.cap*4*design["eligible_values"])
+        formats_ok &= row.cap_bytes==cap
+        if row.status=="unavailable":
+            formats_ok &= row.method=="lq_lora" and pd.isna(row.test_acc)
+            continue
+        if row.status=="infeasible":
+            formats_ok &= row.minimum_bytes>cap and pd.isna(row.test_acc)
+            continue
+        plan=json.loads(row.plan)
+        used=design["fixed_bytes"]
+        formats_ok &= plan.keys()==design["layers"].keys()
+        for name,(m,n) in design["layers"].items():
+            k,r,dense=plan[name]
+            formats_ok &= 0<=k<=min(m,n) and 0<=r<=min(m,n)
+            if row.method in ("fp16_factors","bf16_factors"):
+                formats_ok &= not dense
+                base=2*k*(m+n)
+            elif row.method in ("nf4","pissa_nf4"):
+                formats_ok &= dense and k==0
+                base=(m*n+1)//2+4*((m*n+63)//64)+64
+            else:
+                formats_ok &= dense and k==0
+                base=(m*n+1)//2+4*m
+            used+=base+4*r*(m+n)
+        formats_ok &= (row.status=="ok" and used==row.bytes<=cap
+                       and all(0<=v<=1 for v in (row.test_acc,row.val_acc,row.macro_f1)))
+    check("2.3 topic format controls: bytes, coverage markers and finite accuracy",formats_ok)
+    out["upgrade_task_formats"]=dict(rows=len(runs),complete_cells=len(cells),sha256_16=sha(formats))
+
+cifar_formats = RES / "upgrade/cifar100_formats/runs.csv"
+if cifar_formats.is_file():
+    data=pd.read_csv(cifar_formats)
+    shapes=json.loads((RES/"cifar100_timed_loftq/metadata.json").read_text(encoding="utf-8"))
+    keys=["seed","size","pct","method"]
+    methods=("nf4","loftq1","loftq4","pissa_nf4","fp16_factors","bf16_factors","lq_lora")
+    complete=set(data[keys[:3]].itertuples(index=False,name=None))
+    expected=set(itertools.product(range(3),(500,2000),(10,15),methods))
+    check("2.3 CIFAR-100: registered cell groups",
+          set(data[keys].itertuples(index=False,name=None))<=expected
+          and len(data)==len(complete)*len(methods) and not data.duplicated(keys).any(),f"{len(complete)} of 12 cells")
+    valid=True
+    for row in data.itertuples(index=False):
+        cap=shapes["fixed_bytes"]+4*sum(m*n for m,n in shapes["shapes"].values())*row.pct//100
+        valid &= row.cap==cap and row.source==("11ad3fa6" if row.pct==10 else "0676ba61")
+        if row.status=="unavailable":
+            valid &= row.method=="lq_lora" and pd.isna(row.test_acc)
+            continue
+        if row.status=="infeasible":
+            valid &= row.minimum_bytes>cap and pd.isna(row.test_acc)
+            continue
+        if row.status=="deadline":
+            valid &= row.pct==15 and row.seconds>120 and pd.isna(row.test_acc)
+            continue
+        plan=json.loads(row.plan)
+        valid &= plan.keys()==shapes["shapes"].keys()
+        total=shapes["fixed_bytes"]
+        for name,(m,n) in shapes["shapes"].items():
+            k,r,dense=plan[name]
+            valid &= 0<=k<=min(m,n) and 0<=r<=min(m,n)
+            if row.method in ("fp16_factors","bf16_factors"):
+                valid &= not dense
+                size=2*k*(m+n)
+            elif row.method in ("nf4","pissa_nf4"):
+                valid &= dense and k==0
+                size=(m*n+1)//2+4*((m*n+63)//64)+64
+            else:
+                valid &= dense and k==0
+                size=(m*n+1)//2+4*m
+            total+=size+4*r*(m+n)
+        valid &= (row.status=="ok" and total==row.bytes<=cap and 0<=row.test_acc<=1 and 0<=row.val_acc<=1)
+    check("2.3 CIFAR-100: modeled bytes, deadline markers and finite accuracy",valid)
+    out["upgrade_cifar_formats"]=dict(rows=len(data),complete_cells=len(complete),sha256_16=sha(cifar_formats))
+
+sources = RES / "upgrade/source_robustness"
+for checkpoint in sorted(sources.glob("source_*.json")):
+    d=json.loads(checkpoint.read_text(encoding="utf-8"))
+    hist=d["history"]
+    check(f"2.4 independent source {d['seed']}: complete training history and digest",
+          d["seed"] in (6101,6102,6103) and [x["epoch"] for x in hist]==list(range(1,31))
+          and math.isclose(d["best_val_acc"],max(x["val_acc"] for x in hist)) and len(d["sha256"])==64)
+if (sources/"runs.csv").is_file():
+    data=pd.read_csv(sources/"runs.csv")
+    keys=["source_seed","seed","corruption","budget_frac","method"]
+    expected=set(itertools.product((6101,6102,6103),range(3),CORR, (.05,.10,.20),
+                                   ("braca_quant","validation_ratio_q4","magnitude_q4_lora_r4")))
+    complete=set(data[keys[:4]].itertuples(index=False,name=None))
+    check("2.4 independent sources: registered matched cell groups",
+          set(data[keys].itertuples(index=False,name=None))<=expected
+          and len(data)==len(complete)*3 and not data.duplicated(keys).any(),f"{len(complete)} of 135 cells")
+    shape=json.loads((RES/"cifar/qbraca/conv_shapes.json").read_text(encoding="utf-8"))
+    bytes_ok=all(_recomputed_bytes(row,shape["layers"],shape["fixed_values"])==row["bytes"]
+                 <=row["budget_bytes"] and 0<=row["test_acc"]<=1 for row in data.to_dict("records"))
+    check("2.4 independent sources: modeled exact bytes and finite scores",bytes_ok)
+    out["upgrade_source_replication"]=dict(rows=len(data),complete_cells=len(complete),sha256_16=sha(sources/"runs.csv"))
+for path in sorted(sources.glob("exact_*.json")):
+    rows=json.loads(path.read_text(encoding="utf-8"))
+    check(f"2.4 exact objective validation {path.stem}",len(rows)==3 and all(
+          r["greedy_bytes"]<=r["cap"] and (r["status"]=="capped"
+          or (r["exact"]+1e-9>=r["greedy"] and r["exact_bytes"]<=r["cap"])) for r in rows))
+
+cpu = RES / "upgrade/cpu_packed/measurements.json"
+if cpu.is_file():
+    d=json.loads(cpu.read_text(encoding="utf-8"))
+    packed=d["variants"].get("native_int4",{})
+    if "native_calls" in packed:
+        check("2.5 CPU int4: native calls, one thread, complete samples and logits parity",
+              d["threads"]==1 and packed["native_calls"]>0 and
+              all(len(batch["samples_ms"])==30 and batch["median_ms"]>0
+                  for v in d["variants"].values() for batch in v["measurements"].values()) and
+              all(packed["measurements"][key]["relative_logit_l2"]<.05 for key in ("1","8")))
+        out["upgrade_cpu_int4"]=dict(sha256_16=sha(cpu))
+
 if "--read-only" not in sys.argv:
     (RES / "tables").mkdir(exist_ok=True)
     (RES / "tables" / "run_verification.json").write_text(json.dumps(dict(all_passed=ok, **out), indent=1, default=str))

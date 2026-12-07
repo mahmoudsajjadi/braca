@@ -1,0 +1,26 @@
+[
+  {
+    "pilot": "p3",
+    "dataset": "agnews",
+    "model": "distilbert",
+    "seed": 7002,
+    "size": 200,
+    "cap": 0.1,
+    "method": "braca_mixed",
+    "status": "ok",
+    "epochs": 3,
+    "val_acc": 0.794921875,
+    "test_acc": 0.8073683977127075,
+    "macro_f1": 0.8089263439178467,
+    "ratio": 0.25,
+    "bytes": 114943552,
+    "cap_bytes": 114943811,
+    "adapter_bytes": 12269568,
+    "adapter_share": 0.7222945686893059,
+    "mean_r_attention": 47.166666666666664,
+    "mean_r_mlp": 28.833333333333332,
+    "n_3bit": 0,
+    "seconds": 7.765643700025976,
+    "plan": "{\"distilbert.transformer.layer.0.attention.k_lin\": [196, 26, false, 4], \"distilbert.transformer.layer.0.attention.out_lin\": [197, 85, false, 4], \"distilbert.transformer.layer.0.attention.q_lin\": [201, 30, false, 4], \"distilbert.transformer.layer.0.attention.v_lin\": [216, 77, false, 4], \"distilbert.transformer.layer.0.ffn.lin1\": [16, 29, false, 4], \"distilbert.transformer.layer.0.ffn.lin2\": [33, 24, false, 4], \"distilbert.transformer.layer.1.attention.k_lin\": [166, 29, false, 4], \"distilbert.transformer.layer.1.attention.out_lin\": [217, 90, false, 4], \"distilbert.transformer.layer.1.attention.q_lin\": [172, 28, false, 4], \"distilbert.transformer.layer.1.attention.v_lin\": [206, 65, false, 4], \"distilbert.transformer.layer.1.ffn.lin1\": [27, 35, false, 4], \"distilbert.transformer.layer.1.ffn.lin2\": [41, 29, false, 4], \"distilbert.transformer.layer.2.attention.k_lin\": [216, 47, false, 4], \"distilbert.transformer.layer.2.attention.out_lin\": [232, 89, false, 4], \"distilbert.transformer.layer.2.attention.q_lin\": [212, 47, false, 4], \"distilbert.transformer.layer.2.attention.v_lin\": [211, 31, false, 4], \"distilbert.transformer.layer.2.ffn.lin1\": [28, 39, false, 4], \"distilbert.transformer.layer.2.ffn.lin2\": [44, 30, false, 4], \"distilbert.transformer.layer.3.attention.k_lin\": [192, 46, false, 4], \"distilbert.transformer.layer.3.attention.out_lin\": [269, 80, false, 4], \"distilbert.transformer.layer.3.attention.q_lin\": [195, 45, false, 4], \"distilbert.transformer.layer.3.attention.v_lin\": [256, 34, false, 4], \"distilbert.transformer.layer.3.ffn.lin1\": [27, 35, false, 4], \"distilbert.transformer.layer.3.ffn.lin2\": [36, 33, false, 4], \"distilbert.transformer.layer.4.attention.k_lin\": [213, 36, false, 4], \"distilbert.transformer.layer.4.attention.out_lin\": [259, 59, false, 4], \"distilbert.transformer.layer.4.attention.q_lin\": [213, 32, false, 4], \"distilbert.transformer.layer.4.attention.v_lin\": [255, 45, false, 4], \"distilbert.transformer.layer.4.ffn.lin1\": [28, 29, false, 4], \"distilbert.transformer.layer.4.ffn.lin2\": [12, 26, false, 4], \"distilbert.transformer.layer.5.attention.k_lin\": [220, 24, false, 4], \"distilbert.transformer.layer.5.attention.out_lin\": [262, 33, false, 4], \"distilbert.transformer.layer.5.attention.q_lin\": [211, 17, false, 4], \"distilbert.transformer.layer.5.attention.v_lin\": [247, 37, false, 4], \"distilbert.transformer.layer.5.ffn.lin1\": [34, 21, false, 4], \"distilbert.transformer.layer.5.ffn.lin2\": [14, 16, false, 4]}"
+  }
+]

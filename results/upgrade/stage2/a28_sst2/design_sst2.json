@@ -1,0 +1,39 @@
+{
+  "pilot": "a28_sst2",
+  "dataset": "sst2",
+  "model": "distilbert_base",
+  "caps": [
+    0.05,
+    0.08
+  ],
+  "arms": [
+    "base_only",
+    "braca_frozen",
+    "validation",
+    "braca_share",
+    "attention_only"
+  ],
+  "seeds": [
+    7001,
+    7002,
+    7003,
+    7004,
+    7005
+  ],
+  "sizes": [
+    200,
+    500
+  ],
+  "epochs": 5,
+  "adalora_lrs": [
+    0.0003
+  ],
+  "fixed_bytes": 97950728,
+  "eligible_values": 42467328,
+  "checkpoint_sha256": "5e3f1108e3cb34ee048634875d8482665b65ac713291a7e32396fb18f6ff0063",
+  "dataset_sha256": {
+    "train-00000-of-00001.parquet": "66a253e67968acfabcbe49dbe9da964b42ac1c851c40ab760e8c8942efdb3229",
+    "validation-00000-of-00001.parquet": "a1371f3b3a7b0bcefa8388799a9359dc3ce76c349cc0079507a7991364fd2a9b"
+  },
+  "torch": "2.11.0+cu128"
+}

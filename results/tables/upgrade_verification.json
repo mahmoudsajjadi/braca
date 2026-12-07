@@ -1,0 +1,82 @@
+{
+ "results\\upgrade\\cifar100_formats\\runs.csv": {
+  "rows": 84,
+  "measured": 48,
+  "failures": []
+ },
+ "results\\upgrade\\heldout\\runs.csv": {
+  "rows": 4536,
+  "measured": 0,
+  "failures": []
+ },
+ "results\\upgrade\\source_robustness\\runs.csv": {
+  "rows": 405,
+  "measured": 405,
+  "failures": []
+ },
+ "results\\upgrade\\stage2\\a28_sst2\\runs.csv": {
+  "rows": 100,
+  "measured": 100,
+  "failures": []
+ },
+ "results\\upgrade\\stage2\\a28_sst2_boundary\\runs.csv": {
+  "rows": 18,
+  "measured": 18,
+  "failures": []
+ },
+ "results\\upgrade\\stage2\\a29_adalora\\runs.csv": {
+  "rows": 12,
+  "measured": 12,
+  "failures": []
+ },
+ "results\\upgrade\\stage2\\a29_attention\\runs.csv": {
+  "rows": 4,
+  "measured": 4,
+  "failures": []
+ },
+ "results\\upgrade\\task_shift\\runs.csv": {
+  "rows": 72,
+  "measured": 60,
+  "failures": []
+ },
+ "results\\upgrade\\task_shift_formats\\runs.csv": {
+  "rows": 126,
+  "measured": 60,
+  "failures": []
+ },
+ "results\\upgrade\\task_shift_regimes\\decoder\\runs.csv": {
+  "rows": 324,
+  "measured": 180,
+  "failures": []
+ },
+ "results\\upgrade\\task_shift_regimes\\distilbert\\runs.csv": {
+  "rows": 540,
+  "measured": 300,
+  "failures": []
+ },
+ "results\\pilots\\p1_cifar\\runs.csv": {
+  "rows": 20,
+  "measured": 20,
+  "failures": []
+ },
+ "results\\pilots\\p1_text\\runs.csv": {
+  "rows": 16,
+  "measured": 16,
+  "failures": []
+ },
+ "results\\pilots\\p2\\runs.csv": {
+  "rows": 16,
+  "measured": 16,
+  "failures": []
+ },
+ "results\\pilots\\p3\\runs.csv": {
+  "rows": 8,
+  "measured": 8,
+  "failures": []
+ },
+ "results\\pilots\\p4\\runs.csv": {
+  "rows": 48,
+  "measured": 48,
+  "failures": []
+ }
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "pilot": "p1_cifar",
+    "domain": "cifar",
+    "corruption": "jpeg_compression",
+    "seed": 1,
+    "cap": 0.1,
+    "method": "braca_fisher",
+    "status": "ok",
+    "bytes": 4567104,
+    "cap_bytes": 4567233,
+    "adapter_bytes": 3856128,
+    "adapter_share": 0.8640213165984054,
+    "plan": "{\"layer1.0.conv1\": [0, 9, true], \"layer1.0.conv2\": [0, 13, true], \"layer1.1.conv1\": [0, 8, true], \"layer1.1.conv2\": [0, 8, true], \"layer2.0.conv1\": [0, 15, true], \"layer2.0.conv2\": [0, 18, true], \"layer2.0.downsample.0\": [0, 8, true], \"layer2.1.conv1\": [0, 17, true], \"layer2.1.conv2\": [0, 18, true], \"layer3.0.conv1\": [90, 27, false], \"layer3.0.conv2\": [49, 34, false], \"layer3.0.downsample.0\": [0, 16, true], \"layer3.1.conv1\": [49, 32, false], \"layer3.1.conv2\": [13, 29, false], \"layer4.0.conv1\": [1, 43, false], \"layer4.0.conv2\": [1, 39, false], \"layer4.0.downsample.0\": [86, 21, false], \"layer4.1.conv1\": [1, 30, false], \"layer4.1.conv2\": [1, 16, false]}",
+    "val_acc": 0.702,
+    "test_acc": 0.6745,
+    "lr": 0.001,
+    "trainable": 978762,
+    "train_seconds": 14.790634870529175
+  },
+  {
+    "pilot": "p1_cifar",
+    "domain": "cifar",
+    "corruption": "jpeg_compression",
+    "seed": 1,
+    "cap": 0.1,
+    "method": "braca_snr",
+    "status": "ok",
+    "bytes": 4567008,
+    "cap_bytes": 4567233,
+    "adapter_bytes": 711936,
+    "adapter_share": 0.15951956990374863,
+    "plan": "{\"layer1.0.conv1\": [0, 8, true], \"layer1.0.conv2\": [0, 11, true], \"layer1.1.conv1\": [0, 7, true], \"layer1.1.conv2\": [0, 7, true], \"layer2.0.conv1\": [0, 9, true], \"layer2.0.conv2\": [0, 8, true], \"layer2.0.downsample.0\": [0, 8, true], \"layer2.1.conv1\": [0, 8, true], \"layer2.1.conv2\": [0, 7, true], \"layer3.0.conv1\": [0, 7, true], \"layer3.0.conv2\": [0, 4, true], \"layer3.0.downsample.0\": [0, 11, true], \"layer3.1.conv1\": [0, 4, true], \"layer3.1.conv2\": [0, 5, true], \"layer4.0.conv1\": [346, 5, false], \"layer4.0.conv2\": [222, 3, false], \"layer4.0.downsample.0\": [0, 9, true], \"layer4.1.conv1\": [228, 3, false], \"layer4.1.conv2\": [251, 4, false]}",
+    "val_acc": 0.815,
+    "test_acc": 0.8065,
+    "lr": 0.001,
+    "trainable": 192714,
+    "train_seconds": 13.775675773620605
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "pilot": "p4",
+  "dataset": "mrpc",
+  "model": "distilbert",
+  "caps": [
+    0.05,
+    0.08
+  ],
+  "arms": [
+    "base_only",
+    "braca_frozen",
+    "validation",
+    "braca_share",
+    "braca_fisher",
+    "braca_snr"
+  ],
+  "seeds": [
+    7001,
+    7002
+  ],
+  "sizes": [
+    200,
+    500
+  ],
+  "epochs": 3,
+  "adalora_lrs": [
+    0.0003
+  ],
+  "fixed_bytes": 97950728,
+  "eligible_values": 42467328,
+  "checkpoint_sha256": "7c3919835e442510166d267fe7cbe847e0c51cd26d9ba07b89a57b952b49b8aa",
+  "dataset_sha256": {
+    "train-00000-of-00001.parquet": "61fd41301e0e244b0420c4350a170c8e7cf64740335fc875a4af2d79af0df0af",
+    "test-00000-of-00001.parquet": "a623ed1cbdf445b11f8e249acbf649d7d3a5ee58c918554c40cbd8307e488693"
+  },
+  "torch": "2.11.0+cu128"
+}

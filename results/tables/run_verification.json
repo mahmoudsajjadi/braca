@@ -1410,6 +1410,336 @@
    "check": "cifar100_timed_original_cap: seed 2, n 2000, uniform selection and bytes",
    "passed": true,
    "detail": ""
+  },
+  {
+   "check": "2.1 task shift: only prespecified, complete cell groups",
+   "passed": true,
+   "detail": "18 of 18 cells"
+  },
+  {
+   "check": "2.1 task shift: byte accounting, infeasibility and metrics",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.1 task shift: held-out validation and nested adaptation subsets",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.2 held-out crossover: complete registered grids",
+   "passed": true,
+   "detail": "4536 cases"
+  },
+  {
+   "check": "2.2 held-out crossover: exact byte caps and rank ceilings",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.2 held-out crossover: reconstruction bounds, sign tolerance and certificate consistency",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.3 topic format controls: preregistered cell groups",
+   "passed": true,
+   "detail": "18 of 18 cells"
+  },
+  {
+   "check": "2.3 topic format controls: bytes, coverage markers and finite accuracy",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.3 CIFAR-100: registered cell groups",
+   "passed": true,
+   "detail": "12 of 12 cells"
+  },
+  {
+   "check": "2.3 CIFAR-100: modeled bytes, deadline markers and finite accuracy",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 independent source 6101: complete training history and digest",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 independent source 6102: complete training history and digest",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 independent source 6103: complete training history and digest",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 independent sources: registered matched cell groups",
+   "passed": true,
+   "detail": "135 of 135 cells"
+  },
+  {
+   "check": "2.4 independent sources: modeled exact bytes and finite scores",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6101_0_contrast",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6101_0_defocus_blur",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6101_0_fog",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6101_0_gaussian_noise",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6101_0_jpeg_compression",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6101_1_contrast",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6101_1_defocus_blur",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6101_1_fog",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6101_1_gaussian_noise",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6101_1_jpeg_compression",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6101_2_contrast",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6101_2_defocus_blur",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6101_2_fog",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6101_2_gaussian_noise",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6101_2_jpeg_compression",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6102_0_contrast",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6102_0_defocus_blur",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6102_0_fog",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6102_0_gaussian_noise",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6102_0_jpeg_compression",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6102_1_contrast",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6102_1_defocus_blur",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6102_1_fog",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6102_1_gaussian_noise",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6102_1_jpeg_compression",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6102_2_contrast",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6102_2_defocus_blur",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6102_2_fog",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6102_2_gaussian_noise",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6102_2_jpeg_compression",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6103_0_contrast",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6103_0_defocus_blur",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6103_0_fog",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6103_0_gaussian_noise",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6103_0_jpeg_compression",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6103_1_contrast",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6103_1_defocus_blur",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6103_1_fog",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6103_1_gaussian_noise",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6103_1_jpeg_compression",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6103_2_contrast",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6103_2_defocus_blur",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6103_2_fog",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6103_2_gaussian_noise",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_6103_2_jpeg_compression",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_base_decoder",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_base_distilbert",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_base_resnet18",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_base_speech_cnn",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_base_vit_b",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "2.4 exact objective validation exact_base_vit_tiny",
+   "passed": true,
+   "detail": ""
   }
  ],
  "adalora": {
@@ -1626,5 +1956,30 @@
   "file": "results\\cifar100_timed_original_cap\\runs.csv",
   "sha256_16": "41ceac33691d8bf8",
   "rows": 12
+ },
+ "upgrade_task_shift": {
+  "rows": 72,
+  "complete_cells": 18,
+  "expected_cells": 18,
+  "sha256_16": "ffedd6115e794211"
+ },
+ "upgrade_heldout": {
+  "rows": 4536,
+  "sha256_16": "882a59a056495e10"
+ },
+ "upgrade_task_formats": {
+  "rows": 126,
+  "complete_cells": 18,
+  "sha256_16": "5c163ecdd4327d6e"
+ },
+ "upgrade_cifar_formats": {
+  "rows": 84,
+  "complete_cells": 12,
+  "sha256_16": "e38ad070da0be2ce"
+ },
+ "upgrade_source_replication": {
+  "rows": 405,
+  "complete_cells": 135,
+  "sha256_16": "93f37d0c7204efe6"
  }
 }

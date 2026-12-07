@@ -9,6 +9,7 @@ import pandas as pd
 
 import generate_figures
 import matched_architectures_figure
+import upgrade_figures
 from export_macros import comparison_runs
 from generate_figures import ci
 from precision_diagnostics import diagnose, plot
@@ -67,6 +68,7 @@ def main(figures=PAPER):
     cases = pd.read_csv(ROOT / "results/theory_checks/precision_bound.csv")
     plot(*diagnose(cases), figures)
     matched_architectures_figure.main(figures)
+    return upgrade_figures.plot(figures)
 
 
 if __name__ == "__main__":

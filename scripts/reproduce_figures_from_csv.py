@@ -16,7 +16,7 @@ def main():
     figures = parser.parse_args().output.resolve()
     if "results" in figures.parts:
         parser.error("choose an output directory outside the recorded results")
-    plot_revision.main(figures)
+    additions = plot_revision.main(figures)
     generate_figures.fig_phase(write_summary=False)
     selections = pd.read_csv(plot_revision.ROOT / "results/denoising/selections.csv")
     audit_allocation.plot_allocation(selections, figures)
@@ -26,6 +26,7 @@ def main():
         "fig_matched_architectures", "fig_phase_diagram", "fig_precision_diagnostics",
         "fig_speech_budget", "fig_synthetic_tradeoff", "fig_transfer_split", "fig_vit_storage",
     }
+    expected.update(additions)
     missing = [name for name in sorted(expected) if not (figures / (name + ".pdf")).is_file()]
     if missing:
         parser.exit(1, f"Missing figure PDFs: {missing}\n")

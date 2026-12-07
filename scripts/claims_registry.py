@@ -13,6 +13,23 @@ import re
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 PAPER = pathlib.Path(os.environ["BRACA_PAPER_DIR"]) if "BRACA_PAPER_DIR" in os.environ else ROOT.parents[1] / "paper"
 SOURCES = {
+    "srs": ("results/upgrade/source_robustness/runs.csv", "scripts/export_macros.py:regime_results", "Independent sources, paired t intervals (amendment 2.4)"),
+    "exa": ("results/upgrade/source_robustness/exact_*.json", "scripts/export_macros.py:regime_results", "Exact allocation search (amendment 2.4)"),
+    "rgD": ("results/upgrade/task_shift_regimes/distilbert/runs.csv, summary_pairs.csv, summary_layers.csv", "scripts/export_macros.py:regime_results", "Task shift regime map, DistilBERT (amendment 2.6)"),
+    "rgQ": ("results/upgrade/task_shift_regimes/decoder/runs.csv, summary_pairs.csv, summary_layers.csv", "scripts/export_macros.py:regime_results", "Task shift regime map, Qwen2.5-0.5B (amendment 2.6)"),
+    "sstB": ("results/upgrade/stage2/a28_sst2_boundary/runs.csv", "scripts/export_macros.py:regime_results", "SST-2 boundary at 10 percent (amendment 2.8)"),
+    "sst": ("results/upgrade/stage2/a28_sst2/runs.csv", "scripts/export_macros.py:regime_results", "SST-2 with pretrained DistilBERT (amendment 2.8)"),
+    "tad": ("results/upgrade/stage2/a29_adalora/runs.csv, a29_attention/runs.csv, results/pilots/p2/runs.csv", "scripts/export_macros.py:regime_results", "Tuned AdaLoRA and attention-only controls (amendment 2.9)"),
+    "pil": ("results/pilots/report.csv, results/pilots/p1_cifar/runs.csv", "scripts/export_macros.py:regime_results", "Exploratory calibration pilots"),
+    "gate": ("results/upgrade/stage2/gates.json", "scripts/export_macros.py:regime_results", "Promotion gates (amendment 2.7)"),
+    "upFrozen": ("results/upgrade/source_robustness/exact_base_*.json", "scripts/export_macros.py:upgrade_results", "Exact frozen-model allocation gaps"),
+    "upSource": ("results/upgrade/source_robustness/runs.csv", "scripts/export_macros.py:upgrade_results", "Independent source replication"),
+    "upExact": ("results/upgrade/source_robustness/exact_*.json", "scripts/export_macros.py:upgrade_results", "Exact search versus greedy surrogate gaps"),
+    "upFmt": ("results/upgrade/task_shift_formats/runs.csv", "scripts/export_macros.py:upgrade_results", "Matched format controls on topic classification"),
+    "upCff": ("results/upgrade/cifar100_formats/runs.csv", "scripts/export_macros.py:upgrade_results", "Matched format controls on CIFAR-100"),
+    "upCpu": ("results/upgrade/cpu_packed/measurements.json", "scripts/export_macros.py:upgrade_results", "Native packed CPU benchmark"),
+    "upTask": ("results/upgrade/task_shift/runs.csv", "scripts/export_macros.py:upgrade_results", "Sentiment to topic task shift"),
+    "upHeld": ("results/upgrade/heldout/runs.csv", "scripts/export_macros.py:upgrade_results", "Held-out crossover and certificates"),
     "rpLegacy": ("../../private/original_reproduction/rerun_log.txt", "scripts/export_macros.py:historical_checks", "Reproduced sparse plus low-rank update"),
     "tabNoMin": ("results/tabular/main_v1_0_no_min_rank/runs.csv", "scripts/export_macros.py:historical_checks", "Omitted minimum base rank"),
     "gtCifar": ("results/cifar/", "scripts/export_macros.py:cifar_table", "Cifar generated table cells"),
@@ -98,7 +115,7 @@ def main():
     if not (PAPER / "common" / "results_macros.tex").exists():
         print(f"no manuscript sources at {PAPER}; set BRACA_PAPER_DIR to build the registry")
         return
-    macros = dict(re.findall(r"\\newcommand\{\\(\w+)\}\{(.*)\}", (PAPER / "common" / "results_macros.tex").read_text(encoding="utf-8")))
+    macros = dict(re.findall(r"\\newcommand\{\\(\w+)\}\{(.*)\}", (PAPER / "common" / "results_macros.tex").read_text(encoding="utf-8").replace("\\ensuremath{-}", "-")))
     texs = [p for p in PAPER.rglob("*.tex") if p.name != "results_macros.tex" and "release" not in p.parts]
     used: dict[str, set[str]] = {}
     locations: dict[str, set[str]] = {}

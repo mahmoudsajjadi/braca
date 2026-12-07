@@ -1,0 +1,13 @@
+{
+  "snr_text_gain_vs_frozen_pp": 1.8898025155067444,
+  "snr_text_cells": 8,
+  "snr_cifar_gap_vs_braca4_pp": 0.36249999999999893,
+  "snr_cifar_cells": 10,
+  "gate_A": false,
+  "mixed_minus_share_pp_by_cap": {
+    "0.08": -0.11513233184814453,
+    "0.1": -0.19736886024475098
+  },
+  "gate_B": false,
+  "computed": "2026-12-06T20:28:09.581733"
+}

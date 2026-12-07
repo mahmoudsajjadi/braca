@@ -75,7 +75,7 @@
 
   <h2>Abstract</h2>
   <!-- ABSTRACT:START -->
-<p>Under a fixed storage budget, a frozen base can retain more singular directions or use more bits per entry, while a trainable adapter draws from the same bytes. We bound the costs of freezing and rounding truncated factors. Rounding steps and measured factor errors give certificates before and after rounding, respectively. Across 1,460 layer and budget cases, a classical quantization model predicted the direction of the equal storage crossover in 98.9% of 1,095 comparisons at three, four and eight bits. Its largest advantage over a bit-only rule occurred at three bits. An established Stein risk estimate selected the best tested split in 93.1% of 2,800 synthetic instances. In image and keyword spotting adaptation, the largest accuracy gap between a pilot rule and a validation sweep at matched precision was 2.8 percentage points. The sweep reached similar mean accuracy with less tuning time in the checkpoint replication.</p>
+<p>A storage cap fixes how many pretrained singular directions a compressed model retains and how much room remains for adaptation. Storing a frozen low-rank base with 4-bit factors buys about eight times the rank of 32-bit factors. At a cap of 10% of the dense bytes, this raised accuracy by 4.3, 40.5 and 32.4 points on three image and speech networks. A classical quantization model predicted which precision wins at equal storage in 98.9% of 1,095 weight reconstruction cases, and two new certificates covered 37 and 286 of 365 cases at four bits. Under text task shift with 200 to 500 examples and caps of 5 to 8%, where no dense 4-bit base fits, placing adapter bytes layer by layer beat a uniform split of the same bytes by 1.9 to 5.1 and 3.1 to 9.6 points on two tasks and beat a tuned adaptive rank method by 9.9 to 19.0 points. Pricing without validation suited corruption shift but chose no adapter under task shift.</p>
 <!-- ABSTRACT:END -->
 
   <figure>
@@ -115,6 +115,14 @@
   <h2>Transfer to CIFAR-100</h2>
   <figure><img class="figure" src="fig_transfer_split.png" alt="Measured CIFAR-100 accuracy across eligible adapter shares for the 500-image and 2,000-image cohorts.">
   <figcaption>Measured allocation curves under the same eligible-layer storage cap. Diamonds show the BRaCA results for each seed.</figcaption></figure>
+
+  <h2 id="evaluation-extensions">Task shift and held-out precision</h2>
+  <figure><img class="figure" src="fig_task_shift.png" alt="Topic classification accuracy under three storage caps for two adaptation sample sizes.">
+  <figcaption>Sentiment to topic transfer with packed-byte accounting. Whiskers span the three seed outcomes.</figcaption></figure>
+  <figure><img class="figure" src="fig_heldout_families.png" alt="Three-bit sign accuracy and four-bit certificate coverage across three held-out checkpoint families.">
+  <figcaption>Weight reconstruction at equal bytes. The bit-only rule is fitted on the original checkpoint families.</figcaption></figure>
+  <figure><img class="figure" src="fig_task_regimes.png" alt="Layerwise BRaCA minus the uniform split at equal adapter bytes, by storage cap and adaptation size, for DistilBERT on AG News and SST-2 and Qwen2.5-0.5B on AG News.">
+  <figcaption>Layerwise BRaCA minus the uniform split at equal adapter bytes. Whiskers are 95% paired t intervals over five (DistilBERT) or three (SST-2 at 10%, Qwen2.5-0.5B) seeds.</figcaption></figure>
 
   <h2 id="calculator">Rank and precision storage calculator</h2>
   <form id="rank-calculator">

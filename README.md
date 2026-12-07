@@ -90,6 +90,43 @@ From the package directory, run:
 This uses the saved CSV and metadata files on CPU and writes the Letter and
 extended report figures to the requested directory.
 
+### Task shift and held-out checkpoints
+
+The protocol records the model revisions, nested adaptation subsets and byte
+accounting for amendments 2.1 through 2.9 (2.5 and 2.7 were registered but not run;
+the 2.7 gates failed). Source checkpoint and dataset provenance is recorded in the
+project evidence ledger. To run the extended experiments locally, use the packages
+in requirements-upgrade.txt, place the public checkpoint and parquet files under the
+BRACA_CACHE/upgrade directory, and run the corresponding experiment scripts. They
+write separate per-cell checkpoints under results/upgrade. The run verifier reports
+partial coverage, infeasible byte caps and unavailable controls explicitly.
+
+Task shift regime map (amendments 2.6, 2.8, 2.9). With 4-bit base factors and fp32
+adapters on all attention and MLP projections, layerwise BRaCA and the uniform split
+spend the same adapter bytes and choose the adapter share from the same validation
+fits. On DistilBERT with 200 to 500 examples at 5 and 8 percent caps, where no dense
+4-bit, NF4 or 4-bit LoftQ base fits, layerwise placement gained 1.9 to 5.1 points on
+AG News (five seeds) and 3.1 to 9.6 points on SST-2, and 9.9 to 19.0 points over
+learning-rate tuned AdaLoRA. Attention-only LoRA with the same bytes matched it,
+dense 3-bit LoRA led once it fit (10 and 12.5 percent), and on Qwen2.5-0.5B (three
+seeds) the two placements were not consistently ordered. The frozen one-pass pricing
+chose no adapter on DistilBERT under task shift. Every number is traced in
+`docs/CLAIMS_REGISTRY.md`; per-cell contrasts are in
+`results/upgrade/task_shift_regimes/summary.md`.
+
+<p align="center">
+  <img src="results/figures/fig_task_regimes.png" width="720"
+       alt="Layerwise BRaCA minus the uniform split at equal adapter bytes by cap and adaptation size">
+</p>
+
+```bash
+python experiments/task_shift_regimes.py --model distilbert   # amendment 2.6, resumes from saved cells
+python experiments/task_shift_regimes.py --model decoder      # Qwen2.5-0.5B
+python experiments/stage2_overnight.py                        # gates (2.7), SST-2 (2.8), tuned AdaLoRA (2.9)
+python scripts/analyze_task_shift_regimes.py
+python scripts/verify_upgrade_runs.py
+```
+
 ## Byte accounting
 
 | Stored part | Bytes for an `m x n` layer (convolutions reshaped to `out x in*kh*kw`) |
@@ -199,6 +236,8 @@ factor precision and modeled bytes.
 - The layerwise rule is a heuristic; it is not invariant to function-preserving rescaling of hidden units.
 - Memory and latency were measured on a desktop GPU, not on embedded devices.
 - Supported layers: `nn.Linear` and `nn.Conv2d` with `groups=1`.
+- Under task shift the frozen one-pass pricing selected no adapter; choose the adapter share on validation there.
+  Task shift results use three to five seeds, and their intervals are descriptive.
 
 ## External checkpoint and CIFAR-100 transfer
 

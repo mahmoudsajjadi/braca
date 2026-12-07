@@ -1450,6 +1450,442 @@ def letters(index):
     return "".join(chr(ord("A") + int(digit)) for digit in str(index))
 
 
+def upgrade_results():
+    directory = RES / "upgrade"
+    task = directory / "task_shift/runs.csv"
+    if task.is_file():
+        rows = pd.read_csv(task)
+        if len(rows) == 72 and not rows.duplicated(["seed","size","cap","method"]).any():
+            usable = rows[rows.status.eq("ok")]
+            labels = {"base_only":"Base only","braca":"Pilot rule","validation":"Validation split",
+                      "dense_lora":"Dense 4-bit + LoRA"}
+            lines = [r"\begin{tabular}{@{}lrrrrrr@{}}\toprule",
+                     r"& \multicolumn{3}{c}{256 documents} & \multicolumn{3}{c}{1,024 documents} \\",
+                     r"\cmidrule(lr){2-4}\cmidrule(lr){5-7}",
+                     r"Eligible cap & 5\% & 10\% & 20\% & 5\% & 10\% & 20\% \\\midrule"]
+            for method,label in labels.items():
+                entries = []
+                for size,size_name in ((256,"Small"),(1024,"Large")):
+                    for cap,cap_name in ((.05,"Tight"),(.1,"Mid"),(.2,"High")):
+                        data = usable[(usable.method==method) & (usable["size"]==size) & (usable.cap==cap)]
+                        key = "upTask" + method.title().replace("_","") + size_name + cap_name
+                        if data.empty:
+                            entries.append("n/f")
+                        else:
+                            put(key,100*data.test_acc.mean())
+                            entries.append("\\"+key)
+                lines.append(" & ".join([label,*entries])+r" \\")
+            (PAPER.parent / "tab_task_shift.tex").write_text("\n".join(lines+[r"\bottomrule\end{tabular}"])+"\n",encoding="utf-8")
+            put("upTaskCells",rows[["seed","size","cap"]].drop_duplicates().shape[0],"{:d}")
+            put("upTaskSeeds",rows.seed.nunique(),"{:d}")
+            for bound, cap, size, method, comparison in (
+                ("upTaskPrimary",.1,256,"validation","base_only"),
+                ("upTaskWide",.2,256,"braca","base_only"),
+                ("upTaskWideValidation",.2,256,"braca","validation"),
+            ):
+                subset=usable[(usable["size"]==size)&(usable.cap==cap)]
+                pair=subset.pivot(index="seed",columns="method",values="test_acc")
+                delta=100*(pair[method]-pair[comparison])
+                put(bound,float(delta.mean()))
+                put(bound+"Min",float(delta.min()))
+                put(bound+"Max",float(delta.max()))
+    formats = directory / "task_shift_formats/runs.csv"
+    if formats.is_file():
+        rows = pd.read_csv(formats)
+        if len(rows) == 126 and not rows.duplicated(["seed","size","cap","method"]).any():
+            usable = rows[rows.status.eq("ok")]
+            names = {"nf4":"NF4 + LoRA","loftq1":"LoftQ, one step","loftq4":"LoftQ, four steps",
+                     "pissa_nf4":"PiSSA init. + NF4","fp16_factors":"fp16 factors","bf16_factors":"bfloat16 factors"}
+            lines = [r"\begin{tabular}{@{}lrrrrrr@{}}\toprule",
+                     r"& \multicolumn{3}{c}{256 documents} & \multicolumn{3}{c}{1,024 documents} \\",
+                     r"\cmidrule(lr){2-4}\cmidrule(lr){5-7}",
+                     r"Eligible cap & 5\% & 10\% & 20\% & 5\% & 10\% & 20\% \\\midrule"]
+            keys = dict(zip(names, ("Normal","LoftOne","LoftFour","Pissa","Fp","Bf"),strict=True))
+            for method,label in names.items():
+                entries=[]
+                for size,size_name in ((256,"Small"),(1024,"Large")):
+                    for cap,cap_name in ((.05,"Tight"),(.10,"Mid"),(.20,"High")):
+                        data=usable[(usable.method==method)&(usable["size"]==size)&(usable.cap==cap)]
+                        key="upFmt"+keys[method]+size_name+cap_name
+                        if data.empty:
+                            entries.append("n/f")
+                        else:
+                            put(key,100*data.test_acc.mean())
+                            entries.append("\\"+key)
+                lines.append(" & ".join([label,*entries])+r" \\")
+            (PAPER.parent / "tab_task_formats.tex").write_text("\n".join(lines+[r"\bottomrule\end{tabular}"])+"\n",encoding="utf-8")
+            put("upFmtCells",rows[["seed","size","cap"]].drop_duplicates().shape[0],"{:d}")
+            put("upFmtPass",len(usable),"{:d}")
+            put("upFmtUnavailable",int(rows.status.eq("unavailable").sum()),"{:d}")
+    cifar_formats = directory / "cifar100_formats/runs.csv"
+    if cifar_formats.is_file():
+        rows = pd.read_csv(cifar_formats)
+        if len(rows)==84 and not rows.duplicated(["seed","size","pct","method"]).any():
+            usable=rows[rows.status.eq("ok")]
+            lines = [r"\begin{tabular}{@{}lrrrr@{}}\toprule",
+                     r"& \multicolumn{2}{c}{V2, 10\%} & \multicolumn{2}{c}{V1, 15\%} \\",
+                     r"\cmidrule(lr){2-3}\cmidrule(lr){4-5}",
+                     r"Local images & 500 & 2,000 & 500 & 2,000 \\\midrule"]
+            names={"nf4":("Normal","NF4 + LoRA"),"loftq1":("LoftOne","LoftQ, one step"),
+                   "loftq4":("LoftFour","LoftQ, four steps"),"pissa_nf4":("Pissa","PiSSA init. + NF4"),
+                   "fp16_factors":("Fp","fp16 factors"),"bf16_factors":("Bf","bfloat16 factors")}
+            for method,(short,label) in names.items():
+                entries=[]
+                for pct,cap_name in ((10,"Tight"),(15,"Wide")):
+                    for size,size_name in ((500,"Small"),(2000,"Large")):
+                        data=usable[(usable.method==method)&(usable["size"]==size)&(usable.pct==pct)]
+                        key="upCff"+short+cap_name+size_name
+                        if data.empty:
+                            entries.append("n/f")
+                        else:
+                            put(key,100*data.test_acc.mean())
+                            entries.append("\\"+key)
+                lines.append(" & ".join([label,*entries])+r" \\")
+            (PAPER.parent/"tab_cifar100_formats.tex").write_text("\n".join(lines+[r"\bottomrule\end{tabular}"])+"\n",encoding="utf-8")
+            put("upCffPass",len(usable),"{:d}")
+    source_runs=directory/"source_robustness/runs.csv"
+    if source_runs.is_file():
+        rows=pd.read_csv(source_runs)
+        keys=["source_seed","seed","corruption","budget_frac","method"]
+        if len(rows)==405 and not rows.duplicated(keys).any():
+            mid=rows[rows.budget_frac.eq(.10)].pivot(index=keys[:3],columns="method",values="test_acc")
+            effects=100*(mid.braca_quant-mid.validation_ratio_q4)
+            by_source=effects.groupby(level=0).mean()
+            put("upSourceCells",rows[keys[:-1]].drop_duplicates().shape[0],"{:d}")
+            put("upSourceMean",by_source.mean())
+            put("upSourceMin",by_source.min())
+            put("upSourceMax",by_source.max())
+            rng=np.random.default_rng(20261206)
+            sample=np.stack([group.to_numpy() for _,group in effects.groupby(level=0)])
+            reps=[]
+            for _ in range(10000):
+                local=sample[rng.integers(0,len(sample),len(sample))]
+                cols=rng.integers(0,local.shape[1],local.shape)
+                reps.append(np.take_along_axis(local,cols,axis=1).mean())
+            put("upSourceLow",float(np.quantile(reps,.025)))
+            put("upSourceHigh",float(np.quantile(reps,.975)))
+    exact_rows=[record for path in (directory/"source_robustness").glob("exact_[0-9]*.json")
+                for record in json.loads(path.read_text(encoding="utf-8"))]
+    if exact_rows:
+        exact=[r for r in exact_rows if r["status"]=="ok"]
+        put("upExactAttempts",len(exact_rows),"{:d}")
+        put("upExactComplete",len(exact),"{:d}")
+        put("upExactCapped",len(exact_rows)-len(exact),"{:d}")
+        if exact:
+            gaps=[100*max(0.,r["gap"])/r["exact"] for r in exact if r["exact"]>0]
+            if gaps:
+                put("upExactMedian",float(np.median(gaps)),"{:.2f}")
+                put("upExactMax",float(max(gaps)),"{:.2f}")
+    frozen=[record for path in (directory/"source_robustness").glob("exact_base_*.json")
+            for record in json.loads(path.read_text(encoding="utf-8"))]
+    if frozen:
+        complete=[r for r in frozen if r["status"]=="ok"]
+        put("upFrozenAttempts",len(frozen),"{:d}")
+        put("upFrozenComplete",len(complete),"{:d}")
+        if complete:
+            gaps=[100*max(0.,r["gap"])/r["exact"] for r in complete if r["exact"]>0]
+            if gaps:
+                put("upFrozenMedian",float(np.median(gaps)),"{:.2f}")
+                put("upFrozenMax",float(max(gaps)),"{:.2f}")
+    cpu = directory / "cpu_packed/measurements.json"
+    if cpu.is_file():
+        data=json.loads(cpu.read_text(encoding="utf-8"))
+        packed=data["variants"].get("native_int4",{})
+        if "native_calls" in packed:
+            put("upCpuCalls",packed["native_calls"],"{:d}")
+            for method,tag in (("native_int4","Packed"),("decoded_fp32","Decoded")):
+                result=data["variants"][method]
+                put("upCpu"+tag+"Convert",result["conversion_ms"])
+                for n,label in (("1","One"),("8","Eight")):
+                    row=result["measurements"][n]
+                    put("upCpu"+tag+label,row["median_ms"])
+                    if method=="native_int4":
+                        put("upCpuLtwo"+label,100*row["relative_logit_l2"],"{:.3f}")
+    held = directory / "heldout/runs.csv"
+    if held.is_file():
+        rows=pd.read_csv(held)
+        put("upHeldCases",len(rows),"{:,d}")
+        rows=rows.assign(correct=rows.measured_win.eq(rows.predicted_win),
+                         bitcorrect=rows.measured_win.eq(rows.bit_win))
+        for scope,data in [("All",rows),("Three",rows[rows.bits.eq(3)])]:
+            for name,field in (("Model","correct"),("Bit","bitcorrect")):
+                put("upHeld"+scope+name,100*data.groupby("family")[field].mean().mean())
+        for family,label in (("vit_b","Vit"),("distilbert","Text"),("decoder","Decoder")):
+            subset=rows[rows.family.eq(family)]
+            put("upHeld"+label+"Cases",len(subset),"{:,d}")
+            three=subset[subset.bits.eq(3)]
+            put("upHeld"+label+"Sign",100*three.correct.mean())
+            put("upHeld"+label+"Bit",100*three.bitcorrect.mean())
+        four=rows[rows.bits.eq(4)]
+        put("upHeldFourCases",len(four),"{:,d}")
+        put("upHeldFourPre",int(four.scale_cert.sum()),"{:,d}")
+        put("upHeldFourPost",int(four.observed_cert.sum()),"{:,d}")
+
+
+CAP_WORD = {.05: "Five", .08: "Eight", .1: "Ten", .125: "TwelveHalf", .2: "Twenty"}
+SIZE_WORD = {200: "Small", 500: "Mid", 2000: "Large"}
+
+
+def _signed(x):
+    text = f"{x:+.1f}"
+    return "0.0" if text in ("+0.0", "-0.0") else text
+
+
+def _tpair(prefix, a, b, tie=.1):
+    """Paired a - b in points over matched index entries: mean, 95% t interval and W/T/L (ties at |d| <= tie)."""
+    from scipy import stats
+    d = (100 * (a - b)).dropna()
+    if len(d) < 2:
+        return None
+    half = float(stats.t.ppf(.975, len(d) - 1) * d.std(ddof=1) / np.sqrt(len(d)))
+    mean = float(d.mean())
+    put(prefix, _signed(mean))
+    put(prefix + "U", abs(mean))
+    put(prefix + "Lo", _signed(mean - half))
+    put(prefix + "Hi", _signed(mean + half))
+    put(prefix + "Pm", half)
+    put(prefix + "W", f"{int((d > tie).sum())}/{int((d.abs() <= tie).sum())}/{int((d < -tie).sum())}")
+    return dict(mean=mean, lo=mean - half, hi=mean + half)
+
+
+def _span(prefix, values, signed=True):
+    values = [float(v) for v in values]
+    if values:
+        put(prefix + "Min", _signed(min(values)) if signed else min(values))
+        put(prefix + "Max", _signed(max(values)) if signed else max(values))
+        put(prefix + "MinU", abs(min(values)))
+        put(prefix + "MaxU", abs(max(values)))
+
+
+def regime_results():
+    """Amendments 2.4 and 2.6-2.9 and the exploratory pilots: macros and the two regime tables."""
+    up, pilots = RES / "upgrade", RES / "pilots"
+    keys = ["seed", "size", "cap", "method", "test_acc"]
+
+    def wide(frame, index):
+        return frame.pivot_table(index=index, columns="method", values="test_acc")
+
+    # 2.4: three independently trained ResNet-18 sources, 4-bit bases, CIFAR-10-C.
+    path = up / "source_robustness/runs.csv"
+    if path.is_file():
+        w = wide(pd.read_csv(path), ["budget_frac", "source_seed", "seed", "corruption"])
+        for cap, g in w.groupby(level="budget_frac"):
+            word = CAP_WORD[round(cap, 3)]
+            _tpair("srsVal" + word, g["braca_quant"], g["validation_ratio_q4"])
+            _tpair("srsMag" + word, g["braca_quant"], g["magnitude_q4_lora_r4"])
+        put("srsCells", int(len(w) / w.index.get_level_values(0).nunique()), "{:d}")
+    exact = [r for p in (up / "source_robustness").glob("exact_*.json") for r in json.loads(p.read_text(encoding="utf-8"))]
+    if exact:
+        solved = [r for r in exact if r["status"] == "ok"]
+        put("exaAttempts", len(exact), "{:d}")
+        put("exaSolved", len(solved), "{:d}")
+        put("exaOptimal", sum(r["gap"] <= 1e-9 for r in solved), "{:d}")
+        gaps = [100 * max(0., r["gap"]) / r["exact"] for r in solved if r["exact"] > 0]
+        if gaps:
+            put("exaMaxGap", max(gaps))
+
+    # 2.6: task shift regime map (AG News), DistilBERT (rgD) and Qwen2.5-0.5B (rgQ), from the analysis script.
+    pairs_path = up / "task_shift_regimes/summary_pairs.csv"
+    layers_path = up / "task_shift_regimes/summary_layers.csv"
+    pairs = pd.read_csv(pairs_path) if pairs_path.is_file() else None
+    names = {"braca_share - validation": "ShareVal", "braca - validation": "FrozenVal",
+             "braca_share - best_dense": "ShareDense", "braca - base_only": "FrozenBase"}
+    regime_runs = {}
+    for model, tag in (("distilbert", "rgD"), ("decoder", "rgQ")):
+        path = up / f"task_shift_regimes/{model}/runs.csv"
+        if not path.is_file() or pairs is None:
+            continue
+        runs = pd.read_csv(path)
+        runs = runs[runs.status.eq("ok")]
+        regime_runs[model] = runs
+        put(tag + "Seeds", runs.seed.nunique(), "{:d}")
+        put(tag + "Cells", runs[["seed", "size", "cap"]].drop_duplicates().shape[0], "{:d}")
+        sub = pairs[pairs.model.eq(model)]
+        for _, r in sub.iterrows():
+            if r.contrast not in names:
+                continue
+            key = tag + names[r.contrast] + SIZE_WORD[int(r["size"])] + CAP_WORD[round(r.cap, 3)]
+            put(key, _signed(r.mean_pp))
+            put(key + "U", abs(r.mean_pp))
+            put(key + "Lo", _signed(r.lo_pp))
+            put(key + "Hi", _signed(r.hi_pp))
+            put(key + "Pm", (r.hi_pp - r.lo_pp) / 2)
+            put(key + "W", f"{int(r.wins)}/{int(r.ties)}/{int(r.losses)}")
+        frozen = sub[sub.contrast.eq("braca - validation")].mean_pp
+        _span(tag + "FrozenVal", frozen)
+        put(tag + "FrozenValNeg", int((frozen < 0).sum()), "{:d}")
+        put(tag + "Groups", len(frozen), "{:d}")
+        share = sub[sub.contrast.eq("braca_share - validation")]
+        put(tag + "ShareValPos", int((share.lo_pp > 0).sum()), "{:d}")
+        put(tag + "ShareValNegSig", int((share.hi_pp < 0).sum()), "{:d}")
+        tight = share[share.cap.le(.08) & share["size"].le(500)]
+        _span(tag + "ShareValTight", tight.mean_pp)
+        put(tag + "ShareValTightPos", int((tight.lo_pp > 0).sum()), "{:d}")
+        _span(tag + "ShareValLarge", share[share["size"].eq(2000)].mean_pp)
+        _span(tag + "ShareDense", sub[sub.contrast.eq("braca_share - best_dense")].mean_pp)
+        frozen_rows = runs[runs.method.eq("braca")]
+        put(tag + "FrozenZero", int(frozen_rows.adapter_bytes.eq(0).sum()), "{:d}")
+        put(tag + "FrozenRuns", len(frozen_rows), "{:d}")
+        means = runs.groupby(["method", "size", "cap"]).test_acc.mean() * 100
+        for method, word in (("base_only", "Base"), ("dense_q3_lora", "DenseThree"), ("loftq4_q3", "LoftThree")):
+            if method in means.index.get_level_values(0):
+                _span(tag + word + "Acc", means[method].values, signed=False)
+        for cap in (.1, .125):
+            if "base_only" in means.index.get_level_values(0):
+                _span(tag + "BaseAcc" + CAP_WORD[cap], means["base_only"].xs(cap, level="cap").values, signed=False)
+        feasible = {m: sorted(runs[runs.method.eq(m)].cap.unique()) for m in DENSE_LIKE}
+        put(tag + "DenseFourFeasible", "no" if not any(feasible[m] for m in ("dense_q4_lora", "nf4_lora", "loftq4_q4")) else "yes")
+        if layers_path.is_file():
+            layers = pd.read_csv(layers_path)
+            layers = layers[layers.model.eq(model) & layers.method.eq("braca_share")]
+            totals = layers.groupby(["seed", "size", "cap"]).r.transform("sum")
+            used = layers[totals > 0]
+            put(tag + "ShareAdapterPlans", used[["seed", "size", "cap"]].drop_duplicates().shape[0], "{:d}")
+            rank = used.groupby("kind").r.mean()
+            put(tag + "RankAtt", rank["attention"])
+            put(tag + "RankMlp", rank["mlp"])
+        if model == "decoder":
+            zero = runs[runs.method.eq("braca_share") & runs.cap.eq(.125) & runs["size"].le(500)]
+            put("rgQShareZero", int(zero.adapter_bytes.eq(0).sum()), "{:d}")
+            put("rgQShareZeroOf", len(zero), "{:d}")
+
+    # 2.8: SST-2 with pretrained DistilBERT; 10 percent boundary with three seeds.
+    path = up / "stage2/a28_sst2/runs.csv"
+    if path.is_file():
+        s = pd.read_csv(path)
+        s = s[s.status.eq("ok")]
+        put("sstSeeds", s.seed.nunique(), "{:d}")
+        w = wide(s, ["size", "cap", "seed"])
+        frozen = []
+        for (size, cap), g in w.groupby(level=["size", "cap"]):
+            tail = SIZE_WORD[size] + CAP_WORD[round(cap, 3)]
+            _tpair("sstShareVal" + tail, g["braca_share"], g["validation"])
+            _tpair("sstShareAtt" + tail, g["braca_share"], g["attention_only"])
+            _tpair("sstShareBase" + tail, g["braca_share"], g["base_only"])
+            result = _tpair("sstFrozenVal" + tail, g["braca_frozen"], g["validation"])
+            frozen.append(result["mean"])
+        _span("sstFrozenVal", frozen)
+        tight = [(float(M["sstShareVal" + SIZE_WORD[n] + CAP_WORD[c]]), float(M["sstShareVal" + SIZE_WORD[n] + CAP_WORD[c] + "Lo"]))
+                 for n in (200, 500) for c in (.05, .08)]
+        _span("sstShareValTight", [m for m, _ in tight])
+        put("sstShareValTightPos", sum(lo > 0 for _, lo in tight), "{:d}")
+        _span("sstShareAtt", [float(M["sstShareAtt" + SIZE_WORD[n] + CAP_WORD[c]]) for n in (200, 500) for c in (.05, .08)])
+        frozen_rows = s[s.method.eq("braca_frozen")]
+        put("sstFrozenZero", int(frozen_rows.adapter_bytes.eq(0).sum()), "{:d}")
+        put("sstFrozenRuns", len(frozen_rows), "{:d}")
+        share = s[s.method.eq("braca_share")]
+        put("sstRankAtt", share.mean_r_attention.mean())
+        put("sstRankMlp", share.mean_r_mlp.mean())
+    path = up / "stage2/a28_sst2_boundary/runs.csv"
+    if path.is_file():
+        s = pd.read_csv(path)
+        w = wide(s[s.status.eq("ok")], ["size", "cap", "seed"])
+        put("sstBSeeds", s.seed.nunique(), "{:d}")
+        for (size, cap), g in w.groupby(level=["size", "cap"]):
+            tail = SIZE_WORD[size]
+            _tpair("sstBShareDense" + tail, g["braca_share"], g["dense_q3_lora"])
+            _tpair("sstBShareVal" + tail, g["braca_share"], g["validation"])
+
+    # 2.9: learning-rate tuned AdaLoRA and attention-only LoRA on AG News, seeds 7001-7003.
+    path = up / "stage2/a29_adalora/runs.csv"
+    if path.is_file() and "distilbert" in regime_runs:
+        ada = pd.read_csv(path)
+        frames = [regime_runs["distilbert"][keys], ada[keys]]
+        for extra in (pilots / "p2/runs.csv", up / "stage2/a29_attention/runs.csv"):
+            if extra.is_file():
+                x = pd.read_csv(extra)
+                frames.append(x[x.method.eq("attention_only")][keys])
+        w = wide(pd.concat(frames), ["size", "cap", "seed"])
+        w = w[w.index.get_level_values("seed").isin([7001, 7002, 7003])]
+        ada_means, att_means = [], []
+        for (size, cap), g in w.groupby(level=["size", "cap"]):
+            if "adalora" not in g or g["adalora"].isna().all():
+                continue
+            tail = SIZE_WORD[size] + CAP_WORD[round(cap, 3)]
+            ada_means.append(_tpair("tadShareAda" + tail, g["braca_share"], g["adalora"])["mean"])
+            att_means.append(_tpair("tadShareAtt" + tail, g["braca_share"], g["attention_only"])["mean"])
+        _span("tadShareAda", ada_means)
+        _span("tadShareAtt", att_means)
+        put("tadCandidates", 9, "{:d}")
+
+    # Exploratory pilots (two seeds): calibrated one-pass pricing and the 2.7 gates.
+    path = pilots / "report.csv"
+    if path.is_file():
+        rep = pd.read_csv(path)
+        agn = rep[rep.dataset.eq("agnews")]
+        _span("pilFisherVal", agn[agn.contrast.eq("braca_fisher - validation")]["mean"])
+        _span("pilSnrVal", agn[agn.contrast.eq("braca_snr - validation")]["mean"])
+        _span("pilSnrShare", agn[agn.contrast.eq("braca_snr - braca_share")]["mean"])
+    path = pilots / "p1_cifar/runs.csv"
+    comparator = RES / "cifar/qbase/runs_sev5_n1000.csv"
+    if path.is_file() and comparator.is_file():
+        p = pd.read_csv(path)
+        c = pd.read_csv(comparator)
+        c = c[c.method.eq("validation_ratio_q4") & c.budget_frac.round(3).eq(.1)].set_index(["corruption", "seed"]).test_acc
+        for method, word in (("braca_fisher", "Fisher"), ("braca_snr", "Snr")):
+            m = p[p.method.eq(method)]
+            if not m.empty:
+                gg = m.set_index(["corruption", "seed"]).test_acc
+                put(f"pil{word}Cifar", _signed(100 * float((gg - c.reindex(gg.index)).mean())))
+                put(f"pil{word}CifarShare", 100 * m.adapter_share.mean(), "{:.0f}")
+    path = up / "stage2/gates.json"
+    if path.is_file():
+        g = json.loads(path.read_text(encoding="utf-8"))
+        put("gateSnrText", _signed(g["snr_text_gain_vs_frozen_pp"]))
+        put("gateSnrCifar", _signed(g["snr_cifar_gap_vs_braca4_pp"]))
+        mixed = g["mixed_minus_share_pp_by_cap"]
+        put("gateMixedEight", _signed(mixed["0.08"]))
+        put("gateMixedTen", _signed(mixed["0.1"]))
+
+    _regime_tables()
+
+
+DENSE_LIKE = ("dense_q4_lora", "dense_q3_lora", "nf4_lora", "loftq4_q4", "loftq4_q3")
+
+
+def _cell(key):
+    if key not in M:
+        return "--"
+    return f"${M[key]}$ [${M[key + 'Lo']}$, ${M[key + 'Hi']}$] {M[key + 'W']}"
+
+
+def _regime_tables():
+    """tab_regimes.tex: layerwise minus uniform split at matched adapter bytes for the three text settings."""
+    lines = [r"\begin{tabular}{@{}rrlll@{}}\toprule",
+             r"$N$ & Cap & DistilBERT, AG News & DistilBERT, SST-2 & Qwen2.5-0.5B, AG News \\\midrule"]
+    any_row = False
+    for size in (200, 500, 2000):
+        for cap in (.05, .08, .1, .125):
+            tail = SIZE_WORD[size] + CAP_WORD[cap]
+            sst = "sstShareVal" + tail if cap <= .08 else ("sstBShareVal" + SIZE_WORD[size] if cap == .1 else "")
+            cells = [_cell("rgDShareVal" + tail), _cell(sst) if sst else "--", _cell("rgQShareVal" + tail)]
+            if all(c == "--" for c in cells):
+                continue
+            any_row = True
+            pct = f"{100 * cap:g}\\%"
+            lines.append(f"{size:,} & {pct} & " + " & ".join(cells) + r" \\")
+        if size != 2000:
+            lines.append(r"\addlinespace")
+    short = [r"\begin{tabular}{@{}rrrrr@{}}\toprule",
+             r" & & \multicolumn{2}{c}{DistilBERT} & Qwen2.5 \\ \cmidrule(lr){3-4}\cmidrule(lr){5-5}",
+             r"$N$ & Cap & AG News & SST-2 & AG News \\ \midrule"]
+    for size in (200, 500):
+        for cap in (.05, .08, .1, .125):
+            tail = SIZE_WORD[size] + CAP_WORD[cap]
+            sst = "sstShareVal" + tail if cap <= .08 else ("sstBShareVal" + SIZE_WORD[size] if cap == .1 else "")
+            cells = []
+            for key in ("rgDShareVal" + tail, sst, "rgQShareVal" + tail):
+                cells.append(f"${M[key]}\\pm{M[key + 'Pm']}$" if key and key in M else "--")
+            short.append(f"{size:,} & {100 * cap:g}\\% & " + " & ".join(cells) + r" \\")
+        if size == 200:
+            short.append(r"\addlinespace")
+    if any_row:
+        (PAPER.parent / "tab_regimes_letter.tex").write_text("\n".join(short + [r"\bottomrule\end{tabular}"]) + "\n",
+                                                            encoding="utf-8")
+        (PAPER.parent / "tab_regimes.tex").write_text("\n".join(lines + [r"\bottomrule\end{tabular}"]) + "\n",
+                                                     encoding="utf-8")
+
+
 def main():
     vit_data = vit_runs()
     speech_qbase_runs()
@@ -1479,7 +1915,9 @@ def main():
     distortion()
     rpca()
     historical_checks()
-    expected = [f"sy{t}{m}{q}" for t in ("Ph", "Of") for m in ("Braca", "Val", "Base", "Adapt", "Half")
+    upgrade_results()
+    regime_results()
+    expected =[f"sy{t}{m}{q}" for t in ("Ph", "Of") for m in ("Braca", "Val", "Base", "Adapt", "Half")
                 for q in ("MeanRegretPct", "ExactPct")] + [f"sy{t}PremisePct" for t in ("Ph", "Of")]
     expected += [f"cf{m}{f}" for m in ("Wrel", "Braca", "Quant", "Val", "Svd", "RankK", "Mag", "ZeroC", "Rand", "Unif")
                  for f in ("Ten", "Twenty", "Thirtyfive")] + ["cfBnRecal", "cfFullFt", "cfLora", "cfZeroDense", "cfCells", "cfCellsWrel", "cfPairs"]
@@ -1514,7 +1952,9 @@ def main():
     bind_table_results()
     lines = ["% AUTO-GENERATED by code/braca/scripts/export_macros.py from result files. Do not edit by hand."]
     for k in sorted(M):
-        lines.append(f"\\newcommand{{\\{k}}}{{{M[k]}}}")
+        # Typeset a leading minus as a minus sign (not a hyphen) in text and math mode alike.
+        value = re.sub(r"^-(?=[0-9.])", r"\\ensuremath{-}", str(M[k]))
+        lines.append(f"\\newcommand{{\\{k}}}{{{value}}}")
     PAPER.write_text("\n".join(lines) + "\n", encoding="utf-8")
     if "--preserve-results" not in sys.argv:
         (RES / "tables" / "macros.json").write_text(json.dumps(M, indent=1))

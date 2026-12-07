@@ -1,0 +1,29 @@
+[
+  {
+    "frac": 0.05,
+    "cap": 2231500,
+    "greedy": 18.838697487050464,
+    "greedy_bytes": 2231168,
+    "status": "capped",
+    "reason": "exact frontier has 110530 states, limit 100000",
+    "seconds": 14.514588299905881
+  },
+  {
+    "frac": 0.1,
+    "cap": 4463001,
+    "greedy": 19.051587770956917,
+    "greedy_bytes": 4462248,
+    "status": "capped",
+    "reason": "exact frontier has 119183 states, limit 100000",
+    "seconds": 15.363182700006291
+  },
+  {
+    "frac": 0.2,
+    "cap": 8926003,
+    "greedy": 19.11165641352487,
+    "greedy_bytes": 8201728,
+    "status": "capped",
+    "reason": "exact frontier has 119185 states, limit 100000",
+    "seconds": 15.756064800079912
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "pilot": "a29_adalora",
+  "dataset": "agnews",
+  "model": "distilbert",
+  "caps": [
+    0.05,
+    0.08
+  ],
+  "arms": [
+    "adalora"
+  ],
+  "seeds": [
+    7001,
+    7002,
+    7003
+  ],
+  "sizes": [
+    200,
+    500
+  ],
+  "epochs": 3,
+  "adalora_lrs": [
+    0.0001,
+    0.0005,
+    0.001
+  ],
+  "fixed_bytes": 97956880,
+  "eligible_values": 42467328,
+  "checkpoint_sha256": "7c3919835e442510166d267fe7cbe847e0c51cd26d9ba07b89a57b952b49b8aa",
+  "dataset_sha256": {
+    "train-00000-of-00001.parquet": "fc508d6d9868594e3da960a8cfeb63ab5a4746598b93428c224397080c1f52ee",
+    "test-00000-of-00001.parquet": "71de87ec66bc5737752a2502204dfa6d7fe9856ade3ea444dc6317789a4f13fb"
+  },
+  "torch": "2.11.0+cu128"
+}

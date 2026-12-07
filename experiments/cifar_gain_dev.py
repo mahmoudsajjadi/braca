@@ -1,6 +1,6 @@
 """Development study (source-domain data only): which cross-layer base gain should the greedy rule use?
 
-Uses the 5,000 held-out CIFAR-10 *training* images (the source validation split of cifar_source.py) — never
+Uses the 5,000 held-out CIFAR-10 *training* images (the source validation split of cifar_source.py) and never
 CIFAR-10 test or CIFAR-10-C images. For each gain definition and budget, allocate base rank only (no adapter),
 recalibrate BN on 2,000 source training images, and measure source validation accuracy.
 

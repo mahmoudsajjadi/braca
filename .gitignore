@@ -8,3 +8,6 @@ results/**/jobs/
 results/**/runs_partial.csv
 *.pt
 .env
+
+# Output of scripts/reproduce_figures_from_csv.py
+reproduced_figures/

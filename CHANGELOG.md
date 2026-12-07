@@ -1,6 +1,13 @@
 # Changelog
 
 ## 0.1.0.dev0 (unreleased)
+- Task shift regime map (`experiments/task_shift_regimes.py`, amendment 2.6): share-matched layerwise BRaCA, uniform
+  split, dense 4/3-bit, NF4 and LoftQ arms on DistilBERT and Qwen2.5-0.5B; the decoder grid keeps one model on the GPU at
+  a time.
+- Exploratory pilots (`experiments/pilot_diagnostics.py`) and gated promotions, SST-2 and tuned AdaLoRA
+  (`experiments/stage2_overnight.py`, amendments 2.7-2.9).
+- `scripts/analyze_task_shift_regimes.py`, `scripts/verify_upgrade_runs.py`; regime macros, tables and
+  `fig_task_regimes` in `scripts/export_macros.py` and `scripts/upgrade_figures.py`.
 - Core package: truncation, activation-weighted truncation, magnitude pruning, sparse storage accounting.
 - Measurement operators (Gaussian, Rademacher, entry sampling, rank-one), singular value projection.
 - Split risk estimate (Stein-type) and divergence of rank truncation; noise-level estimate.
